@@ -1,0 +1,22 @@
+---
+// Home page only: marks the section in view on the top tabs.
+---
+
+<script>
+  // Mark the section under a line a third of the way down the screen. None on the first screen.
+  const links = [...document.querySelectorAll<HTMLElement>('[data-section]')];
+  const targets = [...document.querySelectorAll<HTMLElement>('section[data-spy]')];
+  const seen = new Set<string>();
+  const io = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((e) => (e.isIntersecting ? seen.add(e.target.id) : seen.delete(e.target.id)));
+      const id = targets.findLast((t) => seen.has(t.id))?.id;
+      links.forEach((a) => {
+        if (a.dataset.section === id) a.setAttribute('aria-current', 'true');
+        else a.removeAttribute('aria-current');
+      });
+    },
+    { rootMargin: '-35% 0px -64.5% 0px' },
+  );
+  targets.forEach((t) => io.observe(t));
+</script>

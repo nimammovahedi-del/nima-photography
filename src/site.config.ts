@@ -9,11 +9,11 @@ export const site = {
     'I photograph buildings, cities, wild places and the animals in them, wherever I travel.',
 };
 
-// The main page (/): what follows "I am a …", where you are, and the icon links.
+// The main page (/): what follows "I am a …" ("an" before a vowel), where you are, and the icon links.
 // A link with an empty href is hidden until you fill it in.
 export const home = {
   tagline: 'Researcher, builder, photographer',
-  roles: ['researcher', 'builder', 'photographer', 'backpacker', 'designer', 'graduate student'],
+  roles: ['researcher', 'builder', 'photographer', 'backpacker', 'urbanist', 'game developer', 'graduate student', 'incoming law student'],
   location: 'Currently in Irvine, CA.',
   city: 'Irvine, CA',
   links: [

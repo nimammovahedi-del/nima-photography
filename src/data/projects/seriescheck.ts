@@ -6,7 +6,7 @@ export const seriescheck: Project = {
   slug: 'seriescheck',
   name: 'Seriescheck',
   home:
-    'A free search of the people named in private fundraising notices, with their past raises and any enforcement record linked to them. Every link says why it was made, and none is a finding of wrongdoing.',
+    'A free search of the people named in private fundraising notices, with past raises and any enforcement record. Every link says why it was made, and none is a finding of wrongdoing.',
   summary:
     'When a private company or fund raises money, it usually files a short notice with the SEC, called Form D, that names the people behind it. Seriescheck groups those notices by person and links them to public SEC and state enforcement records, with the reason for each link and its source. A link means public records appear to name the same person, and nothing more.',
   tags: ['Free', 'No sign-up', 'Public records'],

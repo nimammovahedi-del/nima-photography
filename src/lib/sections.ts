@@ -1,4 +1,4 @@
-// The five sections of the home page, in order: the top tabs and the left rail.
+// The five sections of the home page, in order: the top tabs.
 export const sections = [
   { id: 'photography', label: 'Photography' },
   { id: 'projects', label: 'Projects' },
