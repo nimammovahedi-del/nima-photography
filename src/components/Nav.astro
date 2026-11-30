@@ -131,14 +131,14 @@ const photoTabs = [
 <script>
   // Light / dark: remembered on this device; light unless the visitor picked dark. Any element with
   // data-theme-toggle switches it (the button at the end of the tabs; on iPhone
-  // the one beside the mail icon and the drawer's switch, both on the home page only).
+  // the one beside the mail icon, on the home page).
   const root = document.documentElement;
   const toggles = document.querySelectorAll<HTMLElement>('[data-theme-toggle]');
+  let wanted: 'light' | 'dark' | undefined; // set while a switch is on its way
   const sync = () => {
     const dark = root.dataset.theme !== 'light';
     toggles.forEach((t) => {
-      if (t.getAttribute('role') === 'switch') t.setAttribute('aria-checked', String(dark));
-      else t.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+      t.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
     });
     const meta = document.querySelector('meta[name="theme-color"]');
     meta?.setAttribute('content', getComputedStyle(root).getPropertyValue('--frame').trim());
@@ -147,14 +147,43 @@ const photoTabs = [
     if (theme === 'light') root.dataset.theme = 'light';
     else delete root.dataset.theme;
     sync();
+    // Drawings on canvas (the cameras) redraw themselves in the new colors.
+    dispatchEvent(new Event('themechange'));
   };
   toggles.forEach((t) =>
     t.addEventListener('click', () => {
-      const next = root.dataset.theme === 'light' ? 'dark' : 'light';
-      apply(next);
+      const now = () => (root.dataset.theme === 'light' ? 'light' : 'dark');
+      const next = (wanted ?? now()) === 'light' ? 'dark' : 'light';
       try {
         localStorage.setItem('theme', next);
       } catch {}
+      // Pressed again while the circle is still opening: settle it once that ends. Starting a second
+      // transition over a running one can crash the page.
+      if (wanted) return void (wanted = next);
+      if (!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches) return apply(next);
+      // The new theme opens out from the button in a circle.
+      const r = t.getBoundingClientRect();
+      const x = r.left + r.width / 2;
+      const y = r.top + r.height / 2;
+      const far = Math.hypot(Math.max(x, innerWidth - x), Math.max(y, innerHeight - y));
+      wanted = next;
+      root.classList.add('theme-switch');
+      const vt = document.startViewTransition(() => apply(next));
+      vt.ready
+        .then(() =>
+          root.animate(
+            { clipPath: [`circle(0px at ${x}px ${y}px)`, `circle(${far}px at ${x}px ${y}px)`] },
+            { duration: 450, easing: 'cubic-bezier(0.32, 0.72, 0, 1)', pseudoElement: '::view-transition-new(root)' },
+          ),
+        )
+        .catch(() => {});
+      const done = () => {
+        root.classList.remove('theme-switch');
+        const last = wanted;
+        wanted = undefined;
+        if (last && last !== now()) apply(last);
+      };
+      vt.finished.then(done, done);
     }),
   );
   sync();

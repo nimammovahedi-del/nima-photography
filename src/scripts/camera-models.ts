@@ -35,6 +35,11 @@ export type Detail = 'simple' | 'full';
 
 const INK = '#efe8d2'; // the site's cream
 const GLOW = '#ffd98c'; // a feature picked on a camera's page, in a lighter, warmer ink
+// On light paper: dark lines, and a deeper amber.
+const INK_LIGHT = '#2b2c29';
+const GLOW_LIGHT = '#b9770e';
+const ink = { value: new Color(INK) };
+const glowMats: (MeshBasicMaterial | LineBasicMaterial)[] = [];
 
 // What each part is made of decides how it's drawn. (The names are what the parts are; the
 // drawing is all cream lines.)
@@ -54,9 +59,12 @@ const KIND: Record<string, number> = { body: 0, metal: 0, hide: 1, dark: 2, scre
 const paper = { value: new Color('#151515') };
 const pxRatio = { value: 1 };
 const fade = { value: 0 }; // 1 = the body see-through, to show the machinery inside
-export function setPaper(color: string, dpr: number) {
+export function setPaper(color: string, dpr: number, light = false) {
   paper.value.set(color);
   pxRatio.value = dpr;
+  ink.value.set(light ? INK_LIGHT : INK);
+  for (const m of [hullMat, lineMat, ...labelMats]) m.color.copy(ink.value);
+  for (const m of glowMats) m.color.set(light ? GLOW_LIGHT : GLOW);
 }
 
 // Hatching in screen space, as an engraver's lines would be: diagonal strokes, crossed in the
@@ -107,7 +115,7 @@ function mat(kind: string, _flat = false) {
   let m = mats.get(kind);
   if (!m) {
     m = new ShaderMaterial({
-      uniforms: { paper, ink: { value: new Color(INK) }, kind: { value: KIND[kind] ?? 0 }, px: pxRatio, fade },
+      uniforms: { paper, ink, kind: { value: KIND[kind] ?? 0 }, px: pxRatio, fade },
       vertexShader: vert,
       fragmentShader: frag,
       transparent: true,
@@ -168,6 +176,7 @@ function glowFor(id: string, inside: boolean) {
       centre: new Vector3(),
       radius: 0,
     };
+    glowMats.push(gl.fill, gl.line);
     gl.group.visible = false;
     gl.group.renderOrder = 10;
     glows!.set(id, gl);
@@ -275,7 +284,6 @@ function ycyl(r: number, h: number, segs = 40, ridges = 0) {
 
 /** Lettering on a transparent plane facing +z. */
 function label(text: string, h: number, _color = INK, weight = 600, letterSpacing = 0) {
-  const color = INK;
   const fontPx = 96;
   const cvs = document.createElement('canvas');
   const ctx = cvs.getContext('2d')!;
@@ -287,7 +295,7 @@ function label(text: string, h: number, _color = INK, weight = 600, letterSpacin
   cvs.height = fontPx * 1.3;
   ctx.font = font;
   (ctx as any).letterSpacing = `${letterSpacing}px`;
-  ctx.fillStyle = color;
+  ctx.fillStyle = '#fff'; // tinted by the material, so it can change with the theme
   ctx.textBaseline = 'middle';
   ctx.fillText(text, 8, cvs.height / 2);
   const tex = new CanvasTexture(cvs);
@@ -295,7 +303,7 @@ function label(text: string, h: number, _color = INK, weight = 600, letterSpacin
   tex.anisotropy = 4;
   const m = new Mesh(
     new PlaneGeometry((h * w) / cvs.height, h),
-    new MeshBasicMaterial({ map: tex, transparent: true, depthWrite: false }),
+    new MeshBasicMaterial({ map: tex, color: ink.value, transparent: true, depthWrite: false }),
   );
   labelMats.push(m.material as MeshBasicMaterial);
   return m;
