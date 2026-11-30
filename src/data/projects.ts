@@ -42,6 +42,8 @@ export interface Example {
 export interface Project {
   slug: 'ergo' | 'unvault' | 'check-congress' | 'best-bricks' | 'fed-money';
   name: string;
+  /** Two sentences for the home page card (phones show the first). */
+  home: string;
   /** Three sentences, shown on the Projects row. */
   summary: string;
   tags: string[];
@@ -71,6 +73,8 @@ export const projects: Project[] = [
   {
     slug: 'ergo',
     name: 'Ergo',
+    home:
+      'Free practice for the Logical Reasoning half of the LSAT, with no account and nothing to pay. Drill questions by type and difficulty, with every answer explained.',
     summary:
       "Free practice for the Logical Reasoning half of the LSAT, with no account and nothing to pay. You drill original questions by type and difficulty with every answer explained, then sharpen one skill at a time in short games. Your stats show exactly where you're losing points.",
     tags: ['Free', 'No sign-up', 'LSAT'],
@@ -211,6 +215,8 @@ export const projects: Project[] = [
   {
     slug: 'unvault',
     name: 'Unvault',
+    home:
+      'A free, independent site that makes government usable. It answers IRS letters, writes records requests, counts legal deadlines and walks you through small claims court.',
     summary:
       'A free, independent site that makes government usable: tools to get through its processes, and facts to see what it does. It answers IRS letters, writes records requests, counts legal deadlines and walks you through small claims court in every state. It also follows Congress, the President and federal money, with every number linked to its official source.',
     tags: ['Free', 'No sign-up', 'Government'],
@@ -382,6 +388,8 @@ export const projects: Project[] = [
   {
     slug: 'check-congress',
     name: 'Check Congress',
+    home:
+      'A free, nonpartisan record of every bill, vote and member of the 119th Congress. Find your representatives and see how each one voted.',
     summary:
       'A free, nonpartisan record of every bill, vote and member of the 119th Congress, refreshed every hour from official sources. Find your representatives from your address, see how each one voted on a seat chart, and follow any bill to law. No ads, no accounts and no tracking.',
     tags: ['Free', 'Nonpartisan', 'Updated hourly'],
@@ -518,6 +526,8 @@ export const projects: Project[] = [
   {
     slug: 'best-bricks',
     name: 'Best Bricks',
+    home:
+      'Which LEGO sets are actually worth the money? Best Bricks scores 4,600 sets out of 100 on what you get for every dollar.',
     summary:
       'Which LEGO sets are actually worth the money? Best Bricks scores 4,600 sets from 2010 to 2027 out of 100, each against similar sets from its own theme, on how much plastic, pieces and minifigures you get per dollar. Search a set, filter by budget and size, or see which themes give the most for your money.',
     tags: ['Free', 'No sign-up', '4,600 sets'],
@@ -681,6 +691,8 @@ export const projects: Project[] = [
   {
     slug: 'fed-money',
     name: 'Federal Money Atlas',
+    home:
+      'For every $1 a county’s residents pay in federal taxes, how much comes back? The answer for all 3,144 US counties, on a map.',
     summary:
       'For every $1 a county’s residents pay in federal taxes, how much federal money comes back? Federal Money Atlas answers that for all 3,144 US counties, counting Social Security, grants and contracts from public data. Search your county, explore the map, or compare two places side by side.',
     tags: ['Free', 'Nonpartisan', '3,144 counties'],

@@ -1,205 +1,167 @@
 ---
-// The main page: a short hello (portrait, name, what I do, where I am, links) and four cards
-// into the site's sections. The cards' line drawings move only while hovered or focused.
-import { geoGraticule, geoOrthographic, geoPath } from 'd3-geo';
-import { merge } from 'topojson-client';
-import { filter, filterWeight, presimplify, quantile, simplify, sphericalRingArea, sphericalTriangleArea } from 'topojson-simplify';
-import world from 'world-atlas/countries-110m.json';
+// The main page: one scrolling page. The first screen, then Photography, Projects, Games, Research
+// and About, each about a screen tall. Words live in src/site.config.ts and src/data.
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { home, site } from '../site.config';
+import AboutNow from '../components/AboutNow.astro';
+import HomeCard from '../components/HomeCard.astro';
+import RegionExplorer from '../components/RegionExplorer.astro';
+import SectionRail from '../components/SectionRail.astro';
+import AppLogo from '../components/projects/AppLogo.astro';
+import InstitutionLogo from '../components/research/InstitutionLogo.astro';
+import PaperMini from '../components/research/PaperMini.astro';
+import { games } from '../data/games';
+import { projects } from '../data/projects';
+import { institutions, papers } from '../data/research/papers';
+import { about, aboutPath, home, regions, site, sortedPlaces } from '../site.config';
 
-// ── Globe: every country's land, with North America filled in cream ──────────
-// Simplified for a 76px globe, and tiny islands dropped, so the page stays light.
-const pre = presimplify(structuredClone(world) as any, sphericalTriangleArea);
-const simple = simplify(pre, quantile(pre, 0.55));
-const topo = filter(simple, filterWeight(simple, 4e-4, sphericalRingArea)) as any;
-const all: { properties: { name: string } }[] = topo.objects.countries.geometries;
-const NORTH_AMERICA = new Set([
-  'United States of America', 'Canada', 'Mexico', 'Greenland', 'Guatemala', 'Belize', 'Honduras',
-  'El Salvador', 'Nicaragua', 'Costa Rica', 'Panama', 'Cuba', 'Haiti', 'Dominican Rep.', 'Jamaica',
-  'Bahamas', 'Puerto Rico', 'Trinidad and Tobago',
-]);
-const round = (g: any): any => JSON.parse(JSON.stringify(g, (_k, v) => (typeof v === 'number' ? Math.round(v * 2) / 2 : v)));
-const land = round(merge(topo, all.filter((g) => !NORTH_AMERICA.has(g.properties.name)) as any));
-const northAmerica = round(merge(topo, all.filter((g) => NORTH_AMERICA.has(g.properties.name)) as any));
-const graticule = geoGraticule().step([30, 30])();
-// Facing North America, tipped a little towards the viewer.
-const GLOBE = { r: 38, cx: 60, cy: 54, lon: -100, tilt: -20 };
-const projection = geoOrthographic()
-  .scale(GLOBE.r)
-  .translate([GLOBE.cx, GLOBE.cy])
-  .rotate([-GLOBE.lon, GLOBE.tilt])
-  .clipAngle(90)
-  .precision(0.5);
-const path = geoPath(projection).digits(1);
-const globe = { grat: path(graticule) ?? '', land: path(land) ?? '', na: path(northAmerica) ?? '' };
-
-// ── LEGO: three isometric 2x4 bricks, drawn once here ──────────────────────
-const S = 10, HB = 1.2, C30 = 0.866, OX = 60, OY = 93;
-const P = (x: number, y: number, z: number) => [OX + (x - y) * C30 * S - C30 * S, OY + (x + y) * 0.5 * S - z * S - 1.5 * S];
-const pp = (a: number[][]) => a.map((p) => P(p[0], p[1], p[2]).map((v) => v.toFixed(2)).join(' ')).join(' L');
-// tan, sage, tan, cream (top, left, right faces come from CSS variables)
-const tones = ['tan', 'sage', 'tan', 'cream'];
-function brick(z: number, k: number) {
-  const h = z + HB;
-  const tone = tones[k];
-  let o = `<path class="b-face b-${tone}" d="M${pp([[0, 0, h], [0, 2, h], [0, 2, z], [4, 2, z], [4, 0, z], [4, 0, h]])}Z"/>`;
-  o += `<path class="b-face b-${tone}-l" d="M${pp([[0, 2, h], [0, 2, z], [4, 2, z], [4, 2, h]])}Z"/>`;
-  o += `<path class="b-face b-${tone}-r" d="M${pp([[4, 2, h], [4, 2, z], [4, 0, z], [4, 0, h]])}Z"/>`;
-  o += `<path class="ln" d="M${pp([[0, 2, h], [4, 2, h], [4, 0, h]])}M${pp([[4, 2, h], [4, 2, z]])}"/>`;
-  o += `<path class="ln" d="M${pp([[0, 0, h], [0, 2, h], [0, 2, z], [4, 2, z], [4, 0, z], [4, 0, h]])}Z"/>`;
-  const rx = 0.3 * S * 1.2247, ry = 0.3 * S * 0.7071, sh = 0.22 * S;
-  const studs: number[][] = [];
-  for (let i = 0; i < 4; i++) for (let j = 0; j < 2; j++) studs.push([i + 0.5, j + 0.5]);
-  studs.sort((a, b) => a[0] + a[1] - b[0] - b[1]);
-  for (const [i, j] of studs) {
-    const [x, y] = P(i, j, h);
-    const yt = y - sh;
-    o += `<path class="ln b-${tone}-l" d="M${(x - rx).toFixed(2)} ${yt.toFixed(2)}L${(x - rx).toFixed(2)} ${y.toFixed(2)}A${rx.toFixed(2)} ${ry.toFixed(2)} 0 0 0 ${(x + rx).toFixed(2)} ${y.toFixed(2)}L${(x + rx).toFixed(2)} ${yt.toFixed(2)}"/>`;
-    o += `<ellipse class="ln stud" cx="${x.toFixed(2)}" cy="${yt.toFixed(2)}" rx="${rx.toFixed(2)}" ry="${ry.toFixed(2)}"/>`;
-  }
-  return o;
-}
-const bricks = [0, 1, 2, 3].map((k) => brick(k * HB, k));
-
-// ── Games: a cog with rounded teeth, half hidden behind a game controller ─────
-const GEAR = { cx: 60, cy: 46, teeth: 10, tip: 29, root: 23.5 };
-const gear = (() => {
-  const { cx, cy, teeth, tip, root } = GEAR;
-  const pt = (r: number, a: number) => `${(cx + r * Math.cos(a)).toFixed(2)} ${(cy + r * Math.sin(a)).toFixed(2)}`;
-  const step = (2 * Math.PI) / teeth;
-  let d = '';
-  for (let i = 0; i < teeth; i++) {
-    const a = i * step - Math.PI / 2;
-    const [r0, r1, t0, t1, r2] = [a - step * 0.5, a - step * 0.26, a - step * 0.17, a + step * 0.17, a + step * 0.26];
-    d += `${i ? 'L' : 'M'}${pt(root, r0)}A${root} ${root} 0 0 1 ${pt(root, r1)}`;
-    d += `Q${pt(tip, (r1 + t0) / 2 - step * 0.02)} ${pt(tip, t0)}A${tip} ${tip} 0 0 1 ${pt(tip, t1)}`;
-    d += `Q${pt(tip, (t1 + r2) / 2 + step * 0.02)} ${pt(root, r2)}A${root} ${root} 0 0 1 ${pt(root, a + step * 0.5)}`;
-  }
-  return d + 'Z';
-})();
+// How many of each are planned; the ones not made yet show as empty "In development" slots.
+const PROJECTS = 9;
+const GAMES = 4;
+const projectSlots = Array.from({ length: Math.max(0, PROJECTS - projects.length) });
+const gameSlots = Array.from({ length: Math.max(0, GAMES - games.length) });
+const [first, last] = site.name.split(' ');
 ---
 
-<BaseLayout grey narrowNav description={`Research, projects and photography by ${site.name}.`}>
+<BaseLayout description={`Research, projects, games and photography by ${site.name}.`}>
+  <SectionRail />
   <div class="home">
-    <header class="hello">
-      <h1>
-        Hello there, <img class="avatar" src="/portrait.jpg" alt="" width="57" height="57" /> I'm {site.name}.
-      </h1>
+    <header class="hero">
       <p class="role">
         I am a <b data-roles={JSON.stringify(home.roles)}>{home.roles[0]}</b><span class="cursor" aria-hidden="true"></span>
       </p>
       <p class="where">{home.location}</p>
-      <ul class="links" aria-label="Links">
+      <h1><span>{first}</span> <span>{last}</span></h1>
+      <a class="cue" href="#photography" data-astro-prefetch="false">Scroll</a>
+    </header>
+
+    <section class="sec" id="photography" data-spy aria-labelledby="h-photography">
+      <div class="head">
+        <h2 id="h-photography">Photography</h2>
+        <p>{sortedPlaces.length} countries · {regions.length} regions</p>
+      </div>
+      <RegionExplorer home />
+      <a class="more" href="/architecture">Architecture, nature, animals and film <span aria-hidden="true">→</span></a>
+    </section>
+
+    <section class="sec" id="projects" data-spy aria-labelledby="h-projects">
+      <div class="head">
+        <h2 id="h-projects">Projects</h2>
+        <p>{Math.max(PROJECTS, projects.length)} projects</p>
+      </div>
+      <ul class="grid">
         {
-          home.links.filter((l) => l.href).map((l) => (
+          projects.map((p) => (
             <li>
-              <a
-                href={l.href || '#'}
-                title={l.href ? l.label : `${l.label} (coming soon)`}
-                aria-label={l.label}
-                target={l.href.startsWith('http') ? '_blank' : undefined}
-                rel={l.href.startsWith('http') ? 'noopener' : undefined}
-              >
-                <svg viewBox="0 0 24 24" aria-hidden="true">
-                  {l.icon === 'email' && (
-                    <>
-                      <rect x="3" y="5" width="18" height="14" rx="2" />
-                      <path d="m3 7 9 6 9-6" />
-                    </>
-                  )}
-                  {l.icon === 'github' && (
-                    <path d="M9 19c-4 1.5-4-2-6-2.5m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21" />
-                  )}
-                  {l.icon === 'linkedin' && (
-                    <>
-                      <rect x="3" y="3" width="18" height="18" rx="2" />
-                      <path d="M8 10v7M8 7v.01M12 17v-7m0 3a3 3 0 0 1 6 0v4" />
-                    </>
-                  )}
-                  {l.icon === 'cv' && (
-                    <>
-                      <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" />
-                      <path d="M14 3v5h5M12 11v6m-3-3 3 3 3-3" />
-                    </>
-                  )}
-                </svg>
+              <HomeCard href={`/projects/${p.slug}`} name={p.name} text={p.home}>
+                {p.hero?.kind === 'image' && (
+                  <img
+                    slot="image"
+                    src={p.hero.src}
+                    srcset={`${p.thumbs[0]} 640w, ${p.hero.src} 1600w`}
+                    sizes="(max-width: 760px) 45vw, 30vw"
+                    alt={p.hero.alt}
+                    width="1600"
+                    height="1000"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                )}
+                <AppLogo slot="logo" slug={p.slug} size={38} />
+              </HomeCard>
+            </li>
+          ))
+        }
+        {projectSlots.map(() => <li><HomeCard /></li>)}
+      </ul>
+    </section>
+
+    <section class="sec" id="games" data-spy aria-labelledby="h-games">
+      <div class="head">
+        <h2 id="h-games">Games</h2>
+        <p>{Math.max(GAMES, games.length)} games</p>
+      </div>
+      <ul class="grid two">
+        {
+          games.map((g) => (
+            <li>
+              <HomeCard wide href={`/games/${g.slug}`} name={g.name} text={g.home}>
+                <img slot="image" src={g.thumb} alt={`${g.name}: title screen`} width="1800" height="663" loading="lazy" decoding="async" />
+              </HomeCard>
+            </li>
+          ))
+        }
+        {gameSlots.map(() => <li><HomeCard wide /></li>)}
+      </ul>
+    </section>
+
+    <section class="sec" id="research" data-spy aria-labelledby="h-research">
+      <div class="head">
+        <h2 id="h-research">Research</h2>
+        <p>{papers.length} papers</p>
+      </div>
+      <ol class="papers">
+        {
+          papers.map((p) => (
+            <li>
+              <a href={`/research/${p.slug}`} data-row>
+                <div class="chart" aria-hidden="true">
+                  <PaperMini slug={p.slug} />
+                </div>
+                <div class="title">
+                  <h3>{p.title}</h3>
+                  <p>{p.subtitle}</p>
+                </div>
+                <div class="inst">
+                  <InstitutionLogo id={p.institution} size={84} />
+                  <p>
+                    <span>{institutions[p.institution].name}</span>
+                    {p.date}
+                  </p>
+                </div>
               </a>
             </li>
           ))
         }
-      </ul>
-    </header>
+      </ol>
+    </section>
 
-    <nav class="cards" aria-label="Sections">
-      <a class="card globe-card" href="/photography">
-        <svg viewBox="0 0 120 110" aria-hidden="true">
-          <defs><clipPath id="globe-clip"><circle cx={GLOBE.cx} cy={GLOBE.cy} r={GLOBE.r} /></clipPath></defs>
-          <circle class="ln fill-bg" cx={GLOBE.cx} cy={GLOBE.cy} r={GLOBE.r} />
-          <g clip-path="url(#globe-clip)">
-            <path class="ln grat" d={globe.grat} />
-            <path class="ln fill-bg land" d={globe.land} />
-            <path class="ln fill-cream na" d={globe.na} />
-          </g>
-          <circle class="ln accent" cx={GLOBE.cx} cy={GLOBE.cy} r={GLOBE.r} />
-        </svg>
-        <h2>Photography</h2>
-      </a>
-
-      <a class="card lego-card" href="/projects">
-        <svg viewBox="0 0 120 110" aria-hidden="true">
-          {bricks.map((b, k) => <g class:list={['brick', `b${k}`]} set:html={b} />)}
-        </svg>
-        <h2>Projects</h2>
-      </a>
-
-      <a class="card game-card" href="/games">
-        <svg viewBox="0 0 120 110" aria-hidden="true">
-          <g class="gear">
-            <path class="ln accent fill-bg" d={gear} />
-            <circle class="ln accent" cx={GEAR.cx} cy={GEAR.cy} r="8" />
-          </g>
-          <path
-            class="ln fill-bg"
-            d="M40 57h40c11 0 17 5 20 16l3.5 13c1.6 6-4.2 9.6-8.6 5.6L86 83H34l-8.9 8.6c-4.4 4-10.2.4-8.6-5.6L20 73c3-11 9-16 20-16z"
-          />
-          <path class="ln" d="M35.5 64v4.5H31v5h4.5V78h5v-4.5H45v-5h-4.5V64z" />
-          <circle class="fill-cream" cx="82" cy="65.2" r="2.7" />
-          <circle class="fill-cream" cx="82" cy="76.8" r="2.7" />
-          <circle class="fill-cream" cx="76.2" cy="71" r="2.7" />
-          <circle class="fill-accent" cx="87.8" cy="71" r="2.7" />
-          <path class="ln faint" d="M53 70.5h4M63 70.5h4" />
-        </svg>
-        <h2>Games</h2>
-      </a>
-
-      <a class="card book-card" href="/research">
-        <svg viewBox="0 0 120 110" aria-hidden="true">
-          <path class="ln fill-bg" d="M60 30C48 24 30 24 18 28v56c12-4 30-4 42 2" />
-          <path class="ln fill-bg" d="M60 30c12-6 30-6 42-2v56c-12-4-30-4-42 2" />
-          <path class="ln text-lines" d="M26 42h24M26 50h24M26 58h18M70 42h24M70 50h24M70 58h20" />
-          <path class="ln fill-bg page" d="M60 30c12-6 30-6 42-2v56c-12-4-30-4-42 2z" />
-          <path class="ln fill-bg page" d="M60 30c12-6 30-6 42-2v56c-12-4-30-4-42 2z" />
-          <path class="ln fill-bg page" d="M60 30c12-6 30-6 42-2v56c-12-4-30-4-42 2z" />
-          <path class="fill-cream" d="M84 27v14l3-3 3 3V26.5z" />
-          <path class="ln accent" d="M60 30v56" />
-        </svg>
-        <h2>Research</h2>
-      </a>
-    </nav>
+    <section class="sec" id="about" data-spy aria-labelledby="h-about">
+      <div class="head">
+        <h2 id="h-about">About</h2>
+      </div>
+      <div class="about">
+        <div class="me">
+          <img class="portrait" src="/portrait.jpg" alt={`Portrait of ${site.name}`} width="400" height="400" loading="lazy" />
+          <div class="bio">
+            {about.map((p) => <p>{p}</p>)}
+          </div>
+          <div class="way">
+            <h3>Along the way</h3>
+            <ol>
+              {
+                aboutPath.map((r) => (
+                  <li>
+                    <span class="year">{r.year}</span>
+                    <div>
+                      <a href={r.href} target="_blank" rel="noopener">{r.place}</a>
+                      <small>{r.what}</small>
+                    </div>
+                  </li>
+                ))
+              }
+            </ol>
+          </div>
+        </div>
+        <AboutNow />
+      </div>
+    </section>
   </div>
-
-  <script type="application/json" id="globe-data" set:html={JSON.stringify({ land, na: northAmerica, ...GLOBE })} />
 </BaseLayout>
 
 <script>
-  // Old links to a photo region (/#europe) now belong to /photography.
-  if (/^#(america|europe|africa)$/.test(location.hash)) location.replace('/photography' + location.hash);
-
   // "I am a ___": types each role, pauses, deletes it, then the next.
-  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const role = document.querySelector<HTMLElement>('[data-roles]');
-  if (role && !reduce) {
+  if (role && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
     const roles: string[] = JSON.parse(role.dataset.roles!);
     let i = 0, n = roles[0].length, deleting = true, wait = 22;
     setInterval(() => {
@@ -210,99 +172,47 @@ const gear = (() => {
       role.textContent = roles[i].slice(0, n);
     }, 70);
   }
-
-  // Globe: turns slowly while its card is hovered or focused (and stops when it isn't).
-  const card = document.querySelector<HTMLElement>('.globe-card');
-  if (card && !reduce) {
-    let ready: Promise<(lon: number) => void> | null = null;
-    const setup = () =>
-      (ready ??= import('d3-geo').then(({ geoOrthographic, geoPath, geoGraticule }) => {
-        const d = JSON.parse(document.getElementById('globe-data')!.textContent!);
-        const proj = geoOrthographic().scale(d.r).translate([d.cx, d.cy]).clipAngle(90).precision(0.5);
-        const path = geoPath(proj).digits(1);
-        const grat = geoGraticule().step([30, 30])();
-        const [g, l, n] = ['.grat', '.land', '.na'].map((s) => card.querySelector<SVGPathElement>(s)!);
-        return (lon: number) => {
-          proj.rotate([-lon, d.tilt]);
-          g.setAttribute('d', path(grat) ?? '');
-          l.setAttribute('d', path(d.land) ?? '');
-          n.setAttribute('d', path(d.na) ?? '');
-        };
-      }));
-    let lon = -100, on = false, last = 0;
-    const tick = (t: number) => {
-      if (!on) return;
-      ready!.then((draw) => {
-        lon += (t - (last || t)) * 0.012;
-        last = t;
-        draw(lon);
-        if (on) requestAnimationFrame(tick);
-      });
-    };
-    const start = () => { if (on) return; on = true; last = 0; setup(); requestAnimationFrame(tick); };
-    const stop = () => { on = false; };
-    card.addEventListener('pointerenter', start);
-    card.addEventListener('focus', start);
-    card.addEventListener('pointerleave', stop);
-    card.addEventListener('blur', stop);
-  }
 </script>
 
 <style>
-  .home {
-    max-width: 940px;
-    margin: 0 auto;
-    /* BaseLayout's main already pads the sides; this keeps the column itself narrow. */
-    --cream: #e5e4d8;
-    --b-tan: #c9bb92;
-    --b-tan-l: #a39570;
-    --b-tan-r: #7f7354;
-    --b-sage: var(--accent);
-    --b-sage-l: #7f9895;
-    --b-sage-r: #5e7471;
-    --b-cream: #e5e4d8;
-    --b-cream-l: #bdbcaf;
-    --b-cream-r: #959486;
-  }
-  :global(:root[data-theme='light']) .home {
-    --cream: #2a2a26;
-    --b-sage-l: #3e5a56;
-    --b-sage-r: #2f4643;
-    --b-cream: #fbfbf9;
-    --b-cream-l: #dcdad0;
-    --b-cream-r: #b9b6a8;
+  /* The home page leaves room for the rail at its left; the header and footer share its column. */
+  :global(.site:has(> main > .home)) {
+    --gutter: 40px;
+    --max: 1720px;
+    padding-left: 64px;
   }
   :global(main:has(> .home)) {
-    max-width: 972px;
-    padding-left: 16px;
-    padding-right: 16px;
+    padding-bottom: 0;
+  }
+  h1,
+  h2,
+  h3,
+  p,
+  ul,
+  ol {
+    margin: 0;
+    padding: 0;
+  }
+  ul,
+  ol {
+    list-style: none;
   }
 
-  .hello {
-    padding: 91px 0 40px; /* 96px less 5% */
-  }
-  h1 {
-    margin: 0;
-    font-size: 42px;
-    font-weight: 500;
-    letter-spacing: -0.02em;
-    line-height: 1.35;
-  }
-  .avatar {
-    display: inline-block;
-    width: 57px;
-    height: 57px;
-    margin: 0 8px;
-    border: 1px solid var(--line);
-    border-radius: 50%;
-    object-fit: cover;
-    vertical-align: -13px;
+  /* ── First screen: exactly fills it, so Photography starts below the fold ── */
+  .hero {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    min-height: calc(100vh - 86px);
+    min-height: calc(100svh - 86px);
+    padding: 40px 0 78px;
   }
   .role {
-    margin: 8px 0 0;
     color: var(--muted);
     font-size: 24px;
     font-weight: 300;
+    line-height: 1.55;
   }
   .role b {
     color: var(--accent);
@@ -311,7 +221,7 @@ const gear = (() => {
   .cursor {
     display: inline-block;
     width: 2px;
-    height: 24px;
+    height: 25px;
     margin-left: 2px;
     background: var(--accent);
     vertical-align: -3px;
@@ -328,304 +238,393 @@ const gear = (() => {
     }
   }
   .where {
-    margin: 22px 0 0;
+    margin: 14px 0 18px;
     color: var(--muted);
-    font-size: 15px;
+    font-size: 14px;
+    line-height: 1.55;
   }
-  .links {
+  h1 {
+    margin-left: -0.018em;
+    font-size: clamp(64px, min(15.4vw, 27svh), 288px);
+    font-weight: 400;
+    letter-spacing: -0.05em;
+    line-height: 0.9;
+  }
+  h1 span {
+    display: block;
+  }
+  .cue {
+    position: absolute;
+    left: 0;
+    bottom: 14px;
     display: flex;
-    gap: 20px;
-    margin: 24px 0 0;
-    padding: 0;
-    list-style: none;
-  }
-  .links a {
-    display: grid;
-    place-items: center;
-    width: 24px;
-    height: 24px;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 0;
     color: var(--muted);
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    line-height: 1.5;
+    text-decoration: none;
+    text-transform: uppercase;
     transition: color 150ms ease;
   }
-  .links a:hover {
-    color: var(--text);
+  .cue::after {
+    content: '';
+    width: 46px;
+    height: 1px;
+    background: currentColor;
+    transition: width 200ms var(--ease-out);
   }
-  .links svg {
-    width: 21px;
-    height: 21px;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 1.5;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-  }
-
-  /* ── Cards ── */
-  .cards {
-    display: grid;
-    /* Narrow, upright cards: each keeps a portrait shape and its drawing grows to fill it. */
-    grid-template-columns: repeat(4, minmax(0, 196px));
-    justify-content: start;
-    gap: 14px;
-    padding: 32px 0 24px;
-    border-top: 1px solid var(--line);
-  }
-  .card {
-    display: flex;
-    flex-direction: column;
-    aspect-ratio: 5 / 6;
-    padding: 12px 14px 14px;
-    border: 1px solid var(--line);
-    border-radius: 12px;
-    text-decoration: none;
-    transition: border-color 200ms ease, background-color 200ms ease, transform 250ms var(--ease-out), box-shadow 250ms ease;
-  }
-  .card:hover,
-  .card:focus-visible {
-    border-color: var(--accent);
-    background: var(--bg-raised);
-    transform: translateY(-3px);
-    box-shadow: 0 10px 24px -14px rgb(0 0 0 / 0.6);
-  }
-  .card svg {
-    display: block;
-    flex: 1;
-    width: 100%;
-    min-height: 0;
-  }
-  /* The resting brick is drawn low to leave room for the hover stack; lift and enlarge it so it
-     sits on the same centre line as the globe and the book. */
-  .lego-card svg {
-    overflow: visible;
-    transform: translateY(-22px) scale(1.18);
-    transform-origin: 50% 60%;
-  }
-  .card h2 {
-    margin: 10px 0 0;
-    font-size: 18px;
-    font-weight: 500;
-    transition: color 200ms ease;
-  }
-  .card h2::after {
-    content: ' →';
-    opacity: 0;
-    transition: opacity 200ms ease;
-  }
-  .card:hover h2,
-  .card:focus-visible h2 {
+  .cue:hover {
     color: var(--accent);
   }
-  .card:hover h2::after,
-  .card:focus-visible h2::after {
-    opacity: 1;
+  .cue:hover::after {
+    width: 62px;
   }
 
-  /* Line-drawing look */
-  .ln {
-    fill: none;
-    stroke: var(--cream);
-    stroke-width: 1.3;
-    stroke-linecap: round;
-    stroke-linejoin: round;
+  /* ── Sections ── The top padding keeps each title clear of the pinned tabs (which end at 62px). */
+  .sec {
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 66px 0 72px;
+    border-top: 1px solid var(--line);
   }
-  .accent {
-    stroke: var(--accent);
+  .head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 22px;
   }
-  .fill-bg {
-    fill: var(--bg);
-    transition: fill 200ms ease;
+  h2 {
+    font-size: 52px;
+    font-weight: 400;
+    letter-spacing: -0.03em;
+    line-height: 1;
   }
-  .card:hover .fill-bg,
-  .card:focus-visible .fill-bg {
-    fill: var(--bg-raised);
+  .head p {
+    color: var(--muted);
+    font-size: 15px;
+    white-space: nowrap;
   }
-  .fill-cream {
-    fill: var(--cream);
+  #photography .head {
+    margin-bottom: 18px;
   }
-  .grat {
-    stroke-width: 0.8;
-    opacity: 0.45;
+  #photography .head + :global(.explorer .panels) {
+    gap: 12px;
   }
-  .text-lines,
-  .faint {
-    opacity: 0.45;
+  .more {
+    display: inline-block;
+    margin-top: 24px;
+    padding-bottom: 2px;
+    border-bottom: 1px solid var(--line);
+    font-size: 14px;
+    text-decoration: none;
+    transition:
+      border-color 150ms ease,
+      color 150ms ease;
   }
-  .fill-accent {
-    fill: var(--accent);
-  }
-
-  /* Games: the cog behind the controller turns slowly while hovered */
-  .gear {
-    transform-origin: 60px 46px;
-    transform-box: view-box;
-  }
-  .game-card:is(:hover, :focus-visible) .gear {
-    animation: spin 9s linear infinite;
-  }
-  @keyframes spin {
-    to {
-      transform: rotate(360deg);
-    }
-  }
-
-  /* Book: three pages turn while hovered */
-  .page {
-    transform-origin: 60px 0;
-    transform-box: view-box;
-  }
-  .book-card:is(:hover, :focus-visible) .page {
-    animation: turn 2.4s cubic-bezier(0.5, 0, 0.4, 1) infinite;
-  }
-  .book-card:is(:hover, :focus-visible) .page:nth-of-type(5) {
-    animation-delay: 0.8s;
-  }
-  .book-card:is(:hover, :focus-visible) .page:nth-of-type(6) {
-    animation-delay: 1.6s;
-  }
-  @keyframes turn {
-    0% {
-      transform: scaleX(1);
-    }
-    45%,
-    100% {
-      transform: scaleX(-1);
-    }
+  .more:hover {
+    border-color: var(--accent);
+    color: var(--accent);
   }
 
-  /* LEGO: three bricks drop onto the base brick and lift off again while hovered */
-  .brick :global(.b-face) {
-    stroke: none;
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px 26px;
   }
-  .brick :global(.b-tan) { fill: var(--b-tan); }
-  .brick :global(.b-tan-l) { fill: var(--b-tan-l); }
-  .brick :global(.b-tan-r) { fill: var(--b-tan-r); }
-  .brick :global(.b-sage) { fill: var(--b-sage); }
-  .brick :global(.b-sage-l) { fill: var(--b-sage-l); }
-  .brick :global(.b-sage-r) { fill: var(--b-sage-r); }
-  .brick :global(.b-cream) { fill: var(--b-cream); }
-  .brick :global(.b-cream-l) { fill: var(--b-cream-l); }
-  .brick :global(.b-cream-r) { fill: var(--b-cream-r); }
-  .brick :global(.ln) {
-    fill: none;
-    stroke: var(--bg);
-    stroke-width: 0.8;
+  .grid.two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 34px;
   }
-  .brick :global(.ln.b-tan-l),
-  .brick :global(.ln.b-sage-l),
-  .brick :global(.ln.b-cream-l) {
-    stroke: var(--bg);
+
+  /* ── Research: one screen, four equal rows ── */
+  #research {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    height: 100svh;
+    min-height: 780px;
+    padding-bottom: 32px;
   }
-  .brick :global(.stud) {
-    fill: var(--cream);
+  .papers {
+    display: grid;
+    flex: 1;
+    grid-template-rows: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    min-height: 0;
   }
-  .b2 :global(.stud),
-  .b0 :global(.stud) {
-    fill: var(--b-tan);
+  .papers a {
+    display: grid;
+    grid-template-columns: 222px minmax(0, 1fr) 220px;
+    gap: 32px;
+    align-items: center;
+    height: 100%;
+    padding: 14px 34px 14px 16px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    border-radius: 30px;
+    background: var(--sheet);
+    color: inherit;
+    text-decoration: none;
+    transition: border-color 200ms ease;
   }
-  .b1 :global(.stud) {
-    fill: var(--b-sage);
+  .chart {
+    display: grid;
+    height: 100%;
+    min-height: 0;
+    padding: 14px 16px;
+    border-radius: 18px;
+    background: var(--bg);
   }
-  .b3 :global(.stud) {
-    fill: var(--b-cream);
+  .chart :global(> svg) {
+    height: 100%;
+    max-height: none;
+    min-height: 0;
   }
-  .b1,
-  .b2,
-  .b3 {
-    opacity: 0;
-    transform: translateY(-22px);
-    transform-box: view-box;
+  h3 {
+    font-size: clamp(26px, 2.64vw, 38px);
+    font-weight: 400;
+    letter-spacing: -0.025em;
+    line-height: 1.1;
+    transition: color 200ms ease;
   }
-  .lego-card:is(:hover, :focus-visible) :is(.b1, .b2, .b3) {
-    animation: stack 3.6s ease-in-out infinite;
+  .title {
+    padding-left: 12px;
   }
-  .lego-card:is(:hover, :focus-visible) .b2 {
-    animation-delay: 0.25s;
+  .title p {
+    margin-top: 8px;
+    color: var(--project-body);
+    font-size: clamp(15px, 1.25vw, 18px);
+    line-height: 1.5;
   }
-  .lego-card:is(:hover, :focus-visible) .b3 {
-    animation-name: stack-top;
-    animation-delay: 0.5s;
+  .inst {
+    display: grid;
+    justify-items: end;
+    gap: 10px;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.45;
+    text-align: right;
   }
-  @keyframes stack {
-    0% { opacity: 0; transform: translateY(-22px); }
-    15%, 60% { opacity: 1; transform: none; }
-    80%, 100% { opacity: 0; transform: translateY(-22px); }
+  .inst span {
+    display: block;
+    color: var(--text);
   }
-  @keyframes stack-top {
-    0%, 5% { opacity: 0; transform: translateY(-22px); }
-    22%, 55% { opacity: 1; transform: none; }
-    72%, 100% { opacity: 0; transform: translateY(-22px); }
+  .inst :global(.logo-tile) {
+    border: 1px solid var(--line);
   }
-  @media (prefers-reduced-motion: reduce) {
-    .card .page,
-    .card .brick,
-    .card .gear {
-      animation: none !important;
+  @media (hover: hover) and (pointer: fine) {
+    .papers a:hover {
+      border-color: var(--accent);
+    }
+    .papers a:hover h3 {
+      color: var(--accent);
+    }
+  }
+  .papers a:active {
+    background: color-mix(in srgb, var(--accent) 6%, var(--sheet));
+  }
+
+  /* ── About ── */
+  #about .head {
+    margin-bottom: 36px;
+  }
+  .about {
+    display: grid;
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+    gap: 56px;
+    align-items: start;
+  }
+  .me {
+    display: grid;
+    grid-template-columns: 120px minmax(0, 1fr);
+    column-gap: 30px;
+  }
+  .portrait {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+  .bio p {
+    color: var(--project-body);
+    font-size: 19.5px;
+    line-height: 1.64;
+  }
+  .bio p + p {
+    margin-top: 15px;
+  }
+  .way {
+    grid-column: 2;
+    margin-top: 44px;
+  }
+  .way h3 {
+    margin-bottom: 6px;
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    line-height: 1.55;
+    text-transform: uppercase;
+  }
+  .way li {
+    display: grid;
+    grid-template-columns: 58px 1fr;
+    gap: 10px;
+    padding: 13px 0;
+    border-top: 1px solid var(--line);
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .year,
+  .way small {
+    color: var(--muted);
+  }
+  .way small {
+    display: block;
+    font-size: 13px;
+  }
+  .way a {
+    text-decoration: underline transparent;
+    text-underline-offset: 4px;
+    transition: text-decoration-color 200ms ease;
+  }
+  .way a:hover {
+    text-decoration-color: var(--accent);
+  }
+
+  /* ── Between an iPhone and a laptop ── */
+  @media (max-width: 1100px) {
+    .sec {
+      scroll-margin-top: 0;
+    }
+    .grid:not(.two) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    #research {
+      height: auto;
+    }
+    .papers a {
+      grid-template-columns: 200px minmax(0, 1fr) auto;
+      gap: 24px;
+    }
+    .papers .title {
+      padding-left: 0;
+    }
+    .papers .inst p {
+      display: none;
+    }
+    .about {
+      grid-template-columns: 1fr;
     }
   }
 
-  /* Phones: the cards stack, with the drawing beside the words */
-  @media (max-width: 600px) {
-    .hello {
-      padding-top: 61px;
+  /* ── iPhone ── */
+  @media (max-width: 760px) {
+    :global(.site:has(> main > .home)) {
+      --gutter: 16px;
+      padding-left: 0;
     }
-    h1 {
-      font-size: 28px;
-    }
-    .avatar {
-      width: 43px;
-      height: 43px;
-      margin: 0 6px;
-      vertical-align: -9px;
+    .hero {
+      min-height: 0;
+      padding: 56px 0 34px;
     }
     .role {
-      margin-top: 6px;
-      font-size: 20px;
+      font-size: 18px;
     }
     .cursor {
-      height: 20px;
+      height: 22px;
     }
     .where {
-      margin-top: 18px;
+      margin: 6px 0 14px;
       font-size: 13px;
     }
-    .links {
-      gap: 16px;
-      margin-top: 20px;
+    h1 {
+      margin-left: 0;
+      font-size: 17.6vw;
     }
-    .links a {
-      width: 20px;
-      height: 20px;
+    .cue {
+      display: none;
     }
-    .links svg {
-      width: 18px;
-      height: 18px;
+    .sec {
+      min-height: 0;
+      padding: 18px 0 48px;
+      scroll-margin-top: 54px;
     }
-    .cards {
+    .head,
+    #photography .head,
+    #about .head {
       gap: 12px;
-      padding-top: 24px;
+      margin-bottom: 18px;
     }
-    .card h2 {
-      font-size: 16.5px;
+    h2 {
+      font-size: 26px;
     }
-    /* Two by two, the drawing above the words */
-    .cards {
-      grid-template-columns: 1fr 1fr;
+    .head p {
+      font-size: clamp(10.5px, 3.33vw, 13px);
     }
-    /* Phones keep the wider, shorter cards for readability */
-    .card {
-      display: block;
-      aspect-ratio: auto;
-      padding: 8px 12px 12px;
+    .grid:not(.two) {
+      gap: 14px 12px;
     }
-    .card svg {
-      height: 90px;
+    .grid.two {
+      grid-template-columns: 1fr;
+      gap: 16px;
     }
-    .lego-card svg {
-      transform: translateY(-14px) scale(1.12);
+    #research {
+      min-height: 0;
+      padding-bottom: 48px;
     }
-    .card h2 {
-      margin-top: 6px;
+    .papers {
+      display: grid;
+      grid-template-rows: none;
+      gap: 10px;
     }
-  }
+    .papers a {
+      grid-template-columns: 84px minmax(0, 1fr);
+      gap: 12px;
+      min-height: 116px;
+      padding: 10px 14px 10px 10px;
+      border-radius: 16px;
+    }
+    .chart {
+      height: auto;
+      padding: 7px;
+      border-radius: 10px;
+    }
+    .papers .title p {
+      margin-top: 3px;
+      font-size: 12.5px;
+      line-height: 1.5;
+    }
+    .papers h3 {
+      font-size: 16px;
+    }
+    .papers .inst {
+      display: none;
+    }
+    .about {
+      gap: 22px;
+    }
+    .me {
+      grid-template-columns: 1fr;
+      row-gap: 16px;
+    }
+    .portrait {
+      width: 84px;
+      height: 84px;
+    }
+    .bio p {
+      font-size: 15px;
+    }
+    .way {
+      grid-column: 1;
+      margin-top: 8px;
+    }
+    .way li {
+      font-size: 14px;
+    }
   }
 </style>
