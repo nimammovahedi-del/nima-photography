@@ -9,7 +9,10 @@
   --rose: #c98f7f; /* "wrong" and "no" on the project drawings */
 
   /* 500px-style neutral near-black, with the palette used as small accents */
+  --frame: #0c0c0e; /* the dark rim around the page panel */
   --bg: #18181b; /* the grey shared by every page (was near-black #0b0b0b) */
+  --sheet: #1e1e22; /* cards on the home page */
+  --faint: #7d7d7a; /* small lines and marks, never text */
   --bg-raised: #222226;
   --card: #26262a;
   --text: #f7f7f5;
@@ -37,6 +40,15 @@
   --visited-hover: #ffffff;
   --visited-soft: #efe8d2;
   --visited-dim: #8c836a;
+  --land-elsewhere: #d8cdae; /* on a region strip: countries you've been to in another region */
+  --land-dim-edge: #4c4739;
+  --pin: var(--accent); /* city pins… */
+  --pin-quiet: var(--accent-deep); /* …the ones beside the selected city… */
+  --pin-country: var(--cream); /* …and country names */
+  --pin-halo: rgb(164 189 186 / 0.35);
+  --leader: rgb(239 232 210 / 0.85);
+  --leader-edge: rgb(11 11 11 / 0.7);
+  --map-shade: 14 14 14; /* behind the controls laid over a map */
   --label-bg: rgb(11 11 11 / 0.88);
 
   --film-bg: #100f0d;
@@ -47,6 +59,9 @@
   --gutter: 16px;
   --gap: 8px;
   --max: 1440px;
+  --rim-w: 12px; /* width of the frame around the page */
+  --rim-r: 26px;
+  --nav-h: 66px; /* what the pinned section tabs take up at the top of the screen */
   /* Motion — strong custom curves (built-in CSS easings are too weak) */
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1); /* entering / exiting, UI feedback */
   --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1); /* moving on screen */
@@ -57,30 +72,57 @@
   color-scheme: dark;
 }
 
-/* Light mode: the toggle in the top bar sets data-theme="light" on <html> (dark is the default).
-   Only the page surface and text change; the maps, the globes and the Film pages keep their own
-   colours. */
+/* Light mode is what visitors get unless they pick dark: BaseLayout's inline script sets
+   data-theme="light" on <html>. The Film pages keep their own dark colors. */
 :root[data-theme='light'] {
-  --bg: #f4f2ea;
-  --bg-raised: #ebe8dc;
-  --card: #ebe8dc;
-  --text: #121210;
-  --muted: #55554f;
-  --nav: #3a3a35;
-  --line: #d9d5c6;
+  --frame: #151b1b;
+  --bg: #f2f3ee;
+  --bg-raised: #e7e8e2;
+  --sheet: #fafaf7;
+  --card: #fafaf7;
+  --text: #1a1a1a;
+  --muted: #5c5e59;
+  --faint: #8b8d86;
+  --nav: #2e2f2c;
+  --line: #dcddd6;
   --accent: #4f6f6b;
   --accent-deep: #6f8e8a;
   --accent-soft: rgb(79 111 107 / 0.1);
-  --on-accent: #f4f2ea;
-  --project-body: #2c2c28;
-  --frame-edge: #cdc8b8;
-  --frame-shadow: rgb(60 50 30 / 0.14);
+  --on-accent: #fafaf7;
+  --tan: #756538; /* tan, deep enough to read on paper */
+  --project-body: #2e2f2c;
+  --frame-edge: #cfd0c8;
+  --frame-shadow: rgb(40 44 38 / 0.14);
+
+  /* Maps in light: pale sea, sand land, your countries in sage */
+  --sea: #e6e8e1;
+  --sea-light: #e6e8e1;
+  --land: #cbc4a9;
+  --land-edge: #b3ab8e;
+  --land-dim: #d8d3bf;
+  --land-dim-edge: #c5bea5;
+  --land-elsewhere: #4f6f6b;
+  --graticule: #dddfd7;
+  --rim: rgb(179 171 142 / 0.4);
+  --visited: #4f6f6b;
+  --visited-edge: #dfe3da;
+  --visited-hover: #3b5853;
+  --visited-soft: #4f6f6b;
+  --visited-dim: #9eada5;
+  --pin: #1a1a1a;
+  --pin-quiet: #8fa39e;
+  --pin-country: #1a1a1a;
+  --pin-halo: rgb(79 111 107 / 0.35);
+  --leader: rgb(26 26 26 / 0.85);
+  --leader-edge: rgb(250 250 247 / 0.75);
+  --map-shade: 242 243 238;
+  --label-bg: rgb(250 250 247 / 0.93);
   color-scheme: light;
 }
 
-/* The maps, the 3D cameras and the full-screen photo viewer stay dark in light mode, so the words
-   on them keep their dark-mode colours too. */
-:root[data-theme='light'] :is(.explorer, .country-map, .cameras .card, .pswp) {
+/* The 3D cameras and the full-screen photo viewer stay dark in light mode, so the words on them
+   keep their dark-mode colors too. */
+:root[data-theme='light'] :is(.cameras .card, .pswp) {
   --bg: #18181b;
   --bg-raised: #222226;
   --card: #26262a;
@@ -91,6 +133,8 @@
   --accent-deep: var(--grey-green);
   --accent-soft: rgb(164 189 186 / 0.1);
   --on-accent: #0b0b0b;
+  --tan: #b0a27c;
+  --label-bg: rgb(11 11 11 / 0.88);
   color: var(--text);
 }
 
@@ -109,11 +153,39 @@
 
 html {
   -webkit-text-size-adjust: 100%;
+  background: var(--frame);
+}
+@media (max-width: 760px) {
+  :root {
+    --rim-w: 6px;
+    --rim-r: 20px;
+  }
+}
+@media (max-width: 1000px) {
+  :root {
+    --nav-h: 59px;
+  }
+}
+
+/* Every page is a paper panel with rounded corners inside the dark frame (the page's own
+   background). `clip` rounds the corners without becoming a scroller, so sticky parts still stick. */
+.site {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 2 * var(--rim-w));
+  min-height: calc(100svh - 2 * var(--rim-w));
+  border-radius: var(--rim-r);
+  background: var(--bg);
+  overflow: clip;
+}
+.site > main {
+  flex: 1 0 auto;
+  width: 100%;
 }
 
 body {
   margin: 0;
-  background: var(--bg);
+  padding: var(--rim-w);
   color: var(--text);
   font-family: var(--font);
   font-size: 16px;
@@ -238,18 +310,21 @@ a.accent:hover {
   animation-timing-function: var(--ease-out);
 }
 ::view-transition-group(site-bar),
+::view-transition-group(site-tabs),
 ::view-transition-group(photo-tabs),
 ::view-transition-new(site-bar),
+::view-transition-new(site-tabs),
 ::view-transition-new(photo-tabs) {
   animation: none;
 }
 /* The old bar is swapped for the new one at once (only the current tab differs), never blended. */
 ::view-transition-old(site-bar),
+::view-transition-old(site-tabs),
 ::view-transition-old(photo-tabs) {
   display: none;
 }
-/* Opening a camera from the About page (or going back): its picture grows into the camera page's
-   camera, and shrinks back into its card (see pages/about). */
+/* Opening a camera from the Cameras page (or going back): its picture grows into the camera page's
+   camera, and shrinks back into its card (see pages/photography/cameras). */
 ::view-transition-group(*.camera-model) {
   animation-duration: 550ms;
   animation-timing-function: var(--ease-in-out);
@@ -262,11 +337,22 @@ a.accent:hover {
 
 /* ── Film theme ─────────────────────────────── */
 body.film {
+  --tan: #b0a27c;
+  --film-frame: #b0a27c;
   --bg: var(--film-bg);
   --text: var(--film-text);
   --muted: var(--film-muted);
+  --nav: var(--film-text);
+  --bg-raised: #1c1915;
+  --sheet: #1c1915;
+  --card: #1c1915;
+  --faint: #7f7866;
   --line: #2a2620;
   --accent: var(--tan);
+  --accent-deep: var(--khaki);
+  --on-accent: var(--film-bg);
+  color: var(--text);
+  color-scheme: dark;
 }
 
 /* Subtle grain, drawn with an SVG noise filter (no image download). */
@@ -288,7 +374,7 @@ body.film::after {
 
 /* Pinching out of a country's map: everything around the map fades as the page hands over to
    the home page's region map (see CountryMap.astro). */
-html.pinch-leaving :is(.site-header, main > :not(.place), footer),
+html.pinch-leaving :is(.site-header, .tabs, .photo-tabs, main > :not(.place), footer),
 html.pinch-leaving .place > :not(.country-map) {
   opacity: 0;
   transition: opacity 260ms ease;
@@ -310,14 +396,4 @@ html.map-arrived .place > :not(.country-map) {
   html.map-arrived .place > :not(.country-map) {
     animation: none;
   }
-}
-
-/* Research and Projects sit on a lighter grey than the photo pages. A page opts in by putting
-   data-tone="grey" on any element; the photo pages stay on near-black. */
-html:not([data-theme='light']):has([data-tone='grey']) {
-  --bg: #18181b;
-  --bg-raised: #222226;
-  --card: #26262a;
-  --line: #303036;
-  --sea: #18181b;
 }

@@ -58,7 +58,7 @@ const heading = sub ?? (view === 'all' ? 'All photos' : category.label);
 ---
 
 <BaseLayout
-  title={view === 'landing' ? category.label : `${heading} — ${category.label}`}
+  title={view === 'landing' ? category.label : `${heading} · ${category.label}`}
   description={`${sub ?? category.label} photography by ${site.name}.`}
 >
   {
@@ -87,7 +87,7 @@ const heading = sub ?? (view === 'all' ? 'All photos' : category.label);
         {photos.length ? (
           <Gallery photos={photos} label={`${heading} photographs`} />
         ) : (
-          <p class="empty">No {sub} photos yet — check back soon.</p>
+          <p class="empty">No {sub} photos yet. Check back soon.</p>
         )}
       </>
     )
