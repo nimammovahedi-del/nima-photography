@@ -5,7 +5,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import AboutNow from '../components/AboutNow.astro';
 import HomeCard from '../components/HomeCard.astro';
 import RegionExplorer from '../components/RegionExplorer.astro';
-import SectionRail from '../components/SectionRail.astro';
+import SectionSpy from '../components/SectionSpy.astro';
 import AppLogo from '../components/projects/AppLogo.astro';
 import InstitutionLogo from '../components/research/InstitutionLogo.astro';
 import PaperMini from '../components/research/PaperMini.astro';
@@ -18,11 +18,11 @@ const [first, last] = site.name.split(' ');
 ---
 
 <BaseLayout description={`Research, projects, games and photography by ${site.name}.`}>
-  <SectionRail />
+  <SectionSpy />
   <div class="home">
     <header class="hero">
       <p class="role">
-        I am a <b data-roles={JSON.stringify(home.roles)}>{home.roles[0]}</b><span class="cursor" aria-hidden="true"></span>
+        I am <span data-article>a</span> <b data-roles={JSON.stringify(home.roles)}>{home.roles[0]}</b><span class="cursor" aria-hidden="true"></span>
       </p>
       <p class="where">{home.location}</p>
       <h1><span>{first}</span> <span>{last}</span></h1>
@@ -154,15 +154,21 @@ const [first, last] = site.name.split(' ');
 </BaseLayout>
 
 <script>
-  // "I am a ___": types each role, pauses, deletes it, then the next.
+  // "I am a ___" ("an" before a vowel): types each role, pauses, deletes it, then the next.
   const role = document.querySelector<HTMLElement>('[data-roles]');
   if (role && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const article = document.querySelector('[data-article]');
     const roles: string[] = JSON.parse(role.dataset.roles!);
     let i = 0, n = roles[0].length, deleting = true, wait = 22;
     setInterval(() => {
       if (wait) return void wait--;
       if (deleting) {
-        if (--n <= 0) { deleting = false; i = (i + 1) % roles.length; wait = 3; }
+        if (--n <= 0) {
+          deleting = false;
+          i = (i + 1) % roles.length;
+          wait = 3;
+          if (article) article.textContent = /^[aeiou]/i.test(roles[i]) ? 'an' : 'a';
+        }
       } else if (++n >= roles[i].length) { n = roles[i].length; deleting = true; wait = 22; }
       role.textContent = roles[i].slice(0, n);
     }, 70);
@@ -170,11 +176,10 @@ const [first, last] = site.name.split(' ');
 </script>
 
 <style>
-  /* The home page leaves room for the rail at its left; the header and footer share its column. */
+  /* The home page has wider margins; the header and footer share its column. */
   :global(.site:has(> main > .home)) {
-    --gutter: 40px;
-    --max: 1720px;
-    padding-left: 64px;
+    --gutter: 72px;
+    --max: 1784px;
   }
   :global(main:has(> .home)) {
     padding-bottom: 0;
@@ -328,7 +333,7 @@ const [first, last] = site.name.split(' ');
   .grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 22px 26px;
+    gap: 16px 26px;
   }
   .grid.two {
     grid-template-columns: repeat(2, minmax(0, 1fr));
