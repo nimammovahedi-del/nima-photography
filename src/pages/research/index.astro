@@ -2,32 +2,8 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import InstitutionLogo from '../../components/research/InstitutionLogo.astro';
 import { institutions, papers } from '../../data/research/papers';
-import { states } from '../../data/research/fdi-states';
-import { provinces, type Group } from '../../data/research/iran-provinces';
+import PaperMini from '../../components/research/PaperMini.astro';
 import '../../styles/research.css';
-
-// Mini versions of each paper's key chart, drawn from the same data as the paper pages.
-// Paper 4: restriction level (x) vs FDI tier (y), circle area = number of states.
-const cells: { x: number; y: number; n: number }[] = [];
-for (let x = 1; x <= 4; x++)
-  for (let y = 1; y <= 5; y++) {
-    const n = states.filter((s) => s.level === x && s.tier === y).length;
-    if (n) cells.push({ x, y, n });
-  }
-const maxN = Math.max(...cells.map((c) => c.n));
-
-// Paper 2: Iran's provinces coloured by majority group, same colours as the paper page.
-const groups: [Group, string, string][] = [
-  ['persian', 'Persian', 'var(--r-neutral)'],
-  ['azeri', 'Azeri', 'var(--r-c1)'],
-  ['kurd', 'Kurd', 'var(--r-c2)'],
-  ['lur', 'Lur', 'var(--r-c3)'],
-  ['arab', 'Arab', 'var(--r-c4)'],
-  ['baloch', 'Baloch', 'var(--r-c5)'],
-  ['turkmen', 'Turkmen', 'var(--r-c6)'],
-];
-const groupColor = Object.fromEntries(groups.map(([g, , c]) => [g, c]));
-const groupIndex = Object.fromEntries(groups.map(([g], k) => [g, k]));
 ---
 
 <BaseLayout title="Research" description="Political science papers by Nima Movahedi on courts, power-sharing, AI in the courtroom and foreign investment.">
@@ -42,64 +18,7 @@ const groupIndex = Object.fromEntries(groups.map(([g], k) => [g, k]));
         <li>
           <a class="prow" href={`/research/${p.slug}`} data-row>
             <div class="mini" aria-hidden="true">
-              {p.slug === 'judicial-arms-race' && (
-                <svg viewBox="0 0 200 120">
-                  <text x="0" y="12">Court</text>
-                  <text x="200" y="12" text-anchor="end">Statutes</text>
-                  <line class="a-draw" pathLength="1" x1="22" y1="30" x2="178" y2="104" style="stroke:var(--r-de)" />
-                  <line class="a-draw" pathLength="1" x1="22" y1="67" x2="178" y2="67" style="stroke:var(--r-tx);--i:1" />
-                  <line class="a-draw" pathLength="1" x1="22" y1="104" x2="178" y2="30" style="stroke:var(--r-nv);--i:2" />
-                  {[30, 67, 104].map((y, k) => (
-                    <>
-                      <circle cx="22" cy={y} r="5" style={`fill:var(--r-${['de', 'tx', 'nv'][k]})`} />
-                      <circle cx="178" cy={[104, 67, 30][k]} r="5" style={`fill:var(--r-${['de', 'tx', 'nv'][k]})`} />
-                    </>
-                  ))}
-                </svg>
-              )}
-              {p.slug === 'iran-power-sharing' && (
-                <svg viewBox="0 0 200 120">
-                  <svg x="0" y="0" width="132" height="120" viewBox="0 0 654 593">
-                    {provinces.map((pr) => (
-                      <path class="a-fade prov" d={pr.d} style={`fill:${groupColor[pr.group]};--i:${groupIndex[pr.group]}`} />
-                    ))}
-                  </svg>
-                  {groups.map(([, label, c], k) => (
-                    <>
-                      <rect x="146" y={6 + k * 16} width="8" height="8" rx="2" style={`fill:${c}`} />
-                      <text x="160" y={14 + k * 16}>{label}</text>
-                    </>
-                  ))}
-                </svg>
-              )}
-              {p.slug === 'before-the-bench' && (
-                <svg viewBox="0 0 200 120">
-                  {[
-                    ['ChatGPT-4', 58],
-                    ['Llama 2', 88],
-                    ['Lexis+ AI', 17],
-                    ['Westlaw AI', 34],
-                  ].map(([t, v], k) => (
-                    <>
-                      <text x="0" y={14 + k * 29}>{t}</text>
-                      <rect x="0" y={19 + k * 29} width="200" height="6" rx="2" class="track" />
-                      <rect class="a-grow-x" x="0" y={19 + k * 29} width={(v as number) * 2} height="6" rx="2" style={`fill:var(--r-neg);--i:${k}`} />
-                      <text x="200" y={14 + k * 29} text-anchor="end" class="ink">{v}%</text>
-                    </>
-                  ))}
-                </svg>
-              )}
-              {p.slug === 'chinese-fdi' && (
-                <svg viewBox="0 0 200 120">
-                  <line x1="30" y1="4" x2="30" y2="104" class="axis" />
-                  <line x1="30" y1="104" x2="200" y2="104" class="axis" />
-                  <text x="200" y="118" text-anchor="end">Stricter rules →</text>
-                  <text x="0" y="10">FDI</text>
-                  {cells.map((c, k) => (
-                    <circle class="a-pop" cx={30 + c.x * 40 - 14} cy={104 - c.y * 19.5 + 9} r={2.5 + 7 * Math.sqrt(c.n / maxN)} style={`fill:var(--r-heat-${c.x});--i:${k}`} />
-                  ))}
-                </svg>
-              )}
+              <PaperMini slug={p.slug} />
             </div>
 
             <div class="body">
@@ -123,23 +42,6 @@ const groupIndex = Object.fromEntries(groups.map(([g], k) => [g, k]));
     }
   </ol>
 </BaseLayout>
-
-<script>
-  // The mini chart in a row rebuilds when the row is hovered or focused; nothing moves on its own.
-  const last = new WeakMap<Element, number>();
-  document.querySelectorAll<HTMLElement>('[data-row]').forEach((row) => {
-    const play = () => {
-      const now = performance.now();
-      if (now - (last.get(row) ?? -1e9) < 2000) return;
-      last.set(row, now);
-      row.classList.remove('play');
-      void row.offsetWidth;
-      row.classList.add('play');
-    };
-    row.addEventListener('pointerenter', (e) => e.pointerType === 'mouse' && play());
-    row.addEventListener('focus', play);
-  });
-</script>
 
 <style>
   .rhead {
@@ -189,37 +91,6 @@ const groupIndex = Object.fromEntries(groups.map(([g], k) => [g, k]));
     .mini {
       order: 0;
     }
-  }
-  .mini svg {
-    display: block;
-    width: 100%;
-    height: auto;
-    max-height: 140px;
-    overflow: visible;
-    font-family: var(--font);
-  }
-  .mini text {
-    fill: var(--muted);
-    font-size: 11px;
-  }
-  .mini text.ink {
-    fill: var(--text);
-  }
-  .mini line {
-    stroke-width: 3;
-    stroke-linecap: round;
-  }
-  .mini line.axis {
-    stroke: var(--line);
-    stroke-width: 1;
-  }
-  .mini .prov {
-    stroke: var(--r-surface);
-    stroke-width: 6;
-    stroke-linejoin: round;
-  }
-  .mini .track {
-    fill: var(--r-grid);
   }
   .body {
     min-width: 0;

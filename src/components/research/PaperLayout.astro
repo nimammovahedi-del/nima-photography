@@ -21,7 +21,7 @@ const next = papers[(idx + 1) % papers.length];
 
 <BaseLayout title={p.title} description={p.summary}>
   <article class="paper" data-paper={slug}>
-    <a class="back" href="/research">
+    <a class="back" href="/#research">
       <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.5" /></svg>
       Research
     </a>
@@ -373,7 +373,7 @@ const next = papers[(idx + 1) % papers.length];
     }
     .rail .num {
       font-variant-numeric: tabular-nums;
-      opacity: 0.6;
+      opacity: 0.9;
     }
   }
   .content {
