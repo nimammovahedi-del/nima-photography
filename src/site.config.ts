@@ -196,11 +196,11 @@ export type SortedPlace = (typeof sortedPlaces)[number];
 
 export const sortedSubs = (subs: readonly string[]) => [...subs].sort(byName);
 
-// Home page, About section: the four cards at the right. Change the book, song, rank or set whenever you like.
+// Home page, About section: the four cards at the right. Change the book, rank or set whenever you like
+// (the songs on the record are in src/data/songs.ts).
 // Images live in public/about/.
 export const aboutNow = {
   reading: { title: 'Dune', by: 'Frank Herbert', cover: '/about/dune.jpg' },
-  listening: { title: 'Black', by: 'Pearl Jam', album: 'Ten', cover: '/about/ten.jpg' },
   rank: { game: 'Overwatch 2', rank: 'Diamond 2', icon: '/about/ow-diamond.png' },
   lego: {
     name: 'UCS Venator-Class Republic Attack Cruiser',
