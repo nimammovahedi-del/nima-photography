@@ -12,6 +12,12 @@ import { STRIP_H, STRIP_W, stripView } from '../lib/strip';
 
 // Wide strip (about the shape of a panel on a laptop). The region is framed at the right-hand end,
 // clear of the caption; on narrower screens the strip is cropped from the left (xMax…slice).
+interface Props {
+  /** The home page's taller, rounder strips. */
+  home?: boolean;
+}
+const { home = false } = Astro.props;
+
 const W = 1600;
 const H = 350;
 const BOX: [[number, number], [number, number]] = [
@@ -29,26 +35,43 @@ const snapshots = regions.map((r) => {
   } as Geometry;
   // Turn the globe to face the region, then fit it into the frame.
   const [lon, lat] = geoCentroid(target);
-  const projection = geoOrthographic().rotate([-lon, -lat]).fitExtent(BOX, target);
-  projection.clipExtent([
-    [0, 0],
-    [W, H],
-  ]);
-  const path = geoPath(projection).digits(1);
-  const shapes = panelCountries
-    .map((c) => {
-      const n = c.properties.name;
-      return { d: path(c) ?? '', cls: mine.has(n) ? 'visited' : visited.has(n) ? 'elsewhere' : '' };
-    })
-    .filter((s) => s.d)
-    .sort((a, b) => Number(!!a.cls) - Number(!!b.cls));
+  const draw = (w: number, h: number, box: typeof BOX) => {
+    const projection = geoOrthographic().rotate([-lon, -lat]).fitExtent(box, target);
+    projection.clipExtent([
+      [0, 0],
+      [w, h],
+    ]);
+    const path = geoPath(projection).digits(1);
+    const shapes = panelCountries
+      .map((c) => {
+        const n = c.properties.name;
+        return { d: path(c) ?? '', cls: mine.has(n) ? 'visited' : visited.has(n) ? 'elsewhere' : '' };
+      })
+      .filter((s) => s.d)
+      .sort((a, b) => Number(!!a.cls) - Number(!!b.cls));
+    return {
+      w,
+      h,
+      sphere: { cx: projection.translate()[0], cy: projection.translate()[1], r: projection.scale() },
+      graticule: path(geoGraticule10()) ?? '',
+      shapes,
+    };
+  };
+  // On an iPhone the strips are nearly square, so the same globe is framed again in their right
+  // half, clear of the words.
+  const list = inRegion.length <= 4 ? 152 : 210;
+  const phone: typeof BOX = [
+    [346 * 0.49, list * 0.1],
+    [346 * 0.96, list * 0.9],
+  ];
   return {
     name: r,
     slug: slugify(r),
     places: inRegion,
-    sphere: { cx: projection.translate()[0], cy: projection.translate()[1], r: projection.scale() },
-    graticule: path(geoGraticule10()) ?? '',
-    shapes,
+    views: [
+      { ...draw(W, H, BOX), cls: 'wide' },
+      ...(home ? [{ ...draw(346, list, phone), cls: 'tall' }] : []),
+    ],
   };
 });
 
@@ -78,21 +101,23 @@ const config = {
   } catch (e) {}
 </script>
 
-<div class="explorer" data-explorer data-config={JSON.stringify(config)}>
+<div class:list={['explorer', { home }]} data-explorer data-config={JSON.stringify(config)}>
   <ul class="panels">
     {
       snapshots.map((s) => (
         <li>
           <button type="button" class="panel map-ui" data-region={s.name} data-slug={s.slug}>
-            <svg class="map snap" viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
-              <circle class="sphere" cx={s.sphere.cx} cy={s.sphere.cy} r={s.sphere.r} />
-              <path class="graticule" d={s.graticule} />
-              <g class="land">
-                {s.shapes.map((c) => (
-                  <path class={c.cls || undefined} d={c.d} />
-                ))}
-              </g>
-            </svg>
+            {s.views.map((v) => (
+              <svg class:list={['map', 'snap', v.cls]} viewBox={`0 0 ${v.w} ${v.h}`} preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+                <circle class="sphere" cx={v.sphere.cx} cy={v.sphere.cy} r={v.sphere.r} />
+                <path class="graticule" d={v.graticule} />
+                <g class="land">
+                  {v.shapes.map((c) => (
+                    <path class={c.cls || undefined} d={c.d} />
+                  ))}
+                </g>
+              </svg>
+            ))}
             <span class="caption">
               <span class="name">{s.name}</span>
               <span class="list">{s.places.map((p) => p.name).join(' · ')}</span>
@@ -175,7 +200,7 @@ const config = {
   const insetFor = (el: Element) => {
     const r = el.getBoundingClientRect();
     // Rounded like the panels themselves, so the frame opens out of (and back into) the same shape.
-    return `inset(${r.top}px ${innerWidth - r.right}px ${innerHeight - r.bottom}px ${r.left}px round 12px)`;
+    return `inset(${r.top}px ${innerWidth - r.right}px ${innerHeight - r.bottom}px ${r.left}px round ${getComputedStyle(el).borderTopLeftRadius})`;
   };
 
   async function open(panel: HTMLElement, fromHistory = false, fromStrip?: Arrival) {
@@ -351,6 +376,8 @@ const config = {
     if (pushed && !fromHistory) {
       pushed = false;
       history.back();
+    } else if (!fromHistory && root.classList.contains('home')) {
+      history.replaceState(null, '', '#photography');
     }
     pushed = false;
   }
@@ -384,11 +411,12 @@ const config = {
       if (m && m.vw === innerWidth && m.vh === innerHeight) return m.rect;
     } catch {}
     const phone = innerWidth <= 640;
-    const TOP_PHONE = 173; // measured: the strip sits under the header, heading and back links
+    const TOP_PHONE = 256; // measured: the strip sits under the header, heading and back links
     const gutter = innerWidth >= 768 ? 32 : 16;
-    const width = Math.min(innerWidth - 2 * gutter, 1376);
+    const rim = innerWidth > 760 ? 12 : 6;
+    const width = Math.min(innerWidth - 2 * (rim + gutter), 1376);
     const height = phone ? (width * 9) / 16 : Math.min(380, Math.max(240, innerHeight * 0.38));
-    return { left: (innerWidth - width) / 2, top: phone ? TOP_PHONE : 189, width, height };
+    return { left: (innerWidth - width) / 2, top: phone ? TOP_PHONE : 261, width, height };
   }
 
   /** The globe camera that shows exactly what the strip shows, inside `r` on screen. */
@@ -485,8 +513,9 @@ const config = {
 
   root.querySelectorAll<HTMLElement>('.panel').forEach((p) => p.addEventListener('click', () => open(p)));
   backBtn.addEventListener('click', back);
-  stage.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') back();
+  // On the document: opening a country replaces the chip that had the focus, so it may be nowhere.
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && engine) back();
   });
   window.addEventListener('popstate', () => {
     if (engine) {
@@ -515,6 +544,8 @@ const config = {
   const uncover = () => document.documentElement.classList.remove('strip-return');
   if (linked) {
     history.replaceState({ explorer: linked.dataset.slug }, '');
+    // On the home page the strips are further down: closing the map should find them on screen.
+    if (root.classList.contains('home')) document.getElementById('photography')?.scrollIntoView({ behavior: 'instant' });
     const onMap = from && arrival.rect && from.region === linked.dataset.region;
     const to = toRegion ? 'region' : 'country';
     open(linked, true, onMap ? { place: from, rect: arrival.rect!, to } : undefined).finally(uncover);
@@ -571,7 +602,7 @@ const config = {
     cursor: pointer;
   }
   .snap :global(path.elsewhere) {
-    fill: #d8cdae;
+    fill: var(--land-elsewhere);
   }
   .panel::before {
     content: '';
@@ -580,6 +611,10 @@ const config = {
     z-index: 1;
     background: linear-gradient(90deg, rgb(11 11 11 / 0.92), rgb(11 11 11 / 0.35) 45%, transparent 70%);
     pointer-events: none;
+  }
+  /* In light mode the shade is the sea itself, and stops short of the places you've been. */
+  :global(:root[data-theme='light']) .panel::before {
+    background: linear-gradient(90deg, var(--sea) 24%, color-mix(in srgb, var(--sea) 0%, transparent) 46%);
   }
   .caption {
     position: absolute;
@@ -643,6 +678,101 @@ const config = {
   }
   .panel:active .cta {
     transform: scale(0.96);
+  }
+
+  /* ── The home page's strips ── */
+  .home {
+    padding-top: 0;
+  }
+  .home .panel {
+    height: 212px;
+    border-radius: 40px;
+    color: var(--text);
+  }
+  .home .caption {
+    left: 58px;
+    max-width: 440px;
+    gap: 0;
+  }
+  .home .name {
+    font-size: 60px;
+    letter-spacing: -0.02em;
+  }
+  .home .list {
+    margin-top: 6px;
+    font-size: 15px;
+    line-height: 1.55;
+  }
+  .home .cta {
+    padding: 6px 16px;
+    border-color: color-mix(in srgb, var(--text) 45%, transparent);
+    background: none;
+    color: var(--text);
+    font-size: 14px;
+    letter-spacing: 0;
+  }
+  .home .panel::before,
+  :global(:root[data-theme='light']) .home .panel::before {
+    background: linear-gradient(90deg, var(--sea) 24%, color-mix(in srgb, var(--sea) 0%, transparent) 46%);
+  }
+  /* On very wide screens the drawing stops growing, so the region isn't cropped. */
+  .home .snap.wide {
+    left: auto;
+    right: 0;
+    width: min(100%, 1290px);
+  }
+  @media (max-width: 1000px) {
+    .home .caption {
+      left: 36px;
+      max-width: 40%;
+    }
+    .home .name {
+      font-size: 44px;
+    }
+  }
+  .snap.tall {
+    display: none;
+  }
+  .snap.tall :global(.land path) {
+    stroke-width: 0.35;
+  }
+  @media (max-width: 760px) {
+    .home .snap.wide {
+      display: none;
+    }
+    .home .snap.tall {
+      display: block;
+    }
+    .home .panel::before,
+    :global(:root[data-theme='light']) .home .panel::before {
+      background: linear-gradient(90deg, var(--sea) 32%, color-mix(in srgb, var(--sea) 0%, transparent) 50%);
+    }
+    .home .panels {
+      gap: 14px;
+    }
+    .home .panel {
+      height: auto;
+      min-height: 150px;
+      border-radius: 22px;
+    }
+    .home .caption {
+      position: relative;
+      left: 0;
+      top: 0;
+      translate: none;
+      padding: 16px 18px;
+      max-width: 188px;
+    }
+    .home .name {
+      font-size: 28px;
+    }
+    .home .list {
+      display: block;
+      font-size: 12.5px;
+    }
+    .home .cta {
+      margin-top: 10px;
+    }
   }
 
   /* ── Full-screen stage ── */
@@ -711,7 +841,7 @@ const config = {
     gap: 8px 24px;
     padding: 14px var(--gutter) 30px;
     /* Solid enough behind the title that it reads over light land too. */
-    background: linear-gradient(to bottom, rgb(14 14 14 / 0.95) 55%, rgb(14 14 14 / 0));
+    background: linear-gradient(to bottom, rgb(var(--map-shade) / 0.95) 55%, rgb(var(--map-shade) / 0));
     pointer-events: none; /* the faded edge mustn't block dragging the map */
   }
   .bar > * {
@@ -773,7 +903,7 @@ const config = {
     z-index: 3;
     padding: 40px var(--gutter) max(16px, env(safe-area-inset-bottom));
     /* Solid enough behind the hint that it reads over light land too. */
-    background: linear-gradient(to top, rgb(14 14 14 / 0.95) 60%, rgb(14 14 14 / 0));
+    background: linear-gradient(to top, rgb(var(--map-shade) / 0.95) 60%, rgb(var(--map-shade) / 0));
     pointer-events: none;
   }
   .hint {

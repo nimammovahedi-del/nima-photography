@@ -3,7 +3,7 @@ export const site = {
   name: 'Nima Movahedi',
   tagline: 'Researcher, builder, photographer',
   intro:
-    'Architecture, places, landscapes and animals — mostly on a Canon EOS, with a smaller body of work in film simulation.',
+    'Architecture, places, landscapes and animals, mostly on a Canon EOS, with a smaller body of work in film simulation.',
   // The welcome line on the home page, above the region panels.
   welcome:
     'I photograph buildings, cities, wild places and the animals in them, wherever I travel.',
@@ -15,6 +15,7 @@ export const home = {
   tagline: 'Researcher, builder, photographer',
   roles: ['researcher', 'builder', 'photographer', 'backpacker', 'designer', 'graduate student'],
   location: 'Currently in Irvine, CA.',
+  city: 'Irvine, CA',
   links: [
     { icon: 'email', label: 'Email', href: 'mailto:movahedn@uci.edu' },
     { icon: 'github', label: 'GitHub', href: 'https://github.com/nimammovahedi-del' },
@@ -195,8 +196,7 @@ export type SortedPlace = (typeof sortedPlaces)[number];
 
 export const sortedSubs = (subs: readonly string[]) => [...subs].sort(byName);
 
-// The About page (top menu). A first draft from what's on the site; rewrite freely.
-// About page, right-hand column. Change the book, song, rank or set whenever you like.
+// Home page, About section: the four cards at the right. Change the book, song, rank or set whenever you like.
 // Images live in public/about/.
 export const aboutNow = {
   reading: { title: 'Dune', by: 'Frank Herbert', cover: '/about/dune.jpg' },
@@ -209,7 +209,7 @@ export const aboutNow = {
   },
 };
 
-// About page, "Along the way" list (newest first).
+// Home page, About section: "Along the way" list (newest first).
 export const aboutPath = [
   { year: '2026', place: 'London School of Economics and Political Science', href: 'https://www.lse.ac.uk/', what: 'Political Science' },
   { year: '2025', place: 'University of California, Irvine', href: 'https://uci.edu/', what: 'Political Science and History' },

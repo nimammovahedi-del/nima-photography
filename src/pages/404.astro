@@ -10,22 +10,22 @@ const words = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eig
 const count = (n: number) => words[n] ?? String(n);
 
 const sections = [
-  { href: '/research', label: 'Research', text: `${count(papers.length)} papers on courts, Iran and investment` },
+  { href: '/#research', label: 'Research', text: `${count(papers.length)} papers on courts, Iran and investment` },
   {
-    href: '/projects',
+    href: '/#projects',
     label: 'Projects',
     text: `${projects
       .slice(0, 3)
       .map((p) => p.name)
       .join(', ')} and more`,
   },
-  { href: '/games', label: 'Games', text: 'Umbara and Capy Time' },
-  { href: '/photography', label: 'Photography', text: 'Places, architecture, nature, animals, film' },
-  { href: '/about', label: 'About', text: 'Who I am and where I studied' },
+  { href: '/#games', label: 'Games', text: 'Umbara and Capy Time' },
+  { href: '/#photography', label: 'Photography', text: 'Places, architecture, nature, animals, film' },
+  { href: '/#about', label: 'About', text: 'Who I am and where I studied' },
 ];
 ---
 
-<BaseLayout grey title="Page not found" noindex>
+<BaseLayout title="Page not found" noindex>
   <section class="lost">
     <svg class="trail" viewBox="0 0 120 70" aria-hidden="true">
       <path d="M8 58c14-2 18-14 30-14s14 10 26 10 14-14 34-17" stroke-dasharray="3 5" />
@@ -111,7 +111,7 @@ const sections = [
     padding: 18px 44px 18px 20px;
     border: 1px solid var(--line);
     border-radius: 14px;
-    background: var(--bg-raised);
+    background: var(--sheet);
     text-decoration: none;
     transition: border-color 0.2s;
   }

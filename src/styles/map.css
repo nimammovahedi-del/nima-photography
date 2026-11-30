@@ -46,7 +46,7 @@
 /* Zoomed into a country: everything else steps back. */
 .map-ui.focus .land path {
   fill: var(--land-dim);
-  stroke: #4c4739;
+  stroke: var(--land-dim-edge);
 }
 .map-ui.focus .land path.visited {
   fill: var(--visited-dim);
@@ -97,7 +97,7 @@
   height: 14px;
   border: 2px solid var(--bg);
   border-radius: 50%;
-  background: var(--accent);
+  background: var(--pin);
   transition: transform 160ms var(--ease-out);
 }
 .map-ui .pin .label {
@@ -117,7 +117,7 @@
   top: -5px;
   width: 10px;
   height: 10px;
-  background: var(--cream);
+  background: var(--pin-country);
 }
 .map-ui .pin.country .label {
   font-size: 13px;
@@ -144,9 +144,9 @@
   top: 0;
   width: var(--ll, 0px);
   height: 1px;
-  background: rgb(239 232 210 / 0.85);
+  background: var(--leader);
   /* A dark edge either side, so the line shows over light land as well as dark sea. */
-  box-shadow: 0 0 0 1px rgb(11 11 11 / 0.7);
+  box-shadow: 0 0 0 1px var(--leader-edge);
   transform: rotate(var(--la, 0deg));
   transform-origin: 0 0;
   pointer-events: none;

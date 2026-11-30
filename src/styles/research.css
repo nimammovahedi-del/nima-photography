@@ -1,15 +1,6 @@
 /* Research pages: /research and one page per paper.
    Chart colours were checked with a colour-blindness validator on both surfaces.
-   Dark is the default; the light values sit under :root[data-theme="light"]. */
-
-/* Research pages sit on a lighter grey than the photo pages (Nima, 2026-11-02).
-   Cards and lines are lifted with it so they still read as a step up from the page.
-   This file only loads on research pages, so the rest of the site keeps its black. */
-:root:not([data-theme='light']) {
-  --bg: #18181b;
-  --bg-raised: #222226;
-  --line: #303036;
-}
+   The dark values come first; the light values sit under :root[data-theme="light"]. */
 
 :root {
   /* the three states in "The Judicial Arms Race" */
@@ -53,11 +44,12 @@
 }
 
 :root[data-theme='light'] {
+  --r-surface: var(--card);
   --r-de: #2a78d6;
   --r-tx: #b07400;
   --r-nv: #c43f70;
-  --r-pos: #13865e;
-  --r-neg: #d23f3e;
+  --r-pos: #117a55;
+  --r-neg: #c73534;
   --r-mix: #b07400;
   --r-seq-1: #dbe8f8;
   --r-seq-2: #a9c9ef;

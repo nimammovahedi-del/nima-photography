@@ -28,8 +28,8 @@ const toc = [
 ---
 
 <BaseLayout title={p.name} description={`${p.name}: ${p.tagline}`}>
-  <article class="page" data-tone="grey">
-    <nav class="back"><a href="/projects"><span aria-hidden="true">←</span> Projects</a></nav>
+  <article class="page">
+    <nav class="back"><a href="/#projects"><span aria-hidden="true">←</span> Projects</a></nav>
 
     {
       toc.length > 2 && (
@@ -170,7 +170,7 @@ const toc = [
       }
       <nav class="pager" aria-label="Other projects">
         <a href={`/projects/${prev.slug}`}><span aria-hidden="true">←</span> {prev.name}</a>
-        <a href="/projects">All projects</a>
+        <a href="/#projects">All projects</a>
         <a href={`/projects/${next.slug}`}>{next.name} <span aria-hidden="true">→</span></a>
       </nav>
     </footer>
@@ -266,7 +266,7 @@ const toc = [
       display: block;
       position: fixed;
       top: 128px;
-      left: max(24px, calc((100vw - var(--wide)) / 2 - 216px));
+      left: max(36px, calc((100vw - var(--wide)) / 2 - 208px));
       width: 176px;
       max-width: none;
       margin: 0;

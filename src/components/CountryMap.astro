@@ -219,7 +219,7 @@ const cityPins = place.cities.map((c) => {
       noteLeaving(fig, 'pinch', 0.4); // the home page's globe carries on from where this ends up
       document.documentElement.classList.add('pinch-leaving');
       show(0.4); // keeps shrinking as the page fades
-      setTimeout(() => location.assign(`/photography#${region}`), reduceMotion() ? 0 : 320);
+      setTimeout(() => location.assign(`/#${region}`), reduceMotion() ? 0 : 320);
     }
 
     // Trackpad pinch in Chrome, Firefox and Edge arrives as a wheel event with ctrlKey set.
@@ -343,7 +343,7 @@ const cityPins = place.cities.map((c) => {
   /* Neighbours step back so the country (in cream) is the focus — same look as the globe's zoom. */
   .neighbours path {
     fill: var(--land-dim);
-    stroke: #4c4739;
+    stroke: var(--land-dim-edge);
     stroke-width: 0.6;
   }
   .shape {
@@ -418,7 +418,7 @@ const cityPins = place.cities.map((c) => {
     height: 14px;
     border: 2px solid var(--bg);
     border-radius: 50%;
-    background: var(--accent);
+    background: var(--pin);
     transition:
       transform 220ms var(--ease-out),
       background-color 220ms ease,
@@ -431,9 +431,9 @@ const cityPins = place.cities.map((c) => {
     top: 0;
     width: var(--ll, 0px);
     height: 1px;
-    background: rgb(239 232 210 / 0.85);
+    background: var(--leader);
     /* A dark edge either side, so the line shows over light land as well as dark sea. */
-    box-shadow: 0 0 0 1px rgb(11 11 11 / 0.7);
+    box-shadow: 0 0 0 1px var(--leader-edge);
     transform: rotate(var(--la, 0deg));
     transform-origin: 0 0;
     pointer-events: none;
@@ -488,7 +488,7 @@ const cityPins = place.cities.map((c) => {
     transform: scale(1.45);
     box-shadow:
       0 0 0 3px var(--bg),
-      0 0 0 7px rgb(164 189 186 / 0.35);
+      0 0 0 7px var(--pin-halo);
   }
   .pin.active .label {
     border-left-color: var(--accent);
@@ -515,7 +515,7 @@ const cityPins = place.cities.map((c) => {
   }
   /* On a city page, the other pins step back (by colour, so their labels stay solid). */
   .pins:has(.active) .pin:not(.active) .dot {
-    background: var(--accent-deep);
+    background: var(--pin-quiet);
   }
   .pins:has(.active) .pin:not(.active) .label {
     color: var(--muted);

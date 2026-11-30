@@ -7,7 +7,7 @@ import { projects } from '../../data/projects';
 ---
 
 <BaseLayout title="Projects" description="Apps I've built: Ergo for LSAT practice, Unvault for getting through government processes, Check Congress for following Congress, Best Bricks for LEGO set value, and Federal Money Atlas for federal money by county.">
-  <header class="head" data-tone="grey">
+  <header class="head">
     <h1>Projects</h1>
   </header>
 
@@ -258,7 +258,7 @@ import { projects } from '../../data/projects';
        there), and the one real action per project as a full-width button. */
     .jump {
       position: sticky;
-      top: 61px;
+      top: var(--nav-h);
       z-index: 30;
       display: flex;
       gap: 8px;

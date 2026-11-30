@@ -251,8 +251,8 @@ const tanks = [
 ---
 
 <BaseLayout title={game.name} description="Umbara: a night-time first-person shooter made in Godot, with every original model built by script. The trailer, a level up close, the assets, and how I made it.">
-  <article class="page" data-tone="grey">
-    <nav class="back"><a href="/games"><span aria-hidden="true">←</span> Games</a></nav>
+  <article class="page">
+    <nav class="back"><a href="/#games"><span aria-hidden="true">←</span> Games</a></nav>
 
     <nav class="toc" aria-label="Sections of Umbara" data-toc>
       <ol>{toc.map((t) => <li><a href={`#${t.id}`}>{t.title}</a></li>)}</ol>
@@ -588,7 +588,7 @@ const tanks = [
     <footer class="end">
       <a class="btn big" href={game.url} target="_blank" rel="noopener">Play Umbara <span aria-hidden="true">↗</span></a>
       <nav class="pager" aria-label="Games">
-        <a href="/games"><span aria-hidden="true">←</span> All games</a>
+        <a href="/#games"><span aria-hidden="true">←</span> All games</a>
         <a href="/games/capy-time">Capy Time <span aria-hidden="true">→</span></a>
       </nav>
     </footer>
@@ -698,7 +698,7 @@ const tanks = [
       display: block;
       position: fixed;
       top: 128px;
-      left: max(24px, calc((100vw - var(--wide)) / 2 - 216px));
+      left: max(36px, calc((100vw - var(--wide)) / 2 - 216px));
       width: 176px;
       max-width: none;
       margin: 0;

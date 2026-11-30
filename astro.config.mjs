@@ -13,6 +13,8 @@ export default defineConfig({
   redirects: {
     '/places': '/photography',
     '/cities': '/photography',
+    // About is now the last section of the home page.
+    '/about': '/#about',
     // Best Bricks was listed as "Brick Rater" while it was being built.
     '/projects/brick-rater': '/projects/best-bricks',
     // Fair Claim is now part of Unvault (its small claims section), so its page is gone.

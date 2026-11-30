@@ -118,11 +118,6 @@ const next = all[(i + 1) % all.length];
   const reset = document.querySelector<HTMLButtonElement>('.stage .reset')!;
   const hint = document.querySelector<HTMLElement>('.stage .hint')!;
   const buttons = [...document.querySelectorAll<HTMLButtonElement>('.highlights [data-view]')];
-  // On a phone the camera stays pinned under the menu while the features scroll past.
-  const header = document.querySelector<HTMLElement>('.site-header');
-  const setNav = () => document.documentElement.style.setProperty('--nav-h', `${header?.offsetHeight ?? 72}px`);
-  setNav();
-  addEventListener('resize', setNav);
 
   const pointer = document.querySelector<SVGSVGElement>('.stage .pointer')!;
   const shaft = pointer.querySelector('.shaft')!;
@@ -216,14 +211,14 @@ const next = all[(i + 1) % all.length];
   }
   .stage {
     position: sticky;
-    top: calc(var(--nav-h, 72px) + 12px);
+    top: calc(var(--nav-h) + 12px);
     z-index: 5;
     background: var(--bg);
     border-bottom: 1px solid var(--line);
   }
   @media (max-width: 899px) {
     .stage {
-      top: var(--nav-h, 72px);
+      top: var(--nav-h);
       margin: 0 calc(var(--gutter) * -1);
       padding: 0 var(--gutter);
     }
@@ -372,13 +367,19 @@ const next = all[(i + 1) % all.length];
     line-height: 1.6;
   }
   /* A clear button, so it's obvious the camera can show the feature. */
+  .highlights {
+    --show: var(--cream);
+  }
+  :global(:root[data-theme='light']) .highlights {
+    --show: var(--text);
+  }
   .highlights .show {
     justify-self: start;
     margin-top: 6px;
     padding: 7px 14px;
-    border: 1px solid var(--cream);
+    border: 1px solid var(--show);
     border-radius: 999px;
-    color: var(--cream);
+    color: var(--show);
     font-size: 11px;
     letter-spacing: 0.16em;
     text-transform: uppercase;
@@ -389,7 +390,7 @@ const next = all[(i + 1) % all.length];
   .highlights button:hover .show,
   .highlights button:focus-visible .show,
   .highlights button[aria-pressed='true'] .show {
-    background: var(--cream);
+    background: var(--show);
     color: var(--bg);
   }
   .countries {

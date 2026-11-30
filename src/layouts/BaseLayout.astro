@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
 import Nav from '../components/Nav.astro';
-import { site } from '../site.config';
+import { home, site } from '../site.config';
 
 interface Props {
   title?: string;
@@ -9,10 +9,6 @@ interface Props {
   film?: boolean;
   /** Keep the page out of search engines (unlisted pages). */
   noindex?: boolean;
-  /** The grey surface (#18181b), as on Research and Projects (see global.css). */
-  grey?: boolean;
-  /** Keep the top bar to a narrow column (the main page). */
-  narrowNav?: boolean;
 }
 
 const {
@@ -20,10 +16,8 @@ const {
   description = site.intro,
   film = false,
   noindex = false,
-  grey = false,
-  narrowNav = false,
 } = Astro.props;
-const fullTitle = title ? `${title} — ${site.name}` : site.name;
+const fullTitle = title ? `${title} · ${site.name}` : site.name;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 // The card shown when a link is sent (iMessage, WhatsApp, LinkedIn…): one image for every page.
 const shareImage = new URL('/og-image.png', Astro.site).href;
@@ -34,17 +28,22 @@ const shareImage = new URL('/og-image.png', Astro.site).href;
   <head>
     <meta charset="utf-8" />
     <script is:inline>
-      // Light / dark, before the page paints: dark unless the visitor picked light (see Nav).
+      // Light / dark, before the page paints: light unless the visitor picked dark (see Nav).
+      var dark = false;
       try {
-        if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light';
+        dark = localStorage.getItem('theme') === 'dark';
       } catch (e) {}
+      if (!dark) document.documentElement.dataset.theme = 'light';
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     {noindex && <meta name="robots" content="noindex, nofollow" />}
-    <meta name="theme-color" content={film ? '#100f0d' : '#18181b'} />
+    <meta name="theme-color" content="#151b1b" />
+    <script is:inline>
+      if (dark) document.querySelector('meta[name="theme-color"]').content = '#0c0c0e';
+    </script>
     <link rel="icon" href="/favicon.ico?v=2" sizes="48x48" />
     <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
@@ -69,58 +68,43 @@ const shareImage = new URL('/og-image.png', Astro.site).href;
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={shareImage} />
   </head>
-  <body class:list={{ film }} data-tone={grey ? 'grey' : undefined}>
-    <a class="skip-link" href="#main">Skip to content</a>
-    <Nav narrow={narrowNav} />
-    <main id="main">
-      <slot />
-    </main>
-    <footer class:list={{ narrow: narrowNav }}>
-      <p>© {new Date().getFullYear()} {site.name}</p>
-    </footer>
+  <body class:list={{ film }}>
+    <div class="site">
+      <a class="skip-link" href="#main">Skip to content</a>
+      <Nav />
+      <main id="main">
+        <slot />
+      </main>
+      <footer>
+        <p>© {new Date().getFullYear()} {site.name}</p>
+        <p>{home.city}</p>
+      </footer>
+    </div>
   </body>
 </html>
 
 <style>
   footer {
-    max-width: var(--max);
+    display: flex;
+    flex: none;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 4px 24px;
+    width: calc(100% - 2 * var(--gutter));
+    max-width: calc(var(--max) - 2 * var(--gutter));
     margin: 0 auto;
-    padding: 24px var(--gutter) 40px;
+    padding: 22px 0 30px;
     border-top: 1px solid var(--line);
     color: var(--muted);
     font-size: 12px;
-    letter-spacing: 0.08em;
-  }
-  footer {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    gap: 12px 24px;
-    position: relative;
-  }
-  footer::before {
-    content: '';
-    position: absolute;
-    top: -1px;
-    left: var(--gutter);
-    width: 40px;
-    height: 1px;
-    background: var(--accent);
-  }
-  footer.narrow {
-    max-width: 940px;
-    padding-left: 0;
-    padding-right: 0;
-  }
-  footer.narrow::before {
-    left: 0;
-  }
-  @media (max-width: 972px) {
-    footer.narrow {
-      margin: 0 16px;
-    }
+    letter-spacing: 0.06em;
   }
   footer p {
     margin: 0;
+  }
+  @media (max-width: 760px) {
+    footer {
+      flex-direction: column;
+    }
   }
 </style>

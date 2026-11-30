@@ -4,6 +4,8 @@
 export interface Game {
   slug: string;
   name: string;
+  /** Two sentences for the home page card (phones show the first). */
+  home: string;
   /** One or two sentences for the card. */
   summary: string;
   tags: string[];
@@ -19,6 +21,8 @@ export const games: Game[] = [
   {
     slug: 'umbara',
     name: 'Umbara',
+    home:
+      'A night-time first-person shooter where you fight an enemy you can’t see without help. Watch the full trailer and see how I made it.',
     summary:
       'A night-time first-person shooter where you fight an enemy you can’t see without help. Made in Godot, with every original model built by script. Watch the full trailer and see how I made it.',
     tags: ['Free', 'Browser', 'Godot', 'Trailer'],
@@ -29,6 +33,8 @@ export const games: Game[] = [
   {
     slug: 'capy-time',
     name: 'Capy Time',
+    home:
+      'A small, calm evening at the zoo, as a capybara. A cozy game for a computer or a phone, with no score and no way to lose.',
     summary:
       'A small, calm evening at the zoo, as a capybara. A cozy 3D game for the browser, on a computer or a phone, with no score and no way to lose.',
     tags: ['Free', 'Browser', 'Desktop and phone'],

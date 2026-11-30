@@ -1,97 +1,53 @@
 ---
-// About (top menu): a short introduction with a "now" column on the right.
-// Text lives in `about`, `aboutPath` and `aboutNow` in src/site.config.ts.
-import BaseLayout from '../../layouts/BaseLayout.astro';
-import { about, aboutNow, aboutPath, home, site } from '../../site.config';
-const links = home.links.filter((l) => l.href);
+// The four "now" cards in the home page's About section. Text and pictures: `aboutNow` in
+// src/site.config.ts. The book turns over by itself (drag or tap it), the record spins (tap to pause).
+import { aboutNow } from '../site.config';
 ---
 
-<BaseLayout grey title="About" description={`About ${site.name}: ${home.tagline.toLowerCase()}.`}>
-  <div class="about">
-    <article class="main">
-      <header>
-        <img class="portrait" src="/portrait.jpg" alt={`Portrait of ${site.name}`} width="64" height="64" />
-        <h1>About me</h1>
-      </header>
+<aside class="now" aria-label="Right now">
+  <figure class="now-card stage-card">
+    <figcaption class="label">Currently reading</figcaption>
+    <button class="stage book-stage" type="button" aria-label={`Turn the book ${aboutNow.reading.title} over`}>
+      <span class="book3d">
+        <span class="face front"><img src={aboutNow.reading.cover} alt="" width="120" height="180" /></span>
+        <span class="face back"><span>{aboutNow.reading.title}</span><small>{aboutNow.reading.by}</small></span>
+        <span class="face spine"><span>{aboutNow.reading.title}</span></span>
+        <span class="face edge"></span>
+        <span class="face top"></span>
+        <span class="face bottom"></span>
+      </span>
+    </button>
+    <p class="title">{aboutNow.reading.title}</p>
+    <p class="by">{aboutNow.reading.by}</p>
+  </figure>
 
-      <section class="bio">
-        {about.map((p) => (
-          <>
-            <p class="full" set:html={p.full} />
-            <p class="short" set:html={p.short} />
-          </>
-        ))}
-      </section>
+  <figure class="now-card stage-card">
+    <figcaption class="label">Recently listened</figcaption>
+    <button class="stage record-stage" type="button" aria-pressed="true" aria-label={`Play or pause ${aboutNow.listening.title} by ${aboutNow.listening.by}`}>
+      <span class="disc">
+        <img src={aboutNow.listening.cover} alt="" width="52" height="52" />
+      </span>
+      <img class="sleeve" src={aboutNow.listening.cover} alt="" width="132" height="132" />
+    </button>
+    <p class="title">{aboutNow.listening.title}</p>
+    <p class="by">{aboutNow.listening.by} · {aboutNow.listening.album}</p>
+  </figure>
 
-      <section>
-        <h2>Along the way</h2>
-        <ol class="path">
-          {aboutPath.map((r) => (
-            <li>
-              <span class="year">{r.year}</span>
-              <a class="place" href={r.href} target="_blank" rel="noopener">{r.place}</a>
-              <span class="what">{r.what}</span>
-            </li>
-          ))}
-        </ol>
-      </section>
-
-      <section>
-        <h2>Elsewhere</h2>
-        <ul class="elsewhere">
-          {links.map((l) => (
-            <li><a href={l.href} target={l.href.startsWith('http') ? '_blank' : undefined} rel="noopener">{l.label}<span aria-hidden="true"> ↗</span></a></li>
-          ))}
-        </ul>
-      </section>
-    </article>
-
-    <aside class="now" aria-label="Right now">
-      <figure class="now-card stage-card">
-        <figcaption class="label">Currently reading</figcaption>
-        <button class="stage book-stage" type="button" aria-label={`Turn the book ${aboutNow.reading.title} over`}>
-          <span class="book3d">
-            <span class="face front"><img src={aboutNow.reading.cover} alt="" width="120" height="180" /></span>
-            <span class="face back"><span>{aboutNow.reading.title}</span><small>{aboutNow.reading.by}</small></span>
-            <span class="face spine"><span>{aboutNow.reading.title}</span></span>
-            <span class="face edge"></span>
-            <span class="face top"></span>
-            <span class="face bottom"></span>
-          </span>
-        </button>
-        <p class="title">{aboutNow.reading.title}</p>
-        <p class="by">{aboutNow.reading.by}</p>
-      </figure>
-
-      <figure class="now-card stage-card">
-        <figcaption class="label">Recently listened</figcaption>
-        <button class="stage record-stage" type="button" aria-pressed="true" aria-label={`Play or pause ${aboutNow.listening.title} by ${aboutNow.listening.by}`}>
-          <span class="disc">
-            <img src={aboutNow.listening.cover} alt="" width="52" height="52" />
-          </span>
-          <img class="sleeve" src={aboutNow.listening.cover} alt="" width="132" height="132" />
-        </button>
-        <p class="title">{aboutNow.listening.title}</p>
-        <p class="by">{aboutNow.listening.by} · {aboutNow.listening.album}</p>
-      </figure>
-
-      <div class="now-card row-card rank-card">
-        <img class="rank-icon" src={aboutNow.rank.icon} alt="" width="56" height="56" />
-        <div>
-          <p class="label">{aboutNow.rank.game} rank</p>
-          <p class="title">{aboutNow.rank.rank}</p>
-        </div>
-      </div>
-
-      <div class="now-card lego-card">
-        <p class="label">Favorite LEGO set</p>
-        <img class="lego-img" src={aboutNow.lego.image} alt={`LEGO set ${aboutNow.lego.set}, ${aboutNow.lego.name}`} width="268" height="92" />
-        <p class="title small">{aboutNow.lego.name}</p>
-        <p class="by">Set {aboutNow.lego.set}</p>
-      </div>
-    </aside>
+  <div class="now-card row-card rank-card">
+    <img class="rank-icon" src={aboutNow.rank.icon} alt="" width="56" height="56" />
+    <div>
+      <p class="label">{aboutNow.rank.game} rank</p>
+      <p class="title">{aboutNow.rank.rank}</p>
+    </div>
   </div>
-</BaseLayout>
+
+  <div class="now-card lego-card">
+    <p class="label">Favorite LEGO set</p>
+    <img class="lego-img" src={aboutNow.lego.image} alt={`LEGO set ${aboutNow.lego.set}, ${aboutNow.lego.name}`} width="268" height="92" />
+    <p class="title small">{aboutNow.lego.name}</p>
+    <p class="by">Set {aboutNow.lego.set}</p>
+  </div>
+</aside>
 
 <script>
   // Book: turns over on its own; drag to spin it, tap to flip it. Record: spins on its own; tap to pause.
@@ -160,139 +116,18 @@ const links = home.links.filter((l) => l.href);
 </script>
 
 <style>
-  :global(main:has(> .about)) {
-    max-width: 1032px;
-    padding-left: 16px;
-    padding-right: 16px;
-  }
-  .about {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) 300px;
-    gap: 72px;
-    align-items: start;
-    padding: 72px 0 32px;
-  }
-
-  header {
-    display: flex;
-    align-items: center;
-    gap: 18px;
-    margin-bottom: 36px;
-  }
-  .portrait {
-    flex: none;
-    width: 64px;
-    height: 64px;
-    border: 1px solid var(--line);
-    border-radius: 50%;
-    object-fit: cover;
-  }
-  /* Same page-title style as Projects and Research */
-  h1 {
-    margin: 0;
-    font-size: clamp(34px, 5vw, 48px);
-    font-weight: 400;
-    letter-spacing: -0.02em;
-    line-height: 1.1;
-  }
-
-  .bio p {
-    margin: 0 0 18px;
-    color: var(--project-body);
-    font-size: 17px;
-    font-weight: 300;
-    line-height: 1.75;
-  }
-  .bio .short {
-    display: none;
-  }
-  .bio :global(a),
-  .elsewhere a {
-    color: var(--text);
-    text-decoration: underline;
-    text-decoration-color: var(--line);
-    text-decoration-thickness: 1px;
-    text-underline-offset: 4px;
-    transition: text-decoration-color 0.2s;
-  }
-  .bio :global(a:hover),
-  .elsewhere a:hover {
-    text-decoration-color: var(--accent);
-  }
-
-  section + section,
-  .bio + section {
-    margin-top: 48px;
-  }
-  h2 {
-    margin: 0 0 16px;
-    color: var(--muted);
-    font-size: 12px;
-    font-weight: 500;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-  }
-
-  .path {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-    border-top: 1px solid var(--line);
-  }
-  .path li {
-    display: grid;
-    grid-template-columns: 64px 1fr;
-    gap: 2px 16px;
-    padding: 14px 0;
-    border-bottom: 1px solid var(--line);
-  }
-  .year {
-    grid-row: span 2;
-    color: var(--muted);
-    font-size: 14px;
-    font-variant-numeric: tabular-nums;
-  }
-  .place {
-    justify-self: start;
-    color: var(--text);
-    font-size: 15px;
-    font-weight: 500;
-    text-decoration: underline;
-    text-decoration-color: var(--line);
-    text-decoration-thickness: 1px;
-    text-underline-offset: 4px;
-    transition: text-decoration-color 0.2s;
-  }
-  .place:hover {
-    text-decoration-color: var(--accent);
-  }
-  .what {
-    color: var(--muted);
-    font-size: 14px;
-    font-weight: 300;
-  }
-
-  .elsewhere {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px 28px;
-    margin: 0;
-    padding: 0;
-    list-style: none;
-    font-size: 15px;
-  }
-
-  /* Right column */
   .now {
     display: grid;
-    gap: 14px;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    align-content: start;
   }
   .now-card {
     margin: 0;
-    padding: 16px;
+    padding: 18px 20px 20px;
     border: 1px solid var(--line);
-    border-radius: 14px;
-    background: var(--bg-raised);
+    border-radius: 30px;
+    background: var(--sheet);
     transition: border-color 0.25s;
   }
   .now-card:hover {
@@ -303,15 +138,15 @@ const links = home.links.filter((l) => l.href);
   }
   .label {
     display: block;
-    margin-bottom: 8px;
+    margin-bottom: 4px;
     color: var(--muted);
     font-size: 11px;
-    font-weight: 500;
+    font-weight: 400;
     letter-spacing: 0.1em;
     text-transform: uppercase;
   }
   .title {
-    font-size: 17px;
+    font-size: 18px;
     font-weight: 500;
     line-height: 1.3;
   }
@@ -321,16 +156,15 @@ const links = home.links.filter((l) => l.href);
   .by {
     margin-top: 2px !important;
     color: var(--muted);
-    font-size: 13px;
-    font-weight: 300;
+    font-size: 14px;
   }
 
   .stage {
     display: grid;
     place-items: center;
     width: 100%;
-    height: 220px;
-    margin: 4px 0 12px;
+    height: 190px;
+    margin: 0 0 8px;
     padding: 0;
     border: 0;
     background: none;
@@ -351,9 +185,9 @@ const links = home.links.filter((l) => l.href);
     perspective: 900px;
   }
   .book3d {
-    --w: 120px;
-    --h: 180px;
-    --d: 24px;
+    --w: 108px;
+    --h: 162px;
+    --d: 21px;
     position: relative;
     width: var(--w);
     height: var(--h);
@@ -445,6 +279,7 @@ const links = home.links.filter((l) => l.href);
 
   /* The record: slides out of its sleeve and spins. Tap to pause. */
   .record-stage {
+    --d: 118px;
     position: relative;
     cursor: pointer;
   }
@@ -453,16 +288,16 @@ const links = home.links.filter((l) => l.href);
     position: absolute;
     top: 50%;
     left: 50%;
-    width: 132px;
-    height: 132px;
-    margin: -66px 0 0 -66px;
+    width: var(--d);
+    height: var(--d);
+    margin: calc(var(--d) / -2) 0 0 calc(var(--d) / -2);
   }
   .sleeve {
     z-index: 1;
     border-radius: 3px;
     object-fit: cover;
     background: #3d3a2c;
-    box-shadow: 0 8px 22px rgb(0 0 0 / 0.45);
+    box-shadow: 0 8px 22px rgb(0 0 0 / 0.35);
     transform: translateX(-34px);
     transition: transform 0.6s cubic-bezier(0.3, 0.7, 0.2, 1);
   }
@@ -549,34 +384,65 @@ const links = home.links.filter((l) => l.href);
     }
   }
 
-  /* iPhone: one column, the "now" cards come right after the intro. */
   @media (max-width: 760px) {
-    .about {
-      display: flex;
-      flex-direction: column;
-      align-items: stretch;
-      gap: 0;
-      padding-top: 40px;
-    }
-    .main { display: contents; }
-    header { order: 1; }
-    .bio { order: 2; }
     .now {
-      order: 3;
-      position: static;
-      grid-template-columns: 1fr 1fr;
-      margin: 12px 0 8px;
+      gap: 10px;
     }
-    .row-card,
-    .lego-card { grid-column: 1 / -1; }
-    .stage { height: 200px; }
-    .main section:not(.bio) { order: 4; }
-    .now-card { padding: 14px; }
-    .bio .full { display: none; }
-    .bio .short { display: block; }
-    .stage-card .sleeve, .stage-card .disc { width: 110px; height: 110px; margin: -55px 0 0 -55px; }
-    .stage-card .sleeve { transform: translateX(-18px); }
-    .stage-card .disc { transform: translateX(18px); }
-    .book3d { --w: 104px; --h: 156px; --d: 20px; }
+    .now-card {
+      padding: 12px 14px 14px;
+      border-radius: 18px;
+    }
+    .label {
+      letter-spacing: 0.08em;
+    }
+    .stage {
+      height: 120px;
+      margin-bottom: 6px;
+    }
+    .book3d {
+      --w: 70px;
+      --h: 104px;
+      --d: 14px;
+    }
+    .front + .back span {
+      font-size: 13px;
+    }
+    .back {
+      padding: 6px;
+    }
+    .record-stage {
+      --d: 70px;
+    }
+    .disc img {
+      width: 28px;
+      height: 28px;
+    }
+    .sleeve {
+      transform: translateX(-18px);
+    }
+    .disc {
+      transform: translateX(18px);
+    }
+    .record-stage:hover .disc {
+      transform: translateX(24px);
+    }
+    .title {
+      font-size: 15px;
+    }
+    .by {
+      font-size: 12.5px;
+    }
+    .row-card {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .rank-icon {
+      width: 46px;
+      height: 46px;
+    }
+    .lego-img {
+      height: auto;
+    }
   }
 </style>
