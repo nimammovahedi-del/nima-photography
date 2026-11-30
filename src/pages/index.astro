@@ -14,11 +14,6 @@ import { projects } from '../data/projects';
 import { institutions, papers } from '../data/research/papers';
 import { about, aboutPath, home, regions, site, sortedPlaces } from '../site.config';
 
-// How many of each are planned; the ones not made yet show as empty "In development" slots.
-const PROJECTS = 9;
-const GAMES = 4;
-const projectSlots = Array.from({ length: Math.max(0, PROJECTS - projects.length) });
-const gameSlots = Array.from({ length: Math.max(0, GAMES - games.length) });
 const [first, last] = site.name.split(' ');
 ---
 
@@ -46,7 +41,7 @@ const [first, last] = site.name.split(' ');
     <section class="sec" id="projects" data-spy aria-labelledby="h-projects">
       <div class="head">
         <h2 id="h-projects">Projects</h2>
-        <p>{Math.max(PROJECTS, projects.length)} projects</p>
+        <p>{projects.length} projects</p>
       </div>
       <ul class="grid">
         {
@@ -71,26 +66,24 @@ const [first, last] = site.name.split(' ');
             </li>
           ))
         }
-        {projectSlots.map(() => <li><HomeCard /></li>)}
       </ul>
     </section>
 
     <section class="sec" id="games" data-spy aria-labelledby="h-games">
       <div class="head">
         <h2 id="h-games">Games</h2>
-        <p>{Math.max(GAMES, games.length)} games</p>
+        <p>{games.length} games</p>
       </div>
       <ul class="grid two">
         {
           games.map((g) => (
             <li>
-              <HomeCard wide href={`/games/${g.slug}`} name={g.name} text={g.home}>
+              <HomeCard wide href={`/games/${g.slug}`} name={g.name} text={g.home} soon={g.soon}>
                 <img slot="image" src={g.thumb} alt={`${g.name}: title screen`} width="1800" height="663" loading="lazy" decoding="async" />
               </HomeCard>
             </li>
           ))
         }
-        {gameSlots.map(() => <li><HomeCard wide /></li>)}
       </ul>
     </section>
 

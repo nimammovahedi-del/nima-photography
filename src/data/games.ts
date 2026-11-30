@@ -15,6 +15,8 @@ export interface Game {
   thumb?: string;
   /** The words of the card's link to the game's own page. */
   read: string;
+  /** Still being made: its card and page say "Coming soon". */
+  soon?: boolean;
 }
 
 export const games: Game[] = [
@@ -31,6 +33,18 @@ export const games: Game[] = [
     read: 'Trailer and how I made it',
   },
   {
+    slug: 'oc-lockdown',
+    name: 'OC Lockdown',
+    home:
+      'A roadblock strategy game on the real streets of Orange County, rebuilt in blocks. A getaway car is loose, and you have to close every way out before it finds one.',
+    summary:
+      'A roadblock strategy game on the real streets of Orange County, rebuilt in blocks. A getaway car you can’t see is loose, and you have to close every way out before it finds one. 33 chases in 6 districts.',
+    tags: ['Free', 'Browser', 'Desktop and phone'],
+    url: 'https://oclockdown.pages.dev/',
+    thumb: '/games/oc-lockdown/banner.webp',
+    read: 'How I made it',
+  },
+  {
     slug: 'capy-time',
     name: 'Capy Time',
     home:
@@ -41,5 +55,15 @@ export const games: Game[] = [
     url: 'https://capytime.pages.dev/',
     thumb: '/games/capy-time/banner.webp',
     read: 'How I made it',
+  },
+  {
+    slug: 'neon-nightrunner',
+    name: 'Neon Nightrunner',
+    home: 'Carry the list across the city before curfew. Get it on the air.',
+    summary: 'Carry the list across the city before curfew. Get it on the air.',
+    tags: [],
+    thumb: '/games/neon-nightrunner/banner.webp',
+    read: 'Coming soon',
+    soon: true,
   },
 ];
