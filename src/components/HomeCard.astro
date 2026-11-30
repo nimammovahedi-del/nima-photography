@@ -201,8 +201,10 @@ const [first, rest] = k ? [text.slice(0, k), text.slice(k)] : [text, ''];
     .card {
       border-radius: 14px;
     }
-    .ban {
-      aspect-ratio: 16 / 11.4;
+    /* The pictures' own shape, so nothing is cut off. */
+    .card:not(.wide) .ban {
+      box-sizing: content-box;
+      aspect-ratio: 1600 / 1000;
     }
     .cap {
       padding: 10px 10px 14px;
