@@ -116,6 +116,15 @@ const [first, rest] = k ? [text.slice(0, k), text.slice(k)] : [text, ''];
     line-height: 1.5;
     text-wrap: wrap;
   }
+  /* Desktop: a little air under a project's name, taken from below its text. */
+  @media (min-width: 761px) {
+    .card:not(.wide) .cap {
+      padding-bottom: 15px;
+    }
+    .card:not(.wide) .cap p:not(.h3) {
+      margin-top: 7px;
+    }
+  }
   .wide .ban {
     aspect-ratio: 1800 / 663;
   }
