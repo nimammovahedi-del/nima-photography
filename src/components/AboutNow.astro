@@ -1,7 +1,12 @@
 ---
 // The four "now" cards in the home page's About section. Text and pictures: `aboutNow` in
-// src/site.config.ts. The book turns over by itself (drag or tap it), the record spins (tap to pause).
+// src/site.config.ts. The book turns over by itself (drag or tap it), the record spins (tap to pause)
+// and carries a new song every two hours (src/data/songs.ts).
 import { aboutNow } from '../site.config';
+import { songs } from '../data/songs';
+
+const song = songs[0];
+const cover = `/about/covers/${song.cover}.webp`;
 ---
 
 <aside class="now" aria-label="Right now">
@@ -21,16 +26,16 @@ import { aboutNow } from '../site.config';
     <p class="by">{aboutNow.reading.by}</p>
   </figure>
 
-  <figure class="now-card stage-card">
-    <figcaption class="label">Recently listened</figcaption>
-    <button class="stage record-stage" type="button" aria-pressed="true" aria-label={`Play or pause ${aboutNow.listening.title} by ${aboutNow.listening.by}`}>
+  <figure class="now-card stage-card song-card">
+    <figcaption class="label">On rotation</figcaption>
+    <button class="stage record-stage" type="button" aria-pressed="true" aria-label={`Play or pause ${song.title} by ${song.by}`}>
       <span class="disc">
-        <img src={aboutNow.listening.cover} alt="" width="52" height="52" />
+        <img src={cover} alt="" width="52" height="52" />
       </span>
-      <img class="sleeve" src={aboutNow.listening.cover} alt="" width="132" height="132" />
+      <img class="sleeve" src={cover} alt="" width="132" height="132" />
     </button>
-    <p class="title">{aboutNow.listening.title}</p>
-    <p class="by">{aboutNow.listening.by} · {aboutNow.listening.album}</p>
+    <p class="title">{song.title}</p>
+    <p class="by">{song.by} · {song.album}</p>
   </figure>
 
   <div class="now-card row-card rank-card">
@@ -50,6 +55,34 @@ import { aboutNow } from '../site.config';
 </aside>
 
 <script>
+  import { songs, SONG_HOURS } from '../data/songs';
+
+  // The song: everyone sees the same one, picked from the clock. The cover loads first, so the words
+  // and the picture change together; if it can't load, the card keeps the song it has.
+  const period = SONG_HOURS * 3_600_000;
+  let shown = 0;
+  const showSong = async () => {
+    const index = Math.floor(Date.now() / period) % songs.length;
+    if (index === shown) return;
+    const song = songs[index];
+    const next = new Image();
+    next.src = `/about/covers/${song.cover}.webp`;
+    try { await next.decode(); } catch { return; }
+    document.querySelectorAll<HTMLElement>('.song-card').forEach((card) => {
+      card.querySelectorAll<HTMLImageElement>('.record-stage img').forEach((img) => (img.src = next.src));
+      card.querySelector('.record-stage')!.setAttribute('aria-label', `Play or pause ${song.title} by ${song.by}`);
+      card.querySelector('.title')!.textContent = song.title;
+      card.querySelector('.by')!.textContent = `${song.by} · ${song.album}`;
+    });
+    shown = index;
+  };
+  const tick = () => {
+    void showSong();
+    setTimeout(tick, period - (Date.now() % period) + 500);
+  };
+  tick();
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) void showSong(); });
+
   // Book: turns over on its own; drag to spin it, tap to flip it. Record: spins on its own; tap to pause.
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.querySelectorAll<HTMLButtonElement>('.book-stage').forEach((stage) => {
