@@ -19,7 +19,7 @@ const cameras = await getCameras();
         cameras.map((c) => (
           <li>
             <a href={`/photography/cameras/${c.slug}`} class="card">
-              <canvas data-camera={c.model} data-slug={c.slug} data-paper="#222226" style={`view-transition-name: camera-${c.slug}`} aria-label={`3D model of the ${c.brand} ${c.name}`} role="img" />
+              <canvas data-camera={c.model} data-slug={c.slug} style={`view-transition-name: camera-${c.slug}`} aria-label={`3D model of the ${c.brand} ${c.name}`} role="img" />
               <span class="name">
                 <span class="brand">{c.brand}</span> {c.name}
               </span>
@@ -97,10 +97,17 @@ const cameras = await getCameras();
     text-decoration: none;
     transition: border-color 200ms ease;
   }
+  :global(:root[data-theme='light']) .card {
+    background: var(--sheet);
+  }
+  :global(:root[data-theme='light']) .card canvas {
+    --paper: var(--sheet);
+  }
   .card > span {
     padding: 0 18px;
   }
   .card canvas {
+    --paper: var(--bg-raised);
     view-transition-class: camera-model;
     display: block;
     width: 100%;
@@ -139,7 +146,7 @@ const cameras = await getCameras();
   }
   @media (hover: hover) and (pointer: fine) {
     .card:hover {
-      border-color: #3a3a38;
+      border-color: var(--accent);
     }
     .card:hover .arrow {
       transform: translateX(4px);

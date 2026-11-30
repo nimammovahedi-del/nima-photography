@@ -43,8 +43,12 @@ export async function mountCamera(
   scene.add(fill);
 
   // The drawing's surfaces are filled with the colour behind it (so hidden lines stay hidden).
-  setPaper(canvas.dataset.paper ?? '#18181b', renderer.getPixelRatio());
+  // It and the ink follow the theme.
+  const tint = () =>
+    setPaper(getComputedStyle(canvas).getPropertyValue('--paper').trim() || '#18181b', renderer.getPixelRatio(), document.documentElement.dataset.theme === 'light');
+  tint();
   const { group, size, offset, glows } = buildCamera(model, mode === 'card' ? 'simple' : 'full');
+  tint(); // the model's own materials too
   scene.add(group);
   group.rotation.y = startRotation;
 
@@ -152,6 +156,12 @@ export async function mountCamera(
   resize();
   renderer.render(scene, cam);
   canvas.classList.add('ready');
+  // At once, so the new colors are in the picture the light / dark switch reveals.
+  addEventListener('themechange', () => {
+    tint();
+    cam.lookAt(target);
+    renderer.render(scene, cam);
+  });
 
   /** Fly the view to look at a feature and light up its part (or, with none, back to the start
    *  and turning again). */

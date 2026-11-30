@@ -1,8 +1,6 @@
 ---
-// Home page only. Desktop: a thin rail fixed at the left edge, one line per section.
-// iPhone: a small tab on the left edge opens the same list as a
-// drawer (a real modal dialog), with the dark-mode switch. The script also marks the section in
-// view on the rail, in the drawer and on the top tabs.
+// Home page only. Desktop: a thin rail fixed at the left edge, one line per section. The script marks
+// the section in view on the rail and on the top tabs.
 import { sections } from '../lib/sections';
 ---
 
@@ -22,31 +20,6 @@ import { sections } from '../lib/sections';
   </nav>
 </aside>
 
-<button type="button" class="rail-tab" aria-haspopup="dialog" aria-expanded="false" aria-controls="drawer" aria-label="Open sections">
-  <span aria-hidden="true">›</span>
-</button>
-
-<dialog class="drawer" id="drawer" aria-label="Sections">
-  <button type="button" class="rail-tab close" data-close aria-label="Close sections"><span aria-hidden="true">‹</span></button>
-  <nav aria-label="Sections">
-    <ol>
-      {
-        sections.map((s, i) => (
-          <li>
-            <a href={`#${s.id}`} data-section={s.id} data-astro-prefetch="false">
-              <span aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
-              {s.label}
-            </a>
-          </li>
-        ))
-      }
-    </ol>
-  </nav>
-  <button type="button" class="switch" role="switch" aria-checked="false" data-theme-toggle>
-    Dark mode <i aria-hidden="true"></i>
-  </button>
-</dialog>
-
 <script>
   // Mark the section under a line a third of the way down the screen. None on the first screen.
   const links = [...document.querySelectorAll<HTMLElement>('[data-section]')];
@@ -64,28 +37,6 @@ import { sections } from '../lib/sections';
     { rootMargin: '-35% 0px -64.5% 0px' },
   );
   targets.forEach((t) => io.observe(t));
-
-  const drawer = document.querySelector<HTMLDialogElement>('dialog.drawer')!;
-  const opener = document.querySelector<HTMLButtonElement>('.rail-tab:not(.close)')!;
-  opener.addEventListener('click', () => {
-    drawer.showModal();
-    opener.setAttribute('aria-expanded', 'true');
-  });
-  drawer.addEventListener('close', () => opener.setAttribute('aria-expanded', 'false'));
-  drawer.addEventListener('click', (e) => {
-    const t = e.target as Element;
-    const r = drawer.getBoundingClientRect();
-    // A click on the scrim lands on the dialog itself, outside its box.
-    const scrim = t === drawer && (e.clientX > r.right || e.clientX < r.left);
-    if (scrim || t.closest('[data-close]')) return drawer.close();
-    const a = t.closest<HTMLAnchorElement>('a[href^="#"]');
-    if (!a) return;
-    // Close first, so the page is free to move, then go to the section.
-    e.preventDefault();
-    drawer.close();
-    location.hash = a.hash;
-    document.querySelector(a.hash)?.scrollIntoView();
-  });
 </script>
 
 <style>
@@ -143,140 +94,9 @@ import { sections } from '../lib/sections';
     }
   }
 
-  /* ── iPhone ── */
-  .rail-tab {
-    position: fixed;
-    left: 0;
-    top: 46%;
-    z-index: 39;
-    display: none;
-    place-items: center;
-    width: 22px;
-    height: 56px;
-    padding: 0;
-    border: 0;
-    border-radius: 0 10px 10px 0;
-    background: var(--text);
-    color: var(--bg);
-    font: inherit;
-    font-size: 15px;
-    line-height: 1;
-    cursor: pointer;
-    -webkit-tap-highlight-color: transparent;
-  }
-  .rail-tab::before {
-    content: '';
-    position: absolute;
-    inset: -4px -12px -4px 0;
-  }
-  .drawer {
-    position: fixed;
-    inset: 0 auto 0 0;
-    width: 230px;
-    height: 100%;
-    max-width: none;
-    max-height: none;
-    margin: 0;
-    padding: max(90px, env(safe-area-inset-top)) 22px calc(24px + env(safe-area-inset-bottom));
-    overflow: visible;
-    border: 0;
-    border-right: 1px solid var(--line);
-    background: var(--bg);
-    color: var(--text);
-    box-shadow: 30px 0 60px rgb(0 0 0 / 0.35);
-  }
-  .drawer[open] {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    animation: drawer-in 240ms var(--ease-drawer);
-  }
-  .drawer::backdrop {
-    background: rgb(0 0 0 / 0.35);
-  }
-  @keyframes drawer-in {
-    from {
-      transform: translateX(-100%);
-    }
-  }
-  .drawer .close {
-    position: absolute;
-    left: 100%;
-  }
-  .drawer a {
-    display: flex;
-    align-items: baseline;
-    gap: 14px;
-    padding: 10px 0;
-    border-bottom: 1px solid var(--line);
-    font-size: 22px;
-    text-decoration: none;
-  }
-  .drawer a span {
-    width: 16px;
-    color: var(--muted);
-    font-size: 12px;
-    font-variant-numeric: tabular-nums;
-  }
-  .drawer a:is([aria-current], :active) {
-    color: var(--accent);
-  }
-  .switch {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    min-height: 44px;
-    padding: 0;
-    border: 0;
-    background: none;
-    color: var(--muted);
-    font: inherit;
-    font-size: 14px;
-    cursor: pointer;
-  }
-  .switch i {
-    position: relative;
-    width: 38px;
-    height: 22px;
-    border-radius: 99px;
-    background: var(--faint);
-  }
-  .switch i::after {
-    content: '';
-    position: absolute;
-    left: 3px;
-    top: 3px;
-    width: 16px;
-    height: 16px;
-    border-radius: 50%;
-    background: var(--bg);
-    transition: transform 160ms var(--ease-out);
-  }
-  .switch[aria-checked='true'] i {
-    background: var(--accent);
-  }
-  .switch[aria-checked='true'] i::after {
-    transform: translateX(16px);
-  }
   @media (max-width: 760px) {
     .rail {
       display: none;
-    }
-    .rail-tab {
-      display: grid;
-    }
-  }
-  @media (min-width: 761px) {
-    .drawer {
-      display: none;
-    }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    .drawer[open] {
-      animation: none;
-    }
-    .switch i::after {
-      transition: none;
     }
   }
 </style>

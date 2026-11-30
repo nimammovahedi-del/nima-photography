@@ -57,7 +57,7 @@ export const papers: Paper[] = [
       'AI tools are inventing case law, and US politics has left courts to cope alone. Three checks courts can adopt today, without waiting for Congress.',
     institution: 'encode',
     kind: 'Policy memo',
-    date: '2026',
+    date: 'June 2026',
     pdf: '/research/papers/before-the-bench.pdf',
     readMinutes: 3,
   },

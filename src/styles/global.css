@@ -73,7 +73,7 @@
 }
 
 /* Light mode is what visitors get unless they pick dark: BaseLayout's inline script sets
-   data-theme="light" on <html>. The Film pages keep their own dark colors. */
+   data-theme="light" on <html>. */
 :root[data-theme='light'] {
   --frame: #151b1b;
   --bg: #f2f3ee;
@@ -120,9 +120,9 @@
   color-scheme: light;
 }
 
-/* The 3D cameras and the full-screen photo viewer stay dark in light mode, so the words on them
-   keep their dark-mode colors too. */
-:root[data-theme='light'] :is(.cameras .card, .pswp) {
+/* The full-screen photo viewer stays dark in light mode, so the words on it keep their dark-mode
+   colors too. */
+:root[data-theme='light'] .pswp {
   --bg: #18181b;
   --bg-raised: #222226;
   --card: #26262a;
@@ -335,8 +335,23 @@ a.accent:hover {
   }
 }
 
+/* Switching light / dark: one picture of the whole page, the new one over the old, with the circle
+   drawn by the script in Nav. Nothing else moves or fades meanwhile. */
+html.theme-switch * {
+  view-transition-name: none !important;
+  transition: none !important;
+}
+html.theme-switch::view-transition-old(root),
+html.theme-switch::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+html.theme-switch::view-transition-new(root) {
+  z-index: 1;
+}
+
 /* ── Film theme ─────────────────────────────── */
-body.film {
+:root:not([data-theme='light']) body.film {
   --tan: #b0a27c;
   --film-frame: #b0a27c;
   --bg: var(--film-bg);

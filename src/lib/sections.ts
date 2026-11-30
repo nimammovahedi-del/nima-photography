@@ -1,4 +1,4 @@
-// The five sections of the home page, in order: the top tabs, the left rail and the iPhone drawer.
+// The five sections of the home page, in order: the top tabs and the left rail.
 export const sections = [
   { id: 'photography', label: 'Photography' },
   { id: 'projects', label: 'Projects' },

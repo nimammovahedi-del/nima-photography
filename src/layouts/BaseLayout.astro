@@ -20,7 +20,7 @@ const {
 const fullTitle = title ? `${title} · ${site.name}` : site.name;
 const canonical = new URL(Astro.url.pathname, Astro.site);
 // The card shown when a link is sent (iMessage, WhatsApp, LinkedIn…): one image for every page.
-const shareImage = new URL('/og-image.png', Astro.site).href;
+const shareImage = new URL('/og-image.png?v=2', Astro.site).href;
 ---
 
 <!doctype html>
@@ -62,7 +62,7 @@ const shareImage = new URL('/og-image.png', Astro.site).href;
     <meta property="og:image" content={shareImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content={`${site.name}: Photography, Research and Projects`} />
+    <meta property="og:image:alt" content={`${site.name}: ${site.tagline.toLowerCase()}`} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={fullTitle} />
     <meta name="twitter:description" content={description} />
@@ -79,11 +79,36 @@ const shareImage = new URL('/og-image.png', Astro.site).href;
         <p>© {new Date().getFullYear()} {site.name}</p>
         <p>{home.city}</p>
       </footer>
+      <div class="sign" aria-hidden="true"><span>{site.name}</span></div>
     </div>
   </body>
 </html>
 
 <style>
+  /* The name, huge, sinking into the bottom edge of the page. */
+  .sign {
+    container-type: inline-size;
+    flex: none;
+    width: calc(100% - 2 * var(--gutter));
+    max-width: calc(var(--max) - 2 * var(--gutter));
+    margin: 0 auto;
+    overflow: hidden;
+    user-select: none;
+    pointer-events: none;
+  }
+  .sign span {
+    display: block;
+    height: 0.94em;
+    margin-left: -0.05em;
+    color: transparent;
+    background: linear-gradient(to bottom, color-mix(in srgb, var(--text) 24%, transparent) 25%, transparent 98%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    font-size: 13.9cqw;
+    letter-spacing: -0.055em;
+    line-height: 1.05;
+    white-space: nowrap;
+  }
   footer {
     display: flex;
     flex: none;
