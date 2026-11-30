@@ -1,0 +1,571 @@
+---
+// OC Lockdown, told as a short story in my own words: the idea, what you do, the districts, the
+// blocks, the controls, then how I made it. Pictures are real captures of the game; clips are muted
+// and only play when pressed.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Shot from '../../components/projects/Shot.astro';
+import type { Media } from '../../data/projects';
+import { games } from '../../data/games';
+
+const game = games.find((g) => g.slug === 'oc-lockdown')!;
+const host = 'oclockdown.pages.dev';
+const f = (n: string) => `/games/oc-lockdown/${n}`;
+const still = (src: string, alt: string, ratio = '16 / 9'): Media => ({ kind: 'image', src: f(src), alt, ratio });
+const clip = (name: string, alt: string): Media => ({
+  kind: 'clip',
+  src: f(`${name}.mp4`),
+  poster: f(`${name}-poster.webp`),
+  alt,
+  loop: true,
+});
+
+const toc = [
+  { id: 'overview', title: 'Overview' },
+  { id: 'idea', title: 'The idea' },
+  { id: 'play', title: 'What you do' },
+  { id: 'world', title: 'Where you play' },
+  { id: 'look', title: 'The look' },
+  { id: 'controls', title: 'Controls' },
+  { id: 'built', title: 'How I made it' },
+];
+
+const districts = [
+  { src: 'woodbridge.webp', name: 'Woodbridge', text: 'Six chases on the streets around its lakes.', alt: 'Woodbridge in blocks: a lake on the right, a channel across the front and rows of houses behind' },
+  { src: 'turtlerock.webp', name: 'Turtle Rock', text: 'Six chases on curving streets in the hills.', alt: 'Turtle Rock in blocks: houses on curving streets, with a lake and dark hills behind them' },
+  { src: 'newport.webp', name: 'Newport Harbor', text: 'Six chases between the islands, the bridges and the coast.', alt: 'Newport Harbor in blocks: a strip of beach houses in front, the islands and the channel behind' },
+  { src: 'spectrum.webp', name: 'Irvine Spectrum', text: 'Six chases around the freeways and office parks.', alt: 'Irvine Spectrum in blocks: a freeway interchange below office towers and parking lots' },
+  { src: 'costamesa.webp', name: 'Costa Mesa', text: 'Three chases. Two of them are rated Hard.', alt: 'Costa Mesa in blocks: a freeway interchange between a grid of houses and large parking lots' },
+  { src: 'laguna.webp', name: 'Laguna Beach', text: 'Six chases, from two roadblocks in the canyon to eight on the coast.', alt: 'Laguna Beach in blocks: the beach in front, the town behind it and the canyon road running into the hills' },
+];
+
+const steps = [
+  { name: 'Borrow a world', text: 'Map Craft rebuilds the county from public maps, aerial photos and height scans. The game takes six squares of it, one for each district.' },
+  { name: 'Load the real roads', text: 'The getaway car and the patrol cars drive the actual street network, with its one-way streets, bridges and ramps. Freeways are fast and parking aisles are slow.' },
+  { name: 'Write a solver', text: 'A program finds the smallest set of junctions that cuts a starting point off from every way out. It may only use a junction that a patrol car can reach before the getaway car could.' },
+  { name: 'Pick the levels', text: 'The solver graded about 210 starting points, and 33 were kept. The number of roadblocks in its best answer became the par of each chase.' },
+  { name: 'Play it by program', text: 'Programs with different habits, from random to careful, played about 2,500 chases to look for rules that did not hold up.' },
+  { name: 'Fix what they found', text: 'One rule let a single lucky roadblock win, and the getaway car was too predictable. Both were fixed.' },
+];
+---
+
+<BaseLayout title={game.name} description="OC Lockdown: a roadblock strategy game on the real streets of Orange County, rebuilt in blocks, and how I made it.">
+  <article class="page">
+    <nav class="back"><a href="/#games"><span aria-hidden="true">←</span> Games</a></nav>
+
+    <nav class="toc" aria-label="Sections of OC Lockdown" data-toc>
+      <ol>{toc.map((t) => <li><a href={`#${t.id}`}>{t.title}</a></li>)}</ol>
+    </nav>
+
+    <header class="intro" id="overview">
+      <h1>{game.name}</h1>
+      <p class="tagline">A getaway car is loose on the real roads of Orange County. Close every way out before it reaches one.</p>
+      <div class="actions">
+        <a class="btn" href={game.url} target="_blank" rel="noopener">Play OC Lockdown <span aria-hidden="true">↗</span></a>
+        <ul class="tags">{['Free', 'Browser', 'Desktop and phone', 'three.js'].map((t) => <li>{t}</li>)}</ul>
+      </div>
+    </header>
+
+    <div class="wide hero">
+      <Shot media={still('title.webp', 'The OC Lockdown front page: the title over a view of Laguna Beach in blocks, with a Play button')} address={host} eager />
+    </div>
+
+    <section class="block" id="idea">
+      <h2>The idea</h2>
+      <p>A getaway car has just left a robbery, and you never see it. What you see is red paint spreading along the streets, which marks everywhere the car could be by now. You are the dispatcher. You have patrol cars, a map and a few minutes, and you have to work out which junctions to close before the red gets to the edge.</p>
+      <p>I had already rebuilt Orange County in blocks for <a href="/projects/map-craft">Map Craft</a>, and I wanted a game where the real map matters. Here the map is the whole puzzle. A canyon with one road through it is easy to close. A street grid is not.</p>
+      <div class="wide"><Shot media={still('red.webp', 'The red spread over the streets and parking lots around Irvine Center Drive, 1:26 into a chase')} address={host} /></div>
+      <p class="after">The red moves at the speed a car can really drive each road, so it runs ahead along the big roads and then fills in the side streets behind them.</p>
+    </section>
+
+    <section class="block" id="play">
+      <h2>What you do</h2>
+      <p>You point at a junction, and the game tells you which patrol car would go, how long it would take, whether it beats the getaway car there, and how many ways out it would close. One click sends it. The patrol car drives there on the real roads, and when it arrives the whole road is closed at that spot, both sides of a divided road included. A bridge passing overhead stays open.</p>
+      <div class="wide"><Shot media={still('roadblock.webp', 'The pointer on a junction of West Yale Loop in Woodbridge: unit 5 gets there in 45 seconds, beats the car by 80 seconds and takes the ways out from 73 to 0')} address={host} /></div>
+      <p class="after">In most chases the clock is stopped until you press Start, and you can pause to think again. Four of the 33 are live: the clock starts when you take the call and cannot be paused. A banner at the top says how few roadblocks can still seal the area, or tells you that it is too late to seal it and you should block the car’s likely road instead.</p>
+      <div class="wide"><Shot media={clip('seal', 'Planning a chase in Laguna Canyon with the clock stopped: two patrol cars sent, 19 ways out down to zero, then Start and a three-star win')} address={host} /></div>
+      <p class="after">You also learn things along the way. Cameras and patrol cars report the getaway car when it passes, and each report shrinks the red. A camera that has stayed silent helps too, because it proves the car has not passed that way. Once per chase you can call a helicopter sweep, which finds the car and then has to leave.</p>
+      <div class="wide"><Shot media={clip('chase', 'A chase in Newport Harbor: the red spreads, patrol cars drive to their posts, a helicopter sweep shrinks the red to a small patch, and the last way out closes')} address={host} /></div>
+      <p class="after">Closing every way out with no more roadblocks than par earns three stars, and up to two extra roadblocks earns two. If the car runs into one of your roadblocks while other ways out were still uncovered, that is luck, and luck is worth one star. Afterward the game draws the route the car really took.</p>
+      <div class="wide"><Shot media={still('sealed.webp', 'The end of a chase in Newport Harbor: the car ran into a roadblock on Back Bay Drive, a dark line shows its route and white rings show a set of roadblocks that seals the chase')} address={host} /></div>
+    </section>
+
+    <section class="block" id="world">
+      <h2>Where you play</h2>
+      <p>There are six districts. In each one the chase is held inside a circle 4.6 kilometers wide, and a way out is any road that crosses it. Every district is open from the start, so you can play them in any order.</p>
+      <div class="wide"><Shot media={still('overview.webp', 'All of the Newport Harbor district from above, with red markers on every way out around the edge')} address={host} /></div>
+      <div class="wide pair">
+        {districts.map((d) => (
+          <figure>
+            <Shot media={still(d.src, d.alt)} address={host} />
+            <figcaption>{d.name}. {d.text}</figcaption>
+          </figure>
+        ))}
+      </div>
+      <p class="after">Geography sets the difficulty. Water, hills and gated streets leave few ways out, so the Laguna Canyon chase starts with 19 open and takes two roadblocks. A Costa Mesa chase can start with 88, and every second of delay adds more junctions to close.</p>
+      <div class="wide"><Shot media={still('levels.webp', 'The Levels page: the Woodbridge and Turtle Rock chases, each with its map, difficulty, par and stars')} address={host} /></div>
+    </section>
+
+    <section class="block" id="look">
+      <h2>The look, and the size of a block</h2>
+      <p>From high up the world is drawn in 8-meter blocks, then 4, then 1 as you come down. That keeps it blocky at every height, and it still loads quickly because the fine blocks are only fetched for the place you are looking at.</p>
+      <div class="wide"><Shot media={clip('zoom', 'Coming down from the whole Irvine Spectrum district to 1-meter blocks beside a freeway bridge')} address={host} /></div>
+      <p class="after">The colors have to be read at a glance, so each one has a single job. Dark asphalt is a road the car can drive, red is where it could be, yellow is closed, blue is a patrol car on its way, and a grayed-out road no longer leads to any way out. Side streets get a dashed white center line up close, so they do not look like footpaths. The patrol cars are drawn far larger than life when you are high up, so they read like pieces on a board.</p>
+      <div class="wide"><Shot media={still('close.webp', 'A patrol car and a barrier closing a road beside a parking lot at Irvine Spectrum, in 1-meter blocks')} address={host} /></div>
+    </section>
+
+    <section class="block" id="controls">
+      <h2>Controls, on a keyboard or a phone</h2>
+      <p>On a computer you drag to slide the view, right-drag to turn it, scroll to zoom toward the pointer, and double-click to fly somewhere. M opens the map, Space pauses and H resets the view. The map in the corner works as a control as well: open it and you can send units by clicking its junctions.</p>
+      <p>A phone has no pointer to hover with, so tapping a junction opens a card with the same facts, and a second tap on Send is what commits the patrol car. One finger slides the view, a pinch zooms and two fingers turn it. The numbers and units sit in a bar under the world, and the Map and More buttons hold the rest.</p>
+      <div class="wide"><Shot media={still('phone.webp', 'Three phone screens: the open map, the card with its Send button, and a three-star result', '1100 / 769')} address={host} /></div>
+    </section>
+
+    <section class="block how" id="built">
+      <h2>How I made it</h2>
+      <p>Nothing in OC Lockdown is drawn by hand. The world, the roads and the levels all come from public data about the real Orange County, and programs turned that data into a game.</p>
+      <dl class="stats">
+        <div><dt>33</dt><dd>chases</dd></div>
+        <div><dt>6</dt><dd>districts, each 5 km across</dd></div>
+        <div><dt>82,000</dt><dd>road segments</dd></div>
+        <div><dt>1 m</dt><dd>blocks up close</dd></div>
+      </dl>
+      <ol class="chain" aria-hidden="true">{steps.map((s) => <li>{s.name}</li>)}</ol>
+      <ol class="steps">
+        {steps.map((s) => (
+          <li>
+            <h3>{s.name}</h3>
+            <p>{s.text}</p>
+          </li>
+        ))}
+      </ol>
+      <div class="wide"><Shot media={still('made.webp', 'The How it was made page of the game’s site, with its numbers and six short explanations')} address={host} /></div>
+      <div class="notes">
+        <div>
+          <h3>The solver plays along</h3>
+          <p>The program that set the par also runs while you play. The banner’s count of roadblocks still needed is its answer for where the red is now and which patrol cars are free.</p>
+        </div>
+        <div>
+          <h3>A car with no habits</h3>
+          <p>Each chase gives the streets new random weights, and the car takes what looks like its quickest way out. Replay a level and it may run somewhere else.</p>
+        </div>
+        <div>
+          <h3>Only in your browser</h3>
+          <p>Your stars are stored only in the browser you play in. It is a free hobby project and is not affiliated with any police department or city.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="end">
+      <a class="btn big" href={game.url} target="_blank" rel="noopener">Play OC Lockdown <span aria-hidden="true">↗</span></a>
+      <p class="note">Free, in the browser. Works on a computer or a phone. Road and place data © OpenStreetMap contributors.</p>
+      <nav class="pager" aria-label="Games">
+        <a href="/#games"><span aria-hidden="true">←</span> All games</a>
+        <a href="/#projects">Projects <span aria-hidden="true">→</span></a>
+      </nav>
+    </footer>
+  </article>
+</BaseLayout>
+
+<script>
+  // Side menu: the section you're reading is highlighted as you scroll, and a click glides there.
+  const nav = document.querySelector<HTMLElement>('[data-toc]');
+  if (nav) {
+    const links = [...nav.querySelectorAll<HTMLAnchorElement>('a')];
+    const targets = links.map((a) => document.getElementById(a.hash.slice(1))!);
+    let current = -1;
+    const update = () => {
+      const line = window.innerHeight * 0.35;
+      let i = 0;
+      targets.forEach((t, k) => {
+        if (t && t.getBoundingClientRect().top <= line) i = k;
+      });
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) i = targets.length - 1;
+      if (i === current) return;
+      current = i;
+      links.forEach((a, k) => (k === i ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
+    };
+    let queued = false;
+    window.addEventListener(
+      'scroll',
+      () => {
+        if (queued) return;
+        queued = true;
+        requestAnimationFrame(() => {
+          queued = false;
+          update();
+        });
+      },
+      { passive: true },
+    );
+    window.addEventListener('resize', update);
+    update();
+    links.forEach((a, k) =>
+      a.addEventListener('click', (e) => {
+        e.preventDefault();
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        targets[k].scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+        history.replaceState(null, '', a.hash);
+      }),
+    );
+  }
+</script>
+
+<style>
+  .page {
+    --col: 720px;
+    --wide: 1040px;
+    padding: 0 var(--gutter) 40px;
+  }
+  .page > *,
+  .block > * {
+    max-width: var(--col);
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .page > .wide,
+  .block > .wide,
+  .how > .stats,
+  .how > .steps,
+  .how > .chain,
+  .how > .notes {
+    max-width: var(--wide);
+  }
+  .page > .block {
+    max-width: none;
+  }
+  .back {
+    padding-top: 28px;
+  }
+  .back a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 15px;
+  }
+  .back a span {
+    color: var(--tan);
+  }
+  .page [id] {
+    scroll-margin-top: 96px;
+  }
+
+  .toc {
+    display: none;
+  }
+  @media (min-width: 1300px) {
+    .page {
+      --wide: min(1040px, calc(100vw - 480px));
+    }
+    .toc {
+      display: block;
+      position: fixed;
+      top: 128px;
+      left: max(36px, calc((100vw - var(--wide)) / 2 - 216px));
+      width: 176px;
+      max-width: none;
+      margin: 0;
+      z-index: 5;
+    }
+  }
+  .toc ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-left: 1px solid var(--line);
+  }
+  .toc a {
+    display: block;
+    margin-left: -1px;
+    padding: 7px 0 7px 16px;
+    border-left: 2px solid transparent;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.35;
+    text-decoration: none;
+    transition: color 0.15s ease;
+  }
+  .toc a:hover,
+  .toc a[aria-current] {
+    color: var(--text);
+  }
+  .toc a[aria-current] {
+    border-left-color: var(--tan);
+  }
+
+  .intro {
+    display: grid;
+    justify-items: start;
+    gap: 16px;
+    padding: clamp(32px, 6vw, 64px) 0 clamp(28px, 4vw, 44px);
+  }
+  h1 {
+    margin: 0;
+    font-weight: 400;
+    font-size: clamp(40px, 6vw, 60px);
+    line-height: 1.05;
+  }
+  .tagline {
+    margin: 0;
+    font-size: 21px;
+    line-height: 1.45;
+    color: var(--project-body);
+    font-weight: 300;
+  }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 18px;
+    margin-top: 6px;
+  }
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .tags li {
+    font-size: 14px;
+    padding: 3px 12px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--project-body);
+  }
+  .btn {
+    display: inline-flex;
+    gap: 6px;
+    align-items: center;
+    padding: 11px 18px;
+    border-radius: 8px;
+    background: var(--cream);
+    color: var(--bg);
+    font-size: 15px;
+    text-decoration: none;
+    transition: background 0.2s var(--ease-out);
+  }
+  .btn:hover {
+    background: var(--text);
+  }
+  :global(:root[data-theme='light']) .btn {
+    background: var(--text);
+    color: var(--bg);
+  }
+  :global(:root[data-theme='light']) .btn:hover {
+    background: var(--nav);
+  }
+  .btn.big {
+    padding: 15px 26px;
+    font-size: 17px;
+  }
+  .hero {
+    padding-bottom: clamp(24px, 4vw, 40px);
+  }
+
+  .block {
+    padding: clamp(40px, 6vw, 72px) 0 0;
+  }
+  h2 {
+    margin-top: 0;
+    margin-bottom: 18px;
+    font-weight: 400;
+    font-size: clamp(28px, 3.6vw, 36px);
+    line-height: 1.15;
+    text-wrap: balance;
+  }
+  .block p {
+    margin-top: 0;
+    margin-bottom: 18px;
+    font-size: 18px;
+    line-height: 1.7;
+    color: var(--project-body);
+    font-weight: 300;
+  }
+  .block .wide {
+    margin-top: 30px;
+    margin-bottom: 30px;
+  }
+  .block p.after {
+    margin-top: 0;
+  }
+  .block p.caption,
+  figcaption {
+    margin: -16px auto 30px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--muted);
+  }
+  figcaption {
+    margin: 12px 0 0;
+  }
+  .gallery,
+  .pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .pair figure {
+    margin: 0;
+  }
+
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 30px;
+    margin-bottom: 40px;
+  }
+  .stats div {
+    padding: 20px 18px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--bg-raised);
+  }
+  .stats dt {
+    font-size: 38px;
+    line-height: 1;
+    color: var(--text);
+    font-weight: 300;
+  }
+  .stats dd {
+    margin: 10px 0 0;
+    font-size: 15px;
+    line-height: 1.45;
+    color: var(--project-body);
+    font-weight: 300;
+  }
+  h3 {
+    margin: 0 0 6px;
+    font-weight: 400;
+    font-size: 19px;
+    color: var(--text);
+  }
+  .chain {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 0;
+    margin: 0 auto 26px;
+    padding: 0;
+    list-style: none;
+    counter-reset: c;
+  }
+  .chain li {
+    counter-increment: c;
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    color: var(--text);
+  }
+  .chain li::before {
+    content: counter(c);
+    display: grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    margin-right: 8px;
+    border: 1px solid var(--tan);
+    border-radius: 50%;
+    color: var(--tan);
+    font-size: 13px;
+  }
+  .chain li:not(:last-child)::after {
+    content: '';
+    width: 22px;
+    height: 1px;
+    margin: 0 10px;
+    background: var(--tan);
+    opacity: 0.6;
+  }
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 26px 40px;
+    padding: 0;
+    list-style: none;
+    counter-reset: s;
+  }
+  .steps li {
+    counter-increment: s;
+    display: grid;
+    grid-template-columns: 36px minmax(0, 1fr);
+    align-content: start;
+    column-gap: 14px;
+  }
+  .steps li::before {
+    content: counter(s);
+    grid-row: 1 / span 2;
+    font-size: 20px;
+    line-height: 1.3;
+    color: var(--tan);
+    font-weight: 300;
+  }
+  .steps p,
+  .notes p {
+    margin: 0;
+    font-size: 17px;
+  }
+  .notes {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 48px;
+  }
+  .notes div {
+    padding: 22px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+  }
+
+  .end {
+    display: grid;
+    justify-items: center;
+    gap: 14px;
+    padding: clamp(56px, 8vw, 96px) 0 24px;
+  }
+  .end .note {
+    margin: 0 0 26px;
+    font-size: 15px;
+    color: var(--muted);
+  }
+  .pager {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 16px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+  }
+  .pager a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 15px;
+  }
+  .pager a:hover {
+    color: var(--tan);
+  }
+
+  @media (max-width: 760px) {
+    .stats {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .notes,
+    .steps,
+    .pair {
+      grid-template-columns: 1fr;
+    }
+    .gallery {
+      gap: 10px;
+    }
+    .chain {
+      display: none;
+    }
+    .block p {
+      font-size: 17px;
+    }
+    .actions .btn,
+    .btn.big {
+      width: 100%;
+      justify-content: center;
+    }
+  }
+</style>
