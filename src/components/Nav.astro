@@ -74,8 +74,8 @@ const photoTabs = [
       }
     </ul>
     {
-      !isHome && (
-        <button type="button" class="theme" data-theme-toggle aria-label="Switch between light and dark" title="Light / dark">
+      isHome && (
+        <button type="button" class="theme-side" data-theme-toggle aria-label="Switch between light and dark" title="Light / dark">
           <ThemeIcon />
         </button>
       )
@@ -85,6 +85,11 @@ const photoTabs = [
 
 <nav class="tabs" aria-label="Main" data-tabs>
   <ul>
+    <li>
+      <a class="home" href={isHome ? '#top' : '/'} data-astro-prefetch={isHome ? 'false' : undefined} aria-label={isHome ? 'Home, back to the top' : 'Home'} title="Home">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3.5 11 8.5-7 8.5 7M6 9.2V20h4.5v-6h3v6H18V9.2" /></svg>
+      </a>
+    </li>
     {
       sections.map((s) => (
         <li>
@@ -99,6 +104,11 @@ const photoTabs = [
         </li>
       ))
     }
+    <li class="theme-item">
+      <button type="button" class="theme" data-theme-toggle aria-label="Switch between light and dark" title="Light / dark">
+        <ThemeIcon />
+      </button>
+    </li>
   </ul>
 </nav>
 
@@ -120,7 +130,8 @@ const photoTabs = [
 
 <script>
   // Light / dark: remembered on this device; light unless the visitor picked dark. Any element with
-  // data-theme-toggle switches it (the header and rail buttons, the iPhone drawer's switch).
+  // data-theme-toggle switches it (the button at the end of the tabs; on iPhone
+  // the one beside the mail icon and the drawer's switch, both on the home page only).
   const root = document.documentElement;
   const toggles = document.querySelectorAll<HTMLElement>('[data-theme-toggle]');
   const sync = () => {
@@ -291,26 +302,30 @@ const photoTabs = [
     stroke-linecap: round;
     stroke-linejoin: round;
   }
-  .theme {
+  /* iPhone, home page: light/dark beside the mail icon (elsewhere it ends the row of tabs). */
+  .theme-side {
+    display: none;
     position: relative;
-    display: grid;
-    place-items: center;
-    flex: none;
-    width: 34px;
-    height: 34px;
     padding: 0;
-    border: 1px solid var(--line);
-    border-radius: 50%;
+    border: 0;
     background: none;
-    color: var(--muted);
+    color: var(--nav);
     cursor: pointer;
-    transition:
-      color 150ms ease,
-      border-color 150ms ease;
   }
-  .theme:hover {
-    color: var(--accent);
-    border-color: var(--accent);
+  .theme-side::before {
+    content: '';
+    position: absolute;
+    inset: -11px -6px -11px -7px;
+  }
+  .theme-side :global(.theme-icon) {
+    width: 21px;
+    height: 21px;
+    stroke-width: 1.5;
+  }
+  @media (max-width: 760px) {
+    .theme-side {
+      display: block;
+    }
   }
 
   /* ── The section tabs: in the header row at first, then pinned as a floating pill ── */
@@ -361,6 +376,44 @@ const photoTabs = [
   .tabs a[aria-current] {
     background: var(--text);
     color: var(--bg);
+  }
+  .tabs .theme {
+    position: relative;
+    display: grid;
+    place-items: center;
+    height: 38px;
+    border: 0;
+    border-radius: 99px;
+    background: none;
+    color: var(--nav);
+    cursor: pointer;
+    transition:
+      color 150ms ease,
+      background-color 150ms ease;
+  }
+  .tabs .theme:hover {
+    background: color-mix(in srgb, var(--text) 8%, transparent);
+  }
+  .tabs .theme:active {
+    background: color-mix(in srgb, var(--text) 14%, transparent);
+  }
+  .tabs .theme:focus-visible {
+    outline-offset: 1px;
+  }
+  .tabs .home,
+  .tabs .theme {
+    justify-content: center;
+    width: 42px;
+    padding: 0;
+  }
+  .tabs .home svg {
+    width: 18px;
+    height: 18px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
   }
   .tabs a:focus-visible {
     outline-offset: 1px;
@@ -419,6 +472,11 @@ const photoTabs = [
     background: var(--accent);
   }
 
+  @media (min-width: 1001px) and (max-width: 1180px) {
+    .tabs a:not(.home) {
+      padding: 0 7px;
+    }
+  }
   /* Narrower screens: the tabs get a row of their own under the name, pinned to the top edge. */
   @media (max-width: 1000px) {
     .tabs {
@@ -431,7 +489,8 @@ const photoTabs = [
       padding: 3px;
       justify-content: space-between;
     }
-    .tabs a {
+    .tabs a,
+    .tabs .theme {
       height: 35px;
     }
     .photo-tabs {
@@ -466,8 +525,40 @@ const photoTabs = [
       gap: 14px;
     }
     .tabs a {
-      padding: 0 clamp(4px, 1.75vw, 14px);
-      font-size: clamp(9.5px, 3.07vw, 14px);
+      padding: 0 clamp(2px, 1.5vw, 14px);
+      font-size: clamp(8.5px, 2.9vw, 14px);
+    }
+    .tabs ul {
+      gap: 0;
+    }
+    .tabs .theme-item {
+      display: none;
+    }
+    .tabs .home {
+      position: relative;
+      width: clamp(24px, 8vw, 42px);
+    }
+    .tabs .home::before {
+      content: '';
+      position: absolute;
+      inset: -5px -2px -5px -6px;
+    }
+    .tabs .home svg {
+      width: 16px;
+      height: 16px;
+    }
+    @media (max-width: 350px) {
+      .side,
+      .icons {
+        gap: 10px;
+      }
+      .brand {
+        gap: 8px;
+      }
+      .tabs a:not(.home) {
+        padding: 0 3px;
+        letter-spacing: -0.02em;
+      }
     }
     .photo-tabs a {
       padding: 6px 0;

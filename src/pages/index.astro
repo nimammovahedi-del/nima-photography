@@ -11,7 +11,7 @@ import InstitutionLogo from '../components/research/InstitutionLogo.astro';
 import PaperMini from '../components/research/PaperMini.astro';
 import { games } from '../data/games';
 import { projects } from '../data/projects';
-import { institutions, papers } from '../data/research/papers';
+import { papers } from '../data/research/papers';
 import { about, aboutPath, home, regions, site, sortedPlaces } from '../site.config';
 
 const [first, last] = site.name.split(' ');
@@ -106,10 +106,7 @@ const [first, last] = site.name.split(' ');
                 </div>
                 <div class="inst">
                   <InstitutionLogo id={p.institution} size={84} />
-                  <p>
-                    <span>{institutions[p.institution].name}</span>
-                    {p.date}
-                  </p>
+                  <p>{p.date}</p>
                 </div>
               </a>
             </li>
@@ -356,7 +353,7 @@ const [first, last] = site.name.split(' ');
   }
   .papers a {
     display: grid;
-    grid-template-columns: 222px minmax(0, 1fr) 220px;
+    grid-template-columns: 222px minmax(0, 1fr) auto;
     gap: 32px;
     align-items: center;
     height: 100%;
@@ -406,10 +403,6 @@ const [first, last] = site.name.split(' ');
     font-size: 15px;
     line-height: 1.45;
     text-align: right;
-  }
-  .inst span {
-    display: block;
-    color: var(--text);
   }
   .inst :global(.logo-tile) {
     border: 1px solid var(--line);
@@ -511,9 +504,6 @@ const [first, last] = site.name.split(' ');
     }
     .papers .title {
       padding-left: 0;
-    }
-    .papers .inst p {
-      display: none;
     }
     .about {
       grid-template-columns: 1fr;

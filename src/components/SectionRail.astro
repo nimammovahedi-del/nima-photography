@@ -1,10 +1,9 @@
 ---
-// Home page only. Desktop: a thin rail fixed at the left edge, one line per section, with the
-// light/dark button at its foot. iPhone: a small tab on the left edge opens the same list as a
+// Home page only. Desktop: a thin rail fixed at the left edge, one line per section.
+// iPhone: a small tab on the left edge opens the same list as a
 // drawer (a real modal dialog), with the dark-mode switch. The script also marks the section in
 // view on the rail, in the drawer and on the top tabs.
 import { sections } from '../lib/sections';
-import ThemeIcon from './ThemeIcon.astro';
 ---
 
 <aside class="rail" aria-label="Page sections">
@@ -21,9 +20,6 @@ import ThemeIcon from './ThemeIcon.astro';
       }
     </ul>
   </nav>
-  <button type="button" class="theme" data-theme-toggle aria-label="Switch between light and dark" title="Light / dark">
-    <ThemeIcon />
-  </button>
 </aside>
 
 <button type="button" class="rail-tab" aria-haspopup="dialog" aria-expanded="false" aria-controls="drawer" aria-label="Open sections">
@@ -140,27 +136,6 @@ import ThemeIcon from './ThemeIcon.astro';
   .rail a[aria-current] i {
     width: 28px;
     background: var(--accent);
-  }
-  .theme {
-    position: absolute;
-    bottom: 22px;
-    display: grid;
-    place-items: center;
-    width: 34px;
-    height: 34px;
-    padding: 0;
-    border: 1px solid var(--line);
-    border-radius: 50%;
-    background: var(--bg);
-    color: var(--muted);
-    cursor: pointer;
-    transition:
-      color 150ms ease,
-      border-color 150ms ease;
-  }
-  .theme:hover {
-    color: var(--accent);
-    border-color: var(--accent);
   }
   @media (prefers-reduced-motion: reduce) {
     .rail i {
