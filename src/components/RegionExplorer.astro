@@ -59,7 +59,7 @@ const snapshots = regions.map((r) => {
   };
   // On an iPhone the strips are nearly square, so the same globe is framed again in their right
   // half, clear of the words.
-  const list = home && inRegion.length <= 4 ? 152 : 210;
+  const list = inRegion.length <= 4 ? 152 : 210;
   const phone: typeof BOX = [
     [346 * 0.49, list * 0.1],
     [346 * 0.96, list * 0.9],
@@ -70,7 +70,7 @@ const snapshots = regions.map((r) => {
     places: inRegion,
     views: [
       { ...draw(W, H, BOX), cls: 'wide' },
-      { ...draw(346, list, phone), cls: 'tall' },
+      ...(home ? [{ ...draw(346, list, phone), cls: 'tall' }] : []),
     ],
   };
 });
@@ -737,14 +737,12 @@ const config = {
     stroke-width: 0.35;
   }
   @media (max-width: 760px) {
-    .snap.wide {
+    .home .snap.wide {
       display: none;
     }
-    .snap.tall {
+    .home .snap.tall {
       display: block;
     }
-    .panel::before,
-    :global(:root[data-theme='light']) .panel::before,
     .home .panel::before,
     :global(:root[data-theme='light']) .home .panel::before {
       background: linear-gradient(90deg, var(--sea) 32%, color-mix(in srgb, var(--sea) 0%, transparent) 50%);

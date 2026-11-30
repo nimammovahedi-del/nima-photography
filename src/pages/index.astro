@@ -133,7 +133,12 @@ const [first, last] = site.name.split(' ');
         <div class="me">
           <img class="portrait" src="/portrait.jpg" alt={`Portrait of ${site.name}`} width="400" height="400" loading="lazy" />
           <div class="bio">
-            {about.map((p) => <p>{p}</p>)}
+            {about.map((p) => (
+              <>
+                <p class="full" set:html={p.full} />
+                <p class="short" set:html={p.short} />
+              </>
+            ))}
           </div>
           <div class="way">
             <h3>Along the way</h3>
@@ -625,6 +630,34 @@ const [first, last] = site.name.split(' ');
     }
     .way li {
       font-size: 14px;
+    }
+  }
+
+  /* The bio has a shorter version for phones. */
+  .bio .short {
+    display: none;
+  }
+  .bio {
+    display: grid;
+    gap: 14px;
+  }
+  .bio p.full,
+  .bio p.short {
+    margin: 0;
+  }
+  .bio :global(a) {
+    border-bottom: 1px solid var(--line);
+    text-decoration: none;
+  }
+  .bio :global(a:hover) {
+    border-color: var(--accent);
+  }
+  @media (max-width: 760px) {
+    .bio .full {
+      display: none;
+    }
+    .bio .short {
+      display: block;
     }
   }
 </style>
