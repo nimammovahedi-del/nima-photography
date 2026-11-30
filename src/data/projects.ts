@@ -1058,8 +1058,8 @@ const all: Project[] = [
 const order: Project['slug'][] = [
   'ergo', 'map-craft', 'check-congress',
   'courtfolio', 'seriescheck', 'decretal',
-  'best-bricks', 'fed-money', 'subsequence',
-  'diligently', 'unvault', 'fairclaim',
+  'best-bricks', 'diligently', 'subsequence',
+  'fed-money', 'unvault', 'fairclaim',
 ];
 
 export const projects: Project[] = order.flatMap((slug) => all.filter((p) => p.slug === slug));
