@@ -15,8 +15,8 @@ export interface Game {
   thumb?: string;
   /** The words of the card's link to the game's own page. */
   read: string;
-  /** Still being made: its card and page say "Coming soon". */
-  soon?: boolean;
+  /** Still being made: the tag on its home card, such as "In development". */
+  soon?: string;
 }
 
 export const games: Game[] = [
@@ -31,6 +31,18 @@ export const games: Game[] = [
     url: 'https://umbara-asy.pages.dev/',
     thumb: '/games/umbara/cover.webp',
     read: 'Trailer and how I made it',
+  },
+  {
+    slug: 'neon-nightrunner',
+    name: 'Neon Nightrunner',
+    home:
+      'Arcade night racing through a neon city under curfew. See the trailer, the six cars from first sketch to now, and how a shelved game turned into a racing one.',
+    summary:
+      'Arcade night racing through a neon city under curfew: pick a car, drift the wet streets and reach the transmitter before the clock runs out. Made in Godot. Watch the trailer and see how I made it.',
+    tags: ['In development', 'Godot', 'Desktop', 'Trailer'],
+    thumb: '/games/neon-nightrunner/banner.webp',
+    read: 'Trailer and how I made it',
+    soon: 'In development',
   },
   {
     slug: 'oc-lockdown',
@@ -55,15 +67,5 @@ export const games: Game[] = [
     url: 'https://capytime.pages.dev/',
     thumb: '/games/capy-time/banner.webp',
     read: 'How I made it',
-  },
-  {
-    slug: 'neon-nightrunner',
-    name: 'Neon Nightrunner',
-    home: 'Carry the list across the city before curfew. Get it on the air.',
-    summary: 'Carry the list across the city before curfew. Get it on the air.',
-    tags: [],
-    thumb: '/games/neon-nightrunner/banner.webp',
-    read: 'Coming soon',
-    soon: true,
   },
 ];
