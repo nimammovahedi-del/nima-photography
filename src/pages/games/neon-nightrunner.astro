@@ -1,75 +1,1096 @@
 ---
-// Neon Nightrunner is still being made: its title screen and "Coming soon".
+// Neon Nightrunner, in my own words: the game, the trailer, what you do, the city and its look, the
+// cars from first sketch to now, the first game that was shelved, testing, and how I made it.
+// Pictures, clips and the trailer are the game's own, copied unchanged from its site
+// (neonnightrun.pages.dev); clips play only when pressed and the cars turn only when dragged.
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import Shot from '../../components/projects/Shot.astro';
+import BeforeAfter from '../../components/games/BeforeAfter.astro';
+import CarTurn from '../../components/games/CarTurn.astro';
+import type { Media } from '../../data/projects';
 import { games } from '../../data/games';
 
 const game = games.find((g) => g.slug === 'neon-nightrunner')!;
+const site = 'https://neonnightrun.pages.dev/';
+const host = 'neonnightrun.pages.dev';
+const f = (n: string) => `/games/neon-nightrunner/${n}`;
+const still = (src: string, alt: string, ratio = '16 / 9'): Media => ({ kind: 'image', src: f(src), alt, ratio });
+const clip = (name: string, alt: string): Media => ({
+  kind: 'clip',
+  src: f(`loop-${name}.mp4`),
+  poster: f(`loop-${name}.webp`),
+  alt,
+  loop: true,
+  ratio: '16 / 9',
+});
+
+const toc = [
+  { id: 'overview', title: 'Overview' },
+  { id: 'trailer', title: 'Trailer' },
+  { id: 'play', title: 'What you do' },
+  { id: 'city', title: 'The city' },
+  { id: 'cars', title: 'The cars' },
+  { id: 'story', title: 'From one game to another' },
+  { id: 'testing', title: 'Testing' },
+  { id: 'built', title: 'How I made it' },
+];
+
+const play = [
+  { clip: 'car', title: 'Pick a car', text: 'Six cars, each with its own handling. Longshadow is the fastest, Tick takes the tightest corners and Rampart shrugs off a crash. None is best everywhere.' },
+  { clip: 'race', title: 'Race a route', text: 'Eleven routes, at night, in the rain. A mast is a tall gate of light across the road, and you pass through every one in order.' },
+  { clip: 'drift', title: 'Drift the corners', text: 'The city is full of square turns. Hold the handbrake and steer to slide round. Sliding fills a boost, but every slide costs speed.' },
+  { clip: 'mast', title: 'Beat the curfew', text: 'A clock counts down from the start. Reach the last mast before it hits zero and the list goes on the air.' },
+];
+
+const districts = [
+  { key: 'lowgate', name: 'Lowgate', time: '18 November, 03:37', note: 'The loop road, the through street and the square blocks were there from the start. The towers with the screens came later.' },
+  { key: 'highreach', name: 'Highreach', time: '18 November, 11:20', note: 'The hill town over the river, with its rows stepping up the slope.' },
+  { key: 'glasshollow', name: 'Glasshollow', time: '18 November, 17:37', note: 'Downtown on a raised deck, its towers grouped in the middle.' },
+  { key: 'corvel', name: 'Corvel', time: '18 November, 19:37', note: 'The civic circus: streets like spokes round a park, an institution in each wedge.' },
+  { key: 'mirrin', name: 'Mirrin Crest', time: '18 November, 19:17', note: 'One spire on a plateau, with the studios hung from it.' },
+  { key: 'brack', name: 'Brack Wharf', time: '18 November, 19:17', note: 'The port: cranes on the water and rows of stacks behind.' },
+];
+
+const grades = [
+  { key: 'A', name: 'Violet and blue' },
+  { key: 'B', name: 'Dark amber' },
+  { key: 'D', name: 'Red' },
+  { key: 'E', name: 'Cold blue and white' },
+  { key: 'G', name: 'Black, white and red' },
+  { key: 'CX', name: 'Acid green and yellow', chosen: true },
+];
+
+const t = (n: string) => f(`turn/${n}.webp`);
+const cars = [
+  {
+    name: 'Pale Moth',
+    kind: 'the low coupe',
+    versions: [
+      { label: 'Board', sheet: t('moth_b'), note: 'The first shape: a wedge with louvres over the engine, a dish and an aerial.' },
+      { label: 'First in the race', sheet: t('pale_moth_1'), note: 'Wheel wells cut into the body, deep wheels, wipers and a plate.' },
+      { label: 'Now', sheet: t('pale_moth_now'), note: 'Lamps that read as lamps, vents in the sides and bonnet, door handles.' },
+    ],
+  },
+  {
+    name: 'Tick',
+    kind: 'the small hatch',
+    versions: [
+      { label: 'Board', sheet: t('tick_b'), note: 'A tall box with round lamps and a spare wheel on the back.' },
+      { label: 'First in the race', sheet: t('tick_1'), note: 'The same box with deeper wheels, wipers and plates.' },
+      { label: 'Second board', sheet: t('tick_b2'), note: 'The box was dropped, and the car drawn again as one long curve.' },
+      { label: 'Now', sheet: t('tick_now'), note: 'The curve stayed, with a plate, door handles and deeper wheels.' },
+    ],
+  },
+  {
+    name: 'Girder',
+    kind: 'the wedge truck',
+    versions: [
+      { label: 'Board', sheet: t('girder_b0'), note: 'A tall cab leaning over an open bed, with a crane laid along it.' },
+      { label: 'Redrawn', sheet: t('girder_b'), note: 'Seven minutes later it was a different truck: one peak, flat steel and a mast.' },
+      { label: 'First in the race', sheet: t('girder_1'), note: 'Wheel wells cut into the body, deeper wheels and a plate.' },
+      { label: 'Now', sheet: t('girder_now'), note: 'A cleaner tail, a step in the light strip, and seams along the side.' },
+    ],
+  },
+  {
+    name: 'Longshadow',
+    kind: 'the muscle saloon',
+    versions: [
+      { label: 'Board', sheet: t('longshadow_b'), note: 'Long nose, short cabin, intakes through the bonnet and four aerials.' },
+      { label: 'First in the race', sheet: t('longshadow_1'), note: 'Deeper wheels, wheel wells and a plate.' },
+      { label: 'Now', sheet: t('longshadow_now'), note: 'A spoiler on the tail, seams along the side and exhausts.' },
+    ],
+  },
+  {
+    name: 'Rampart',
+    kind: 'the armored truck',
+    versions: [
+      { label: 'Board', sheet: t('rampart_b2'), note: 'Slab sides, small windows, big wheels, a roof rack and a snorkel.' },
+      { label: 'First in the race', sheet: t('rampart_1'), note: 'Spoked wheels, wheel wells, rivets and a plate.' },
+      { label: 'Now', sheet: t('rampart_now'), note: 'The rear rebuilt with lamps, ladders and a bumper, because that is the end you look at while you drive.' },
+    ],
+  },
+  {
+    name: 'Waltz',
+    kind: 'the classic coupe',
+    versions: [
+      { label: 'Board', sheet: t('waltz_b2'), note: 'A flat hood, square lamps and slotted wheels.' },
+      { label: 'Now', sheet: t('waltz_now'), note: 'Spoked wheels, a plate and two seats. Not changed since.' },
+    ],
+  },
+];
+
+const steps = [
+  { name: 'A brief for every job', text: 'Each piece of work started from a written brief: why, what to build, which files it could touch, and numbered checks to pass. It ended with a short report marking every check pass, fail or not checked. There are about 80 briefs and 190 reports.' },
+  { name: 'Lanes', text: 'The work was cut into lanes, each with its own folders: the car, the routes, the car models, the menus, the sound, the city and the site. A lane never edits another lane’s files.' },
+  { name: 'Boards before builds', text: 'Anything with a look was drawn as a board of options first, and nothing was built until I picked one. The worn metal gauges I turned down are why that became the rule.' },
+  { name: 'Look before you report', text: 'No picture is reported until it has been opened and looked at, and a check that wasn’t made is reported as not made.' },
+];
 ---
 
-<BaseLayout title={game.name} description={`${game.name}, a game I'm making. Coming soon.`}>
+<BaseLayout title={game.name} description="Neon Nightrunner: an arcade night racing game through a neon city under curfew, made in Godot. The trailer, the city, the cars from first sketch to now, and how I made it.">
   <article class="page">
     <nav class="back"><a href="/#games"><span aria-hidden="true">←</span> Games</a></nav>
-    <header class="intro">
+
+    <nav class="toc" aria-label="Sections of Neon Nightrunner" data-toc>
+      <ol>{toc.map((x) => <li><a href={`#${x.id}`}>{x.title}</a></li>)}</ol>
+    </nav>
+
+    <header class="intro" id="overview">
       <h1>{game.name}</h1>
-      <p class="tagline">{game.summary}</p>
+      <p class="tagline">Arcade night racing through a neon city under curfew.</p>
+      <div class="actions">
+        <a class="btn" href={site} target="_blank" rel="noopener">Visit the game’s site <span aria-hidden="true">↗</span></a>
+        <ul class="tags">{['In development', 'Godot', 'Desktop', 'Six cars', 'Eleven routes'].map((x) => <li>{x}</li>)}</ul>
+      </div>
     </header>
-    <img
-      class="title"
-      src="/games/neon-nightrunner/title.webp"
-      alt="Neon Nightrunner’s title screen: the name in pink and blue neon over a green-lit city at night in the rain"
-      width="1000"
-      height="562"
-    />
-    <p class="soon">Coming soon</p>
+
+    <div class="wide hero">
+      <Shot media={still('title.webp', 'Neon Nightrunner’s title screen: the name in blue and pink neon tubes over a dark city in the rain')} address={host} eager />
+    </div>
+
+    <section class="block premise">
+      <p>You carry a list of the people the authorities will take tonight. Get it across the city and on the air before curfew, and they can get out in time. That’s the whole story. The rest is driving: pick a car, race a route through the rain, slide round the square corners and reach the last mast before the clock runs out.</p>
+      <p>It didn’t start as a racing game. The city was built for a different game, which I shelved after ten days, and the racing game grew out of what was left. It is a prototype for now, playable but not public, and non-commercial.</p>
+    </section>
+
+    <section class="block" id="trailer">
+      <figure class="wide trailer">
+        <div class="bar" aria-hidden="true">
+          <span class="dots"><i></i><i></i><i></i></span>
+          <span class="addr">Neon Nightrunner · trailer</span>
+        </div>
+        <div class="tv" data-tv>
+          <video preload="none" playsinline poster={f('trailer-poster.webp')} width="1280" height="720">
+            <source src={f('trailer.mp4')} type="video/mp4" />
+          </video>
+          <button type="button" class="tv-play" aria-label="Play the Neon Nightrunner trailer">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z" /></svg>
+          </button>
+        </div>
+      </figure>
+      <p class="caption">The trailer, recorded in the game. Music by Panda Beats. Sound on.</p>
+    </section>
+
+    <section class="block" id="play">
+      <h2>What you do</h2>
+      <p>One run takes a few minutes, and there are four things to know.</p>
+      <ol class="wide four">
+        {
+          play.map((p, i) => (
+            <li>
+              <Shot media={clip(p.clip, p.title)} address={host} />
+              <h3><span>{i + 1}</span>{p.title}</h3>
+              <p>{p.text}</p>
+            </li>
+          ))
+        }
+      </ol>
+      <p>You drive with W, A, S and D. Space is the handbrake, Shift spends the boost, F slows time for two seconds and R puts you back at the last mast. Each route has its own curfew on Easy, Medium and Hard, and a car that stops for too long ends the run.</p>
+    </section>
+
+    <section class="block" id="city">
+      <h2>The city</h2>
+      <p>The city came first, and it is still the star. On the morning of 18 November I compared three plans for it, each drawn as a map and then built as grey blocks I could fly through. I chose Two Banks: a wide river splits the city, and the far bank climbs in terraces. Eight districts were planned. Six are dressed and can be driven today.</p>
+      <div class="wide"><Shot media={still('planmap.webp', 'The plan of the whole city: a river across the middle, with districts on both banks', '1600 / 914')} address={host} /></div>
+      <p class="after">All six went from plain grey blocks to a first dressing of signs, lamps and rain in a single day. Drag the line to compare each one from the air, grey block-out on the left and the district today on the right.</p>
+      <div class="wide districts">
+        {
+          districts.map((d) => (
+            <figure>
+              <BeforeAfter
+                before={f(`air_${d.key}_a.webp`)}
+                after={f(`air_${d.key}_b.webp`)}
+                alt={`${d.name} from the air`}
+                left="Block-out"
+                right="Now"
+                title={d.name}
+                note={d.note}
+              />
+              <figcaption><strong>{d.name}</strong> {d.note}</figcaption>
+            </figure>
+          ))
+        }
+      </div>
+
+      <h3 class="sub">Choosing a look</h3>
+      <p>Before any district was dressed, I graded one wet street six ways and put them side by side. Acid green and yellow won, with magenta and cyan accents and heavy rain, and every district since has been lit inside that range.</p>
+      <ul class="wide grades">
+        {
+          grades.map((g) => (
+            <li class:list={{ chosen: g.chosen }}>
+              <img src={f(`grade_${g.key}.webp`)} alt={`The same wet street at night, graded in ${g.name.toLowerCase()}`} loading="lazy" decoding="async" width="1280" height="720" />
+              <span>{g.name}{g.chosen && <em>Chosen</em>}</span>
+            </li>
+          ))
+        }
+      </ul>
+
+      <h3 class="sub">Corvel, reworked</h3>
+      <p>One rule set the tone for the civic quarter: no building in it may be generic. Even so, on 22 November I judged the whole quarter bland, and it was reworked. Ten cameras stayed in the same places before and after, so the change is easy to see.</p>
+      <div class="wide pair">
+        <figure>
+          <BeforeAfter before={f('hall_a.webp')} after={f('hall_b.webp')} alt="The Hall of Scales, the courts, up its forecourt" title="The Hall of Scales" note="Bare concrete walls on the left, booths and hanging lamps on the right. The building didn’t move." />
+          <figcaption>The Hall of Scales: the building didn’t move, the walls round it filled with booths and lamps.</figcaption>
+        </figure>
+        <figure>
+          <BeforeAfter before={f('cityhall_a.webp')} after={f('cityhall_b.webp')} alt="City Hall, a lit disc on crossed columns" title="City Hall" note="The screen on the front and the walls beside it changed. The disc stayed." />
+          <figcaption>City Hall: a screen on the front, and the walls beside it rebuilt. The disc stayed.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="block" id="cars">
+      <h2>The cars</h2>
+      <p>Every car began as a rough shape on a design board, with a name, a strength and a price. The first four were approved as drawn. Two more, and a new Tick, came from a second board that afternoon. Each car has something it is best at and something it pays for.</p>
+      <div class="wide pair">
+        <figure>
+          <Shot media={still('carb.webp', 'The first board: four rough cars, Pale Moth, Girder, Tick and Longshadow, each with bars for speed, grip and weight', '1600 / 936')} address={host} />
+          <figcaption>The first board, 29 November.</figcaption>
+        </figure>
+        <figure>
+          <Shot media={still('carb2.webp', 'The second board: a reshaped Tick, an armored truck called Rampart and a classic coupe called Waltz', '1600 / 936')} address={host} />
+          <figcaption>The second board, the same afternoon.</figcaption>
+        </figure>
+      </div>
+      <p class="after">Here is each car at every stage, rendered from its model file as it stood at the time, in the same light and at the same scale. Drag a car to turn it, then switch versions: the angle stays.</p>
+      <div class="wide cars">
+        {cars.map((c) => <CarTurn {...c} />)}
+      </div>
+    </section>
+
+    <section class="block" id="story">
+      <h2>From one game to another</h2>
+      <ol class="story">
+        <li>
+          <p class="when">17 and 18 November</p>
+          <h3>One street, then a district</h3>
+          <p>The first thing made was a look test: a kit of 73 pieces and one street in the rain. It ran at about 12 frames a second on the computer it was made on, so the project moved to a Windows computer. By 03:37 the next morning there was a whole district, Lowgate, as grey blocks I could walk through.</p>
+        </li>
+        <li>
+          <p class="when">18 to 28 November</p>
+          <h3>The first game, and why I shelved it</h3>
+          <p>The city was made for a game where you film crimes at night, on foot and by car, and sell the tape. The city held up. The people didn’t: they had to act out a scene and react to whoever was watching, and five builds in a row failed there. Every build passed its checks and failed as a game. On 28 November I put it on the shelf and wrote a list of simpler games for the same city, with one rule: the city is the star, and nothing needs anyone to act.</p>
+        </li>
+        <li>
+          <p class="when">28 November</p>
+          <h3>Night racing</h3>
+          <p>Looking at what already existed, about two thirds of a racing game was there: the car, the lanes, the routes and a driver that follows them. What was missing was speed, because the car topped out at 75 km/h. The same night there was a 2.4 km sprint with 17 gates, a clock and a best time.</p>
+        </li>
+        <li>
+          <p class="when">29 November</p>
+          <h3>A car that flew</h3>
+          <p>At speed, the hill in Highreach threw the car into the air at three flat benches. Firmer springs at the end of their travel brought the greatest height down from 1.93 m to 0.36 m over the same 42 runs. Four cars became six that afternoon, and ten more routes were drawn.</p>
+        </li>
+        <li>
+          <p class="when">From 29 November</p>
+          <h3>The drift, three times</h3>
+          <p>The first slides looked good and were useless: the car glided, kept its speed and couldn’t make the city’s square corners. The second version turned the car’s path, not just its nose, but I found it too strong. A third is being tuned now.</p>
+        </li>
+      </ol>
+      <div class="wide pair">
+        <figure>
+          <Shot media={still('oldgame.webp', 'The first game, seen through an old camcorder viewfinder, with plain grey blocks for a world')} address={host} />
+          <figcaption>The first game, through its camcorder, 18 November.</figcaption>
+        </figure>
+        <figure>
+          <Shot media={still('drift_b.webp', 'A pale coupe sideways through a corner, with a lit ring under it and a drift meter filling')} address={host} />
+          <figcaption>The racing game: a slide you can read, 30 November.</figcaption>
+        </figure>
+      </div>
+      <div class="wide tables">
+        <table>
+          <caption>Tightest slide</caption>
+          <tbody>
+            <tr><th>First drift</th><td>21 m</td></tr>
+            <tr><th>Second drift</th><td>13 m</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Most speed kept through a slide</caption>
+          <tbody>
+            <tr><th>First drift</th><td>92%</td></tr>
+            <tr><th>Second drift</th><td>73%</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Highest jump on the Highreach hill</caption>
+          <tbody>
+            <tr><th>Before</th><td>1.93 m</td></tr>
+            <tr><th>After</th><td>0.36 m</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="block" id="testing">
+      <h2>Testing</h2>
+      <p>A program drives the routes the same way every time, carefully, fast, or wide of the racing line. In one night it made 108 drives and one failed. Its fast times set the curfews: on Medium you get 1.6 times its time inside a district.</p>
+      <div class="wide tables two">
+        <table>
+          <caption>The program’s fast times, one run each</caption>
+          <tbody>
+            <tr><th>The Long Way Down</th><td>77.4 s</td></tr>
+            <tr><th>Under the Rail</th><td>84.6 s</td></tr>
+            <tr><th>The Circus</th><td>90.8 s</td></tr>
+            <tr><th>The Whole List</th><td>170 s</td></tr>
+          </tbody>
+        </table>
+        <table>
+          <caption>Roadblocks shot at, and gaps found</caption>
+          <tbody>
+            <tr><th>Quay Road</th><td>220 shots, 0 gaps</td></tr>
+            <tr><th>Under the Rail</th><td>128 shots, 0 gaps</td></tr>
+            <tr><th>The Long Way Down</th><td>152 shots, 0 gaps</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Open side streets let a car leave the map. A probe flooded outward from every route and colored each place a car could reach off the course. Roadblocks went in wherever it got through, and then the rows were shot at from every side with a car-sized shape until nothing leaked. On The Whole List, the route that crosses four districts, a car could once get 111 m off course at one corner. Now it’s 9.9 m.</p>
+      <div class="wide narrow">
+        <BeforeAfter before={f('guards_a.webp')} after={f('guards_b.webp')} alt="The Circus from straight above" left="Open" right="With roadblocks" ratio="1 / 1" title="The Circus from above" note="Red is every place a car could reach off the course. Green lines are the roadblocks that close it, and the thin blue line is the route." />
+      </div>
+      <p class="caption">The Circus from above. Red is where a car could escape, green is the roadblocks that close it.</p>
+      <p>A camera also went along every road in both directions, and every sidewalk, alley and stair, keeping 4,070 stills. They were sorted into broken, ugly and bland, and that list is what sent Corvel back for its rework.</p>
+    </section>
+
+    <section class="block how" id="built">
+      <h2>How I made it</h2>
+      <p>I directed the game and played the builds. It is made in Godot 4.7, and every car and building is modeled in Blender by script, so changing a design means running the script again. The 69 sounds are made by script too.</p>
+      <dl class="stats">
+        <div><dt>900+</dt><dd>commits since 17 November</dd></div>
+        <div><dt>6</dt><dd>districts you can drive</dd></div>
+        <div><dt>11</dt><dd>routes</dd></div>
+        <div><dt>~80</dt><dd>written briefs</dd></div>
+      </dl>
+      <ol class="chain" aria-hidden="true">{steps.map((s) => <li>{s.name}</li>)}</ol>
+      <ol class="steps">
+        {
+          steps.map((s) => (
+            <li>
+              <h3>{s.name}</h3>
+              <p>{s.text}</p>
+            </li>
+          ))
+        }
+      </ol>
+      <div class="notes">
+        <div>
+          <h3>Thirty good seconds first</h3>
+          <p>Build thirty seconds that are fun to play before building six endings.</p>
+        </div>
+        <div>
+          <h3>Test what players do</h3>
+          <p>A driver that obeys finds no faults. Test what a player does when they don’t.</p>
+        </div>
+        <div>
+          <h3>One owner for each thing</h3>
+          <p>Most faults in the first game were gaps between two systems that each thought the other was in charge.</p>
+        </div>
+      </div>
+      <p class="credits">Made with Godot (MIT license) and Blender. Music by Panda Beats. Blender methods adapted from blender-skills by arjun988 (MIT license). The lettering, Salvage, was drawn for the game. The first game also used free animation and base bodies by Quaternius and sound effects by rubberduck and domasx2, released to the public domain.</p>
+    </section>
+
+    <footer class="end">
+      <a class="btn big" href={site} target="_blank" rel="noopener">Visit the game’s site <span aria-hidden="true">↗</span></a>
+      <p class="note">In development. A playable prototype exists, but it isn’t public yet.</p>
+      <nav class="pager" aria-label="Games">
+        <a href="/#games"><span aria-hidden="true">←</span> All games</a>
+        <a href="/#projects">Projects <span aria-hidden="true">→</span></a>
+      </nav>
+    </footer>
   </article>
 </BaseLayout>
 
+<script>
+  // The trailer: one big play button; the video's own controls appear once it plays.
+  document.querySelectorAll<HTMLElement>('[data-tv]').forEach((tv) => {
+    const v = tv.querySelector('video')!;
+    tv.querySelector('.tv-play')!.addEventListener('click', () => {
+      v.controls = true;
+      tv.classList.add('started');
+      void v.play();
+    });
+  });
+
+  // Side menu: the section you're reading is highlighted as you scroll, and a click glides there.
+  const nav = document.querySelector<HTMLElement>('[data-toc]');
+  if (nav) {
+    const links = [...nav.querySelectorAll<HTMLAnchorElement>('a')];
+    const targets = links.map((a) => document.getElementById(a.hash.slice(1))!);
+    let current = -1;
+    const update = () => {
+      const line = window.innerHeight * 0.35;
+      let i = 0;
+      targets.forEach((t, k) => {
+        if (t && t.getBoundingClientRect().top <= line) i = k;
+      });
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) i = targets.length - 1;
+      if (i === current) return;
+      current = i;
+      links.forEach((a, k) => (k === i ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
+    };
+    let queued = false;
+    window.addEventListener(
+      'scroll',
+      () => {
+        if (queued) return;
+        queued = true;
+        requestAnimationFrame(() => {
+          queued = false;
+          update();
+        });
+      },
+      { passive: true },
+    );
+    window.addEventListener('resize', update);
+    update();
+    links.forEach((a, k) =>
+      a.addEventListener('click', (e) => {
+        e.preventDefault();
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        targets[k].scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+        history.replaceState(null, '', a.hash);
+      }),
+    );
+  }
+</script>
+
 <style>
   .page {
-    max-width: calc(1000px + 2 * var(--gutter));
-    margin: 0 auto;
-    padding: 0 var(--gutter) 96px;
+    --col: 720px;
+    --wide: 1040px;
+    padding: 0 var(--gutter) 40px;
+  }
+  .page > *,
+  .block > * {
+    max-width: var(--col);
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .page > .wide,
+  .block > .wide,
+  .how > .stats,
+  .how > .steps,
+  .how > .chain,
+  .how > .notes {
+    max-width: var(--wide);
+  }
+  .page > .block {
+    max-width: none;
   }
   .back {
     padding-top: 28px;
-    font-size: 15px;
   }
   .back a {
-    color: inherit;
+    color: var(--text);
     text-decoration: none;
+    font-size: 15px;
   }
-  .back a:hover {
+  .back a span {
     color: var(--tan);
   }
+  .page [id] {
+    scroll-margin-top: 96px;
+  }
+
+  .toc {
+    display: none;
+  }
+  @media (min-width: 1300px) {
+    .page {
+      --wide: min(1040px, calc(100vw - 480px));
+    }
+    .toc {
+      display: block;
+      position: fixed;
+      top: 128px;
+      left: max(36px, calc((100vw - var(--wide)) / 2 - 216px));
+      width: 176px;
+      max-width: none;
+      margin: 0;
+      z-index: 5;
+    }
+  }
+  .toc ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-left: 1px solid var(--line);
+  }
+  .toc a {
+    display: block;
+    margin-left: -1px;
+    padding: 7px 0 7px 16px;
+    border-left: 2px solid transparent;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.35;
+    text-decoration: none;
+    transition: color 0.15s ease;
+  }
+  .toc a:hover,
+  .toc a[aria-current] {
+    color: var(--text);
+  }
+  .toc a[aria-current] {
+    border-left-color: var(--tan);
+  }
+
   .intro {
-    margin: 48px 0 32px;
+    display: grid;
+    justify-items: start;
+    gap: 16px;
+    padding: clamp(32px, 6vw, 64px) 0 clamp(28px, 4vw, 44px);
   }
   h1 {
     margin: 0;
-    font-size: clamp(36px, 5.4vw, 56px);
     font-weight: 400;
-    letter-spacing: -0.02em;
-    line-height: 1.1;
+    font-size: clamp(40px, 6vw, 60px);
+    line-height: 1.05;
   }
   .tagline {
-    margin: 12px 0 0;
-    color: var(--muted);
-    font-size: 19px;
+    margin: 0;
+    font-size: 21px;
+    line-height: 1.45;
+    color: var(--project-body);
     font-weight: 300;
-    line-height: 1.5;
   }
-  .title {
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 18px;
+    margin-top: 6px;
+  }
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .tags li {
+    font-size: 14px;
+    padding: 3px 12px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--project-body);
+  }
+  .btn {
+    display: inline-flex;
+    gap: 6px;
+    align-items: center;
+    padding: 11px 18px;
+    border-radius: 8px;
+    background: var(--cream);
+    color: var(--bg);
+    font-size: 15px;
+    text-decoration: none;
+    transition: background 0.2s var(--ease-out);
+  }
+  .btn:hover {
+    background: var(--text);
+  }
+  :global(:root[data-theme='light']) .btn {
+    background: var(--text);
+    color: var(--bg);
+  }
+  :global(:root[data-theme='light']) .btn:hover {
+    background: var(--nav);
+  }
+  .btn.big {
+    padding: 15px 26px;
+    font-size: 17px;
+  }
+  .hero {
+    padding-bottom: clamp(24px, 4vw, 40px);
+  }
+
+  .block {
+    padding: clamp(40px, 6vw, 72px) 0 0;
+  }
+  h2 {
+    margin-top: 0;
+    margin-bottom: 18px;
+    font-weight: 400;
+    font-size: clamp(28px, 3.6vw, 36px);
+    line-height: 1.15;
+    text-wrap: balance;
+  }
+  .block p {
+    margin-top: 0;
+    margin-bottom: 18px;
+    font-size: 18px;
+    line-height: 1.7;
+    color: var(--project-body);
+    font-weight: 300;
+  }
+  .block .wide {
+    margin-top: 30px;
+    margin-bottom: 30px;
+  }
+  .block p.after {
+    margin-top: 0;
+  }
+  .block p.caption,
+  figcaption {
+    margin: -16px auto 30px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--muted);
+  }
+  figcaption {
+    margin: 12px 0 0;
+  }
+  .gallery,
+  .pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .pair figure {
+    margin: 0;
+  }
+
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 30px;
+    margin-bottom: 40px;
+  }
+  .stats div {
+    padding: 20px 18px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--bg-raised);
+  }
+  .stats dt {
+    font-size: 38px;
+    line-height: 1;
+    color: var(--text);
+    font-weight: 300;
+  }
+  .stats dd {
+    margin: 10px 0 0;
+    font-size: 15px;
+    line-height: 1.45;
+    color: var(--project-body);
+    font-weight: 300;
+  }
+  h3 {
+    margin: 0 0 6px;
+    font-weight: 400;
+    font-size: 19px;
+    color: var(--text);
+  }
+  .chain {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 0;
+    margin: 0 auto 26px;
+    padding: 0;
+    list-style: none;
+    counter-reset: c;
+  }
+  .chain li {
+    counter-increment: c;
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    color: var(--text);
+  }
+  .chain li::before {
+    content: counter(c);
+    display: grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    margin-right: 8px;
+    border: 1px solid var(--tan);
+    border-radius: 50%;
+    color: var(--tan);
+    font-size: 13px;
+  }
+  .chain li:not(:last-child)::after {
+    content: '';
+    width: 22px;
+    height: 1px;
+    margin: 0 10px;
+    background: var(--tan);
+    opacity: 0.6;
+  }
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 26px 40px;
+    padding: 0;
+    list-style: none;
+    counter-reset: s;
+  }
+  .steps li {
+    counter-increment: s;
+    display: grid;
+    grid-template-columns: 36px minmax(0, 1fr);
+    align-content: start;
+    column-gap: 14px;
+  }
+  .steps li::before {
+    content: counter(s);
+    grid-row: 1 / span 2;
+    font-size: 20px;
+    line-height: 1.3;
+    color: var(--tan);
+    font-weight: 300;
+  }
+  .steps p,
+  .notes p {
+    margin: 0;
+    font-size: 17px;
+  }
+  .notes {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 48px;
+  }
+  .notes div {
+    padding: 22px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+  }
+
+  .end {
+    display: grid;
+    justify-items: center;
+    gap: 14px;
+    padding: clamp(56px, 8vw, 96px) 0 24px;
+  }
+  .end .note {
+    margin: 0 0 26px;
+    font-size: 15px;
+    color: var(--muted);
+  }
+  .pager {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 16px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+  }
+  .pager a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 15px;
+  }
+  .pager a:hover {
+    color: var(--tan);
+  }
+
+  @media (max-width: 760px) {
+    .stats {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .notes,
+    .steps,
+    .pair {
+      grid-template-columns: 1fr;
+    }
+    .gallery {
+      gap: 10px;
+    }
+    .chain {
+      display: none;
+    }
+    .block p {
+      font-size: 17px;
+    }
+    .actions .btn,
+    .btn.big {
+      width: 100%;
+      justify-content: center;
+    }
+  }
+
+  /* Neon Nightrunner */
+  .block.premise {
+    padding-top: 8px;
+  }
+  .block#trailer {
+    padding-top: 28px;
+  }
+  .trailer {
+    margin: 0 auto;
+    border: 1px solid var(--frame-edge);
+    box-shadow: 0 18px 50px var(--frame-shadow);
+    border-radius: 12px;
+    overflow: hidden;
+    background: #000;
+  }
+  .trailer .bar {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    height: 34px;
+    padding: 0 14px;
+    border-bottom: 1px solid var(--frame-edge);
+    background: var(--bg-raised);
+  }
+  .dots {
+    display: flex;
+    gap: 6px;
+  }
+  .dots i {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--line);
+  }
+  .addr {
+    flex: 1;
+    max-width: 340px;
+    margin: 0 auto;
+    padding: 3px 12px;
+    border-radius: 6px;
+    background: var(--bg);
+    color: var(--muted);
+    font-size: 12px;
+    text-align: center;
+  }
+  .trailer video {
     display: block;
     width: 100%;
     height: auto;
-    border: 1px solid var(--frame-edge);
-    border-radius: 12px;
-    box-shadow: 0 18px 50px var(--frame-shadow);
+    aspect-ratio: 16 / 9;
+    background: #000;
   }
-  .soon {
-    margin: 44px 0 0;
-    font-size: clamp(26px, 4vw, 36px);
+  .tv {
+    position: relative;
+  }
+  .tv-play {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 84px;
+    height: 84px;
+    margin: -42px 0 0 -42px;
+    display: grid;
+    place-items: center;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: rgb(11 11 11 / 0.72);
+    box-shadow: 0 0 0 1px rgb(255 255 255 / 0.25);
+    backdrop-filter: blur(6px);
+    cursor: pointer;
+    transition:
+      transform 0.25s var(--ease-out),
+      opacity 0.25s var(--ease-out);
+  }
+  .tv-play svg {
+    width: 34px;
+    height: 34px;
+    margin-left: 4px;
+    fill: #fff;
+  }
+  .tv-play:hover {
+    transform: scale(1.08);
+  }
+  .tv-play:focus-visible {
+    outline: 2px solid var(--tan);
+    outline-offset: 3px;
+  }
+  .tv.started .tv-play {
+    opacity: 0;
+    pointer-events: none;
+  }
+  figure {
+    margin: 0;
+  }
+  .four {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 34px 24px;
+    padding: 0;
+    list-style: none;
+  }
+  .four h3 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 16px;
+  }
+  .four h3 span {
+    display: grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    border: 1px solid var(--tan);
+    border-radius: 50%;
+    color: var(--tan);
+    font-size: 13px;
+  }
+  .four p {
+    margin: 0;
+    font-size: 17px;
+  }
+  .districts,
+  .cars {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px 20px;
+  }
+  .cars {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    align-items: start;
+  }
+  .districts figcaption strong {
+    font-weight: 500;
+    color: var(--text);
+  }
+  .districts figcaption {
+    margin-top: 10px;
+    font-size: 15px;
+  }
+  h3.sub {
+    margin-top: 48px;
+    margin-bottom: 12px;
+    font-size: 23px;
+  }
+  .grades {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    padding: 0;
+    list-style: none;
+  }
+  .grades img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border-radius: 8px;
+    border: 1px solid var(--frame-edge);
+  }
+  .grades span {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-top: 8px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  .grades .chosen img {
+    outline: 2px solid var(--tan);
+    outline-offset: 2px;
+  }
+  .grades .chosen span {
+    color: var(--text);
+  }
+  .grades em {
+    font-style: normal;
+    font-size: 12px;
+    padding: 1px 8px;
+    border-radius: 999px;
+    background: var(--tan);
+    color: var(--bg);
+  }
+  .story {
+    padding: 0;
+    list-style: none;
+    border-left: 1px solid var(--line);
+  }
+  .story li {
+    position: relative;
+    padding: 0 0 26px 26px;
+  }
+  .story li::before {
+    content: '';
+    position: absolute;
+    left: -5px;
+    top: 7px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--tan);
+  }
+  .block .story p {
+    margin: 0;
+  }
+  .block .story p.when {
+    margin-bottom: 2px;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  .tables {
+    display: grid;
+    align-items: start;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .tables.two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .tables table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    border-style: hidden;
+    box-shadow: 0 0 0 1px var(--line);
+    overflow: hidden;
+  }
+  .tables caption {
+    caption-side: top;
+    padding: 0 0 8px;
+    text-align: left;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  .tables th,
+  .tables td {
+    padding: 10px 14px;
+    border-top: 1px solid var(--line);
+    font-size: 15px;
     font-weight: 300;
-    text-align: center;
+    color: var(--project-body);
+    text-align: left;
+  }
+  .tables td {
+    text-align: right;
+    color: var(--text);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .narrow {
+    max-width: 640px !important;
+  }
+  .block p.credits {
+    margin-top: 40px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--muted);
+  }
+  @media (max-width: 760px) {
+    .four,
+    .districts,
+    .tables,
+    .tables.two,
+    .grades {
+      grid-template-columns: 1fr;
+    }
+    .cars {
+      grid-template-columns: 1fr;
+    }
+    .grades {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (min-width: 761px) and (max-width: 1100px) {
+    .cars {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
   }
 </style>

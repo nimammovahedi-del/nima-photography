@@ -1,0 +1,223 @@
+---
+// One of Neon Nightrunner's cars on a turntable. Each version is a sheet of 36 frames (6 × 6) rendered
+// from the game's own model files. Dragging (or the arrow keys) turns the car; the version buttons
+// swap the sheet and keep the angle. Nothing moves until the visitor drags.
+interface Version {
+  label: string;
+  sheet: string;
+  note: string;
+}
+interface Props {
+  name: string;
+  kind: string;
+  versions: Version[];
+}
+const { name, kind, versions } = Astro.props;
+const id = name.toLowerCase().replace(/[^a-z]+/g, '-');
+const last = versions.length - 1;
+---
+
+<figure class="car" data-car>
+  <div
+    class="stage"
+    role="slider"
+    tabindex="0"
+    aria-label={`${name}: drag or use the arrow keys to turn it`}
+    aria-valuemin="0"
+    aria-valuemax="35"
+    aria-valuenow="0"
+    data-stage
+    data-sheet={versions[last].sheet}
+  >
+    <span class="hint" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M9 7l-5 5 5 5M15 7l5 5-5 5" /></svg>
+      Drag to turn
+    </span>
+  </div>
+  <figcaption>
+    <h3>{name} <span>{kind}</span></h3>
+    <div class="vers" role="radiogroup" aria-label={`Versions of ${name}`}>
+      {
+        versions.map((v, i) => (
+          <button
+            type="button"
+            role="radio"
+            aria-checked={i === last ? 'true' : 'false'}
+            data-sheet={v.sheet}
+            data-note={v.note}
+            id={`${id}-${i}`}
+          >
+            {v.label}
+          </button>
+        ))
+      }
+    </div>
+    <p class="note" aria-live="polite">{versions[last].note}</p>
+  </figcaption>
+</figure>
+
+<script>
+  const FRAMES = 36;
+  document.querySelectorAll<HTMLElement>('[data-car]').forEach((car) => {
+    const stage = car.querySelector<HTMLElement>('[data-stage]')!;
+    const note = car.querySelector<HTMLElement>('p.note')!;
+    const buttons = [...car.querySelectorAll<HTMLButtonElement>('.vers button')];
+    let frame = 0;
+    const show = () => {
+      const col = frame % 6;
+      const row = Math.floor(frame / 6);
+      stage.style.backgroundPosition = `${col * 20}% ${row * 20}%`;
+      stage.setAttribute('aria-valuenow', String(frame));
+    };
+    const load = (sheet: string) => {
+      stage.style.backgroundImage = `url(${sheet})`;
+    };
+    // Sheets are large: load the first one only when the car is close to the screen.
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          load(stage.dataset.sheet!);
+          show();
+          io.disconnect();
+        }
+      },
+      { rootMargin: '400px' },
+    );
+    io.observe(stage);
+
+    buttons.forEach((b) =>
+      b.addEventListener('click', () => {
+        buttons.forEach((o) => o.setAttribute('aria-checked', String(o === b)));
+        stage.dataset.sheet = b.dataset.sheet!;
+        load(b.dataset.sheet!);
+        note.textContent = b.dataset.note ?? '';
+      }),
+    );
+
+    let startX = 0;
+    let startFrame = 0;
+    let dragging = false;
+    stage.addEventListener('pointerdown', (e) => {
+      dragging = true;
+      startX = e.clientX;
+      startFrame = frame;
+      stage.setPointerCapture(e.pointerId);
+      car.classList.add('turned');
+    });
+    stage.addEventListener('pointermove', (e) => {
+      if (!dragging) return;
+      const step = stage.clientWidth / FRAMES / 0.6;
+      const moved = Math.round((startX - e.clientX) / step);
+      frame = (((startFrame + moved) % FRAMES) + FRAMES) % FRAMES;
+      show();
+    });
+    const end = () => (dragging = false);
+    stage.addEventListener('pointerup', end);
+    stage.addEventListener('pointercancel', end);
+    stage.addEventListener('keydown', (e) => {
+      if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+      e.preventDefault();
+      frame = (frame + (e.key === 'ArrowRight' ? 1 : FRAMES - 1)) % FRAMES;
+      car.classList.add('turned');
+      show();
+    });
+  });
+</script>
+
+<style>
+  .car {
+    margin: 0;
+    border: 1px solid var(--frame-edge);
+    border-radius: 12px;
+    overflow: hidden;
+    background: var(--bg-raised);
+  }
+  .stage {
+    position: relative;
+    aspect-ratio: 8 / 5;
+    background-color: #07060c;
+    background-size: 600% 600%;
+    background-repeat: no-repeat;
+    cursor: grab;
+    touch-action: pan-y;
+    user-select: none;
+  }
+  .stage:active {
+    cursor: grabbing;
+  }
+  .stage:focus-visible {
+    outline: 2px solid var(--tan);
+    outline-offset: -2px;
+  }
+  .hint {
+    position: absolute;
+    left: 12px;
+    bottom: 12px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 10px 4px 6px;
+    border-radius: 999px;
+    background: rgb(11 11 11 / 0.6);
+    color: #fff;
+    font-size: 12px;
+    transition: opacity 0.25s var(--ease-out);
+  }
+  .hint svg {
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+  }
+  .turned .hint {
+    opacity: 0;
+  }
+  figcaption {
+    padding: 16px 18px 18px;
+  }
+  h3 {
+    margin: 0 0 10px;
+    font-weight: 400;
+    font-size: 19px;
+    color: var(--text);
+  }
+  h3 span {
+    margin-left: 6px;
+    font-size: 15px;
+    color: var(--muted);
+  }
+  .vers {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .vers button {
+    padding: 4px 11px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: transparent;
+    color: var(--project-body);
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    transition:
+      background 0.15s ease,
+      color 0.15s ease;
+  }
+  .vers button:hover {
+    color: var(--text);
+  }
+  .vers button[aria-checked='true'] {
+    background: var(--text);
+    border-color: var(--text);
+    color: var(--bg);
+  }
+  .note {
+    margin: 10px 0 0;
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--project-body);
+    font-weight: 300;
+  }
+</style>

@@ -8,10 +8,10 @@ interface Props {
   text?: string;
   /** Games: the wide 1800 × 663 banner and a larger name. */
   wide?: boolean;
-  /** Marks the picture "Coming soon". */
-  soon?: boolean;
+  /** Marks the picture with a small tag, such as "In development". */
+  soon?: string;
 }
-const { href, name, text = '', wide = false, soon = false } = Astro.props;
+const { href, name, text = '', wide = false, soon } = Astro.props;
 // Split after the first sentence.
 const k = text.search(/[.?] /) + 1;
 const [first, rest] = k ? [text.slice(0, k), text.slice(k)] : [text, ''];
@@ -22,7 +22,7 @@ const [first, rest] = k ? [text.slice(0, k), text.slice(k)] : [text, ''];
     <a class:list={['card', { wide }]} href={href}>
       <div class="ban">
         <slot name="image" />
-        {soon && <span class="soon">Coming soon</span>}
+        {soon && <span class="soon">{soon}</span>}
       </div>
       <div class="cap">
         <h3>
