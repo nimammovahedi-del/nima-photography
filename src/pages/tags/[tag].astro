@@ -1,0 +1,50 @@
+---
+// /tags/<tag>: every photo with one tag, from any tab, in the same masonry gallery.
+// Tags are set in photos.yaml (`tags: [...]`) and shown as chips in the full-screen viewer.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Gallery from '../../components/Gallery.astro';
+import { site, slugify } from '../../site.config';
+import { getPhotos } from '../../lib/photos';
+
+export async function getStaticPaths() {
+  const photos = await getPhotos();
+  const tags = [...new Set(photos.flatMap((p) => p.tags))];
+  return tags.map((tag) => ({ params: { tag: slugify(tag) }, props: { tag } }));
+}
+
+const { tag } = Astro.props;
+const photos = (await getPhotos()).filter((p) => p.tags.includes(tag));
+const label = tag.charAt(0).toUpperCase() + tag.slice(1);
+---
+
+<BaseLayout title={`${label} · Photography`} description={`${label}: photography by ${site.name}.`}>
+  <header class="page-head">
+    <a class="crumb" href="/photography"><span aria-hidden="true">←</span> Photography</a>
+    <h1>{label}</h1>
+    <p class="count">{photos.length} photos</p>
+  </header>
+  <Gallery photos={photos} label={`${label} photographs`} />
+</BaseLayout>
+
+<style>
+  .crumb {
+    display: inline-flex;
+    gap: 8px;
+    margin-bottom: 10px;
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: color 150ms ease;
+  }
+  .crumb:hover {
+    color: var(--text);
+  }
+  .count {
+    margin: 6px 0 0;
+    color: var(--muted);
+    font-size: 12px;
+    letter-spacing: 0.08em;
+  }
+</style>

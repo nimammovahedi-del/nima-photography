@@ -3,6 +3,7 @@
 // Clicking a photo opens the lightbox (see Lightbox.astro).
 import { photoSrcset, photoUrl, type Photo } from '../lib/photos';
 import Lightbox from './Lightbox.astro';
+import { slugify } from '../site.config';
 
 interface Props {
   photos: Photo[];
@@ -62,6 +63,7 @@ const items = ordered.map((p) => ({
           data-title={p.title}
           data-sim={p.filmSim}
           data-exif={p.exif}
+          data-tags={p.tags.length ? JSON.stringify(p.tags.map((t) => [t, slugify(t)])) : undefined}
           style={`background-image:url(${p.blur});aspect-ratio:${p.width}/${p.height}`}
         >
           <picture>
