@@ -1868,13 +1868,12 @@
 
 # ── December 2026 batch ──────────────────────────────
 # Vienna, Austria
-- file: vehicles/vienna-26.jpg
-  title: Row of Tanks
-  alt: Rows of green tanks with long barrels fill a museum hall while a visitor looks on.
-  sub: Cars
+- file: places/vienna-18.jpg
+  title: Market Lights at Dusk
+  alt: Glowing scrolled light decorations over market stalls stand before a baroque palace under a deep blue sky.
   country: Austria
   city: Vienna
-  tags: [museums, interiors, street life]
+  tags: [markets, night, palaces, street life]
 - file: architecture/vienna-17.jpg
   title: Windows in Gold
   alt: Tall rounded window openings in a golden concrete structure frame an office block beyond.
@@ -1882,41 +1881,13 @@
   country: Austria
   city: Vienna
   tags: [doors & windows]
-- file: architecture/vienna-19.jpg
-  title: Brick Courtyard Through the Arch
-  alt: A tall brick building with arched windows and a tower is framed by a dark archway.
-  sub: "Castles & Country Houses"
-  country: Austria
-  city: Vienna
-  tags: [doors & windows]
-- file: vehicles/vienna-25.jpg
-  title: Twin Guns
-  alt: An olive green anti-aircraft vehicle with twin barrels sits under a dark ceiling in a museum hall.
+- file: vehicles/vienna-26.jpg
+  title: Row of Tanks
+  alt: Rows of green tanks with long barrels fill a museum hall while a visitor looks on.
   sub: Cars
   country: Austria
   city: Vienna
-  tags: [museums, interiors]
-- file: architecture/vienna-21.jpg
-  title: Gilded Arches
-  alt: "Gold-trimmed arches, striped columns and patterned vaults fill a richly decorated interior."
-  sub: "Churches & Cathedrals"
-  country: Austria
-  city: Vienna
-  tags: [interiors, doors & windows]
-- file: architecture/vienna-04.jpg
-  title: Silhouette in the Dome
-  alt: A lone silhouette stands on a balcony beneath a gilded dome lined with sculpted figures and arched windows.
-  sub: "Baroque & Imperial"
-  country: Austria
-  city: Vienna
-  tags: [interiors, museums, palaces]
-- file: architecture/vienna-22.jpg
-  title: Dome of Heroes
-  alt: A painted dome with a skylight shows battle scenes and figures framed in gold.
-  sub: "Churches & Cathedrals"
-  country: Austria
-  city: Vienna
-  tags: [interiors, museums]
+  tags: [museums, interiors, street life]
 - file: places/vienna-12.jpg
   title: Chandelier and Empty Seats
   alt: A golden chandelier hangs over the empty seats of a legislative chamber with flags and coats of arms.
@@ -2064,12 +2035,41 @@
   country: Austria
   city: Vienna
   tags: [interiors, street life]
-- file: places/vienna-18.jpg
-  title: Market Lights at Dusk
-  alt: Glowing scrolled light decorations over market stalls stand before a baroque palace under a deep blue sky.
+- file: architecture/vienna-19.jpg
+  title: Brick Courtyard Through the Arch
+  alt: A tall brick building with arched windows and a tower is framed by a dark archway.
+  sub: "Castles & Country Houses"
   country: Austria
   city: Vienna
-  tags: [markets, night, palaces, street life]
+  tags: [doors & windows]
+- file: vehicles/vienna-25.jpg
+  title: Twin Guns
+  alt: An olive green anti-aircraft vehicle with twin barrels sits under a dark ceiling in a museum hall.
+  sub: Cars
+  country: Austria
+  city: Vienna
+  tags: [museums, interiors]
+- file: architecture/vienna-21.jpg
+  title: Gilded Arches
+  alt: "Gold-trimmed arches, striped columns and patterned vaults fill a richly decorated interior."
+  sub: "Churches & Cathedrals"
+  country: Austria
+  city: Vienna
+  tags: [interiors, doors & windows]
+- file: architecture/vienna-04.jpg
+  title: Silhouette in the Dome
+  alt: A lone silhouette stands on a balcony beneath a gilded dome lined with sculpted figures and arched windows.
+  sub: "Baroque & Imperial"
+  country: Austria
+  city: Vienna
+  tags: [interiors, museums, palaces]
+- file: architecture/vienna-22.jpg
+  title: Dome of Heroes
+  alt: A painted dome with a skylight shows battle scenes and figures framed in gold.
+  sub: "Churches & Cathedrals"
+  country: Austria
+  city: Vienna
+  tags: [interiors, museums]
 - file: vehicles/vienna-27.jpg
   title: Platform to Heiligenstadt
   alt: A subway train waits at a platform beneath a destination board and clock as commuters walk by.
@@ -2078,33 +2078,26 @@
   city: Vienna
   tags: [trains, street life, interiors]
 # Alexandria, Egypt
-- file: architecture/alexandria-03.jpg
-  title: Library Reading Hall
-  alt: Tiered reading desks and tall concrete columns fill a sunlit library hall under slanted skylights.
-  sub: Modern
+- file: nature/alexandria-04.jpg
+  title: Contrail at Dusk
+  alt: A white jet contrail crosses a lavender and pink sky above the dark sea and small waves.
+  sub: "Skies & Weather"
   country: Egypt
   city: Alexandria
-  tags: [interiors, museums]
-- file: places/alexandria-05.jpg
-  title: Billboard Sunset
-  alt: Silhouetted people and a billboard stand against an orange setting sun.
+  tags: [coast, sunset, flowers]
+- file: architecture/alexandria-10.jpg
+  title: Palace Across the Water
+  alt: "A tall-towered palace with red roofs sits on the shore, reflected in the bay below a clear sky."
+  sub: "Castles & Country Houses"
   country: Egypt
   city: Alexandria
-  tags: [sunset, street life]
-- file: animals/alexandria-07.jpg
-  title: Curious Kitten
-  alt: A tabby and white kitten with green eyes gazes into the camera in close-up.
-  sub: Cats
-  cover: true
+  tags: [palaces, reflections]
+- file: places/alexandria-01.jpg
+  title: Flare Stack at Dusk
+  alt: A tall refinery flare stack burns against a hazy blue sky with industrial towers below.
   country: Egypt
   city: Alexandria
-  tags: [cats, old towns]
-- file: places/alexandria-06.jpg
-  title: City Rooftops
-  alt: Weathered apartment blocks crowd together above a street lined with parked cars in warm light.
-  country: Egypt
-  city: Alexandria
-  tags: [skyline, rooftops, street life]
+  tags: [night]
 - file: vehicles/alexandria-02.jpg
   title: Taxis and Tram
   alt: Yellow taxis wait at a red light in front of a blue tram and cream-colored apartment buildings.
@@ -2119,13 +2112,6 @@
   country: Egypt
   city: Alexandria
   tags: [palaces, gardens]
-- file: nature/alexandria-04.jpg
-  title: Contrail at Dusk
-  alt: A white jet contrail crosses a lavender and pink sky above the dark sea and small waves.
-  sub: "Skies & Weather"
-  country: Egypt
-  city: Alexandria
-  tags: [coast, sunset, flowers]
 - file: architecture/alexandria-09.jpg
   title: Lighthouse on the Breakwater
   alt: "A small yellow lighthouse stands at the end of a breakwater, reflected in calm blue water."
@@ -2133,19 +2119,33 @@
   country: Egypt
   city: Alexandria
   tags: [coast, reflections]
-- file: architecture/alexandria-10.jpg
-  title: Palace Across the Water
-  alt: "A tall-towered palace with red roofs sits on the shore, reflected in the bay below a clear sky."
-  sub: "Castles & Country Houses"
+- file: animals/alexandria-07.jpg
+  title: Curious Kitten
+  alt: A tabby and white kitten with green eyes gazes into the camera in close-up.
+  sub: Cats
+  cover: true
   country: Egypt
   city: Alexandria
-  tags: [palaces, reflections]
-- file: places/alexandria-01.jpg
-  title: Flare Stack at Dusk
-  alt: A tall refinery flare stack burns against a hazy blue sky with industrial towers below.
+  tags: [cats, old towns]
+- file: places/alexandria-06.jpg
+  title: City Rooftops
+  alt: Weathered apartment blocks crowd together above a street lined with parked cars in warm light.
   country: Egypt
   city: Alexandria
-  tags: [night]
+  tags: [skyline, rooftops, street life]
+- file: architecture/alexandria-03.jpg
+  title: Library Reading Hall
+  alt: Tiered reading desks and tall concrete columns fill a sunlit library hall under slanted skylights.
+  sub: Modern
+  country: Egypt
+  city: Alexandria
+  tags: [interiors, museums]
+- file: places/alexandria-05.jpg
+  title: Billboard Sunset
+  alt: Silhouetted people and a billboard stand against an orange setting sun.
+  country: Egypt
+  city: Alexandria
+  tags: [sunset, street life]
 # Aswan, Egypt
 - file: architecture/aswan-08.jpg
   title: Isis and the Offering
@@ -2669,48 +2669,6 @@
   city: Luxor
   tags: [ancient egypt, night, monuments]
 # Nile, Egypt
-- file: vehicles/nile-05.jpg
-  title: Red-Striped Sails
-  alt: "A dahabiya with red and white striped sails glides along the Nile in warm evening light, with palms and desert dunes behind."
-  sub: Boats
-  cover: true
-  country: Egypt
-  city: Nile
-  tags: [boats, rivers, sunset]
-- file: architecture/nile-03.jpg
-  title: Mosque Beyond the Felucca
-  alt: "A felucca sails past a cream-colored mosque with two minarets on the Nile bank, with palms and desert hills behind."
-  sub: "Islamic & Moorish"
-  country: Egypt
-  city: Nile
-  tags: [mosques, boats, rivers]
-- file: architecture/nile-12.jpg
-  title: Along the Barrage
-  alt: The long stone barrage with round piers and gantry cabins stretches along the river toward the horizon.
-  sub: Bridges
-  country: Egypt
-  city: Nile
-  tags: [bridges, rivers]
-- file: nature/nile-01.jpg
-  title: Lone Tree in the Nile
-  alt: A small tree stands alone in the Nile with felucca masts and a riverfront town behind it.
-  sub: "Lakes & Rivers"
-  country: Egypt
-  city: Nile
-  tags: [rivers, boats]
-- file: vehicles/nile-04.jpg
-  title: Cruise Ship Toward the Bridge
-  alt: A white cruise ship heads up the Nile toward a cable-stayed bridge at golden hour.
-  sub: Boats
-  country: Egypt
-  city: Nile
-  tags: [boats, bridges, rivers]
-- file: places/nile-10.jpg
-  title: Moored Boats and Minarets
-  alt: Dahabiyas and feluccas crowd a Nile mooring in front of a town with minarets and church towers.
-  country: Egypt
-  city: Nile
-  tags: [boats, rivers, mosques, churches, countryside]
 - file: architecture/nile-11.jpg
   title: Old Weir and Gantries
   alt: Two gantry cabins stand on steel frames above an old arched stone barrage on the Nile.
@@ -2719,13 +2677,48 @@
   country: Egypt
   city: Nile
   tags: [bridges, rivers]
-- file: vehicles/nile-02.jpg
-  title: Feluccas Under Sail
-  alt: Two feluccas with white sails cross the wide blue Nile under a pale hazy sky.
+- file: places/nile-10.jpg
+  title: Moored Boats and Minarets
+  alt: Dahabiyas and feluccas crowd a Nile mooring in front of a town with minarets and church towers.
+  country: Egypt
+  city: Nile
+  tags: [boats, rivers, mosques, churches, countryside]
+- file: nature/nile-01.jpg
+  title: Lone Tree in the Nile
+  alt: A small tree stands alone in the Nile with felucca masts and a riverfront town behind it.
+  sub: "Lakes & Rivers"
+  country: Egypt
+  city: Nile
+  tags: [rivers, boats]
+- file: architecture/nile-12.jpg
+  title: Along the Barrage
+  alt: The long stone barrage with round piers and gantry cabins stretches along the river toward the horizon.
+  sub: Bridges
+  country: Egypt
+  city: Nile
+  tags: [bridges, rivers]
+- file: vehicles/nile-04.jpg
+  title: Cruise Ship Toward the Bridge
+  alt: A white cruise ship heads up the Nile toward a cable-stayed bridge at golden hour.
   sub: Boats
   country: Egypt
   city: Nile
-  tags: [boats, rivers]
+  tags: [boats, bridges, rivers]
+- file: architecture/nile-03.jpg
+  title: Mosque Beyond the Felucca
+  alt: "A felucca sails past a cream-colored mosque with two minarets on the Nile bank, with palms and desert hills behind."
+  sub: "Islamic & Moorish"
+  country: Egypt
+  city: Nile
+  tags: [mosques, boats, rivers]
+- file: vehicles/nile-05.jpg
+  title: Red-Striped Sails
+  alt: "A dahabiya with red and white striped sails glides along the Nile in warm evening light, with palms and desert dunes behind."
+  sub: Boats
+  cover: true
+  country: Egypt
+  city: Nile
+  tags: [boats, rivers, sunset]
 - file: vehicles/nile-06.jpg
   title: Train Below the Cliffs
   alt: A passenger train runs along the Nile bank beneath golden desert cliffs lit by low sun.
@@ -2750,6 +2743,13 @@
 - file: vehicles/nile-07.jpg
   title: Cruise Ship Crossroads
   alt: Several white Nile cruise ships cross paths on the hazy river.
+  sub: Boats
+  country: Egypt
+  city: Nile
+  tags: [boats, rivers]
+- file: vehicles/nile-02.jpg
+  title: Feluccas Under Sail
+  alt: Two feluccas with white sails cross the wide blue Nile under a pale hazy sky.
   sub: Boats
   country: Egypt
   city: Nile
@@ -4576,45 +4576,110 @@
   city: Casablanca
   tags: [skyline, birds]
 # Fez, Morocco
-- file: animals/fez-11.jpg
-  title: Pigeons Over the Tower
-  alt: A flock of pigeons wheels in a blue sky above a crenellated stone tower.
-  sub: Birds
+- file: architecture/fez-33.jpg
+  title: Stained Glass Hall
+  alt: Horseshoe arches frame a stained glass doorway and red carpets streaked with colored light.
+  sub: "Islamic & Moorish"
   country: Morocco
   city: Fez
-  tags: [birds]
-- file: architecture/fez-02.jpg
-  title: Sail of Glass
-  alt: "A tall, curved white and glass skyscraper rises against a deep blue sky."
-  sub: Modern
+  tags: [mosques, interiors, doors & windows]
+- file: places/fez-08.jpg
+  title: Souk Under Lattice
+  alt: Shoppers walk through a covered souk lit by sunlight filtering through wooden lattice overhead.
   country: Morocco
   city: Fez
-  tags: [skyline]
-- file: animals/fez-14.jpg
-  title: Cat on Blue Tiles
-  alt: A black and white cat rests on weathered blue zellige tiles and looks down.
+  tags: [markets, street life, old towns]
+- file: places/fez-19.jpg
+  title: Flag in the Archway
+  alt: A Moroccan flag hangs under a worn arch overlooking a busy souk with a minaret beyond.
+  country: Morocco
+  city: Fez
+  tags: [markets, street life, old towns]
+- file: places/fez-38.jpg
+  title: Lanterns Down the Alley
+  alt: Lanterns hang one after another in a narrow arched alley with a strip of light above.
+  country: Morocco
+  city: Fez
+  tags: [doors & windows, old towns]
+- file: architecture/fez-36.jpg
+  title: Chandelier and Mosaic
+  alt: "A dark chandelier hangs in a hall of carved plaster, mosaic tile and a painted ceiling."
+  sub: "Islamic & Moorish"
+  country: Morocco
+  city: Fez
+  tags: [interiors, mosques]
+- file: places/fez-21.jpg
+  title: Synagogue Lamps
+  alt: Ornate hanging lamps and framed pictures decorate a golden-walled synagogue interior with teal trim.
+  country: Morocco
+  city: Fez
+  tags: [interiors]
+- file: animals/fez-24.jpg
+  title: Tabby with a Stare
+  alt: A tabby cat looks up at the camera beside a red and white patterned textile.
   sub: Cats
   country: Morocco
   city: Fez
   tags: [cats]
-- file: places/fez-06.jpg
-  title: Fez Rooftops
-  alt: Whitewashed rooftops and satellite dishes of Fez climb toward a minaret and a dry hillside.
+- file: architecture/fez-37.jpg
+  title: Carved Gateway
+  alt: A studded wooden door sits within a horseshoe arch of intricately carved stone and a green tile roof.
+  sub: "Islamic & Moorish"
   country: Morocco
   city: Fez
-  tags: [rooftops, skyline, mosques, countryside]
-- file: places/fez-31.jpg
-  title: Flags Along the Wall
-  alt: A road runs between tall clay walls lined with Moroccan flags and street lamps.
+  tags: [doors & windows]
+- file: architecture/fez-13.jpg
+  title: Through the Gate Arch
+  alt: A dark arch frames sunlit city walls where pigeons perch along the battlements.
+  sub: "Castles & Country Houses"
   country: Morocco
   city: Fez
-  tags: [street life, castles]
+  tags: [castles, birds]
+- file: places/fez-09.jpg
+  title: Painted Ceramic Plates
+  alt: Colorful hand-painted ceramic plates with geometric and calligraphic patterns hang together on a wall.
+  country: Morocco
+  city: Fez
+  tags: [markets]
+- file: architecture/fez-42.jpg
+  title: Rain on the Patio
+  alt: Rain-wet tiles reflect arcades and a tree-shaded courtyard with fountains.
+  sub: "Islamic & Moorish"
+  country: Morocco
+  city: Fez
+  tags: [gardens, reflections, storms]
+- file: animals/fez-15.jpg
+  title: Long-Haired Cat in Sun
+  alt: A fluffy dark-and-ginger cat sits in a patch of sunlight on rough plaster.
+  sub: Cats
+  country: Morocco
+  city: Fez
+  tags: [cats]
+- file: architecture/fez-34.jpg
+  title: Carved Stucco and Cedar
+  alt: "Intricately carved plaster, painted wood and tilework cover a wall and ceiling."
+  sub: "Islamic & Moorish"
+  country: Morocco
+  city: Fez
+  tags: [interiors, doors & windows]
+- file: places/fez-35.jpg
+  title: Dust and Banners
+  alt: "Shoppers walk down a hazy, dusty street under a red banner of stars."
+  country: Morocco
+  city: Fez
+  tags: [street life, markets]
 - file: places/fez-30.jpg
   title: Hillside of Houses
   alt: Colorful houses stack up a forested hillside in a dense hill town.
   country: Morocco
   city: Fez
   tags: [skyline, rooftops, mountains, countryside]
+- file: places/fez-31.jpg
+  title: Flags Along the Wall
+  alt: A road runs between tall clay walls lined with Moroccan flags and street lamps.
+  country: Morocco
+  city: Fez
+  tags: [street life, castles]
 - file: architecture/fez-16.jpg
   title: Gate and Bastion
   alt: A horseshoe-arched wooden gate and crenellated tower glow in low light above a parked car and passersby.
@@ -4649,12 +4714,6 @@
   country: Morocco
   city: Fez
   tags: [street life, doors & windows, old towns]
-- file: places/fez-35.jpg
-  title: Dust and Banners
-  alt: "Shoppers walk down a hazy, dusty street under a red banner of stars."
-  country: Morocco
-  city: Fez
-  tags: [street life, markets]
 - file: architecture/fez-40.jpg
   title: Wet Courtyard Through an Arch
   alt: "A tiled courtyard with fountains glistens with rain beneath a spreading tree, seen through a white arch."
@@ -4662,110 +4721,51 @@
   country: Morocco
   city: Fez
   tags: [gardens, reflections, storms]
-- file: places/fez-09.jpg
-  title: Painted Ceramic Plates
-  alt: Colorful hand-painted ceramic plates with geometric and calligraphic patterns hang together on a wall.
-  country: Morocco
-  city: Fez
-  tags: [markets]
-- file: places/fez-18.jpg
-  title: Medina Street Corner
-  alt: Shoppers crowd a medina street lined with balconied buildings and parked cars.
-  country: Morocco
-  city: Fez
-  tags: [street life, old towns]
-- file: architecture/fez-42.jpg
-  title: Rain on the Patio
-  alt: Rain-wet tiles reflect arcades and a tree-shaded courtyard with fountains.
-  sub: "Islamic & Moorish"
-  country: Morocco
-  city: Fez
-  tags: [gardens, reflections, storms]
-- file: architecture/fez-13.jpg
-  title: Through the Gate Arch
-  alt: A dark arch frames sunlit city walls where pigeons perch along the battlements.
-  sub: "Castles & Country Houses"
-  country: Morocco
-  city: Fez
-  tags: [castles, birds]
-- file: places/fez-41.jpg
-  title: Bamboo and Red Pillars
-  alt: Bamboo stalks frame a covered walkway with red pillars and small lanterns.
-  country: Morocco
-  city: Fez
-  tags: [gardens]
-- file: architecture/fez-05.jpg
-  title: Lantern in the Riad
-  alt: A carved metal lantern hangs below a glass skylight in a wooden riad stairwell with wrought-iron railings.
-  sub: "Islamic & Moorish"
-  country: Morocco
-  city: Fez
-  tags: [interiors, doors & windows]
-- file: places/fez-38.jpg
-  title: Lanterns Down the Alley
-  alt: Lanterns hang one after another in a narrow arched alley with a strip of light above.
-  country: Morocco
-  city: Fez
-  tags: [doors & windows, old towns]
-- file: places/fez-21.jpg
-  title: Synagogue Lamps
-  alt: Ornate hanging lamps and framed pictures decorate a golden-walled synagogue interior with teal trim.
-  country: Morocco
-  city: Fez
-  tags: [interiors]
-- file: architecture/fez-36.jpg
-  title: Chandelier and Mosaic
-  alt: "A dark chandelier hangs in a hall of carved plaster, mosaic tile and a painted ceiling."
-  sub: "Islamic & Moorish"
-  country: Morocco
-  city: Fez
-  tags: [interiors, mosques]
-- file: animals/fez-24.jpg
-  title: Tabby with a Stare
-  alt: A tabby cat looks up at the camera beside a red and white patterned textile.
-  sub: Cats
-  country: Morocco
-  city: Fez
-  tags: [cats]
-- file: architecture/fez-37.jpg
-  title: Carved Gateway
-  alt: A studded wooden door sits within a horseshoe arch of intricately carved stone and a green tile roof.
-  sub: "Islamic & Moorish"
-  country: Morocco
-  city: Fez
-  tags: [doors & windows]
-- file: animals/fez-15.jpg
-  title: Long-Haired Cat in Sun
-  alt: A fluffy dark-and-ginger cat sits in a patch of sunlight on rough plaster.
-  sub: Cats
-  country: Morocco
-  city: Fez
-  tags: [cats]
-- file: architecture/fez-34.jpg
-  title: Carved Stucco and Cedar
-  alt: "Intricately carved plaster, painted wood and tilework cover a wall and ceiling."
-  sub: "Islamic & Moorish"
-  country: Morocco
-  city: Fez
-  tags: [interiors, doors & windows]
 - file: places/fez-23.jpg
   title: Dishes on the Rooftops
   alt: Satellite dishes and laundry crowd the sunlit rooftops of the medina.
   country: Morocco
   city: Fez
   tags: [rooftops, old towns]
-- file: places/fez-12.jpg
-  title: White Hillside Cemetery
-  alt: A hillside of whitewashed tombs rises behind trees and a black lamppost.
+- file: places/fez-06.jpg
+  title: Fez Rooftops
+  alt: Whitewashed rooftops and satellite dishes of Fez climb toward a minaret and a dry hillside.
   country: Morocco
   city: Fez
-  tags: [countryside]
+  tags: [rooftops, skyline, mosques, countryside]
+- file: animals/fez-14.jpg
+  title: Cat on Blue Tiles
+  alt: A black and white cat rests on weathered blue zellige tiles and looks down.
+  sub: Cats
+  country: Morocco
+  city: Fez
+  tags: [cats]
+- file: animals/fez-11.jpg
+  title: Pigeons Over the Tower
+  alt: A flock of pigeons wheels in a blue sky above a crenellated stone tower.
+  sub: Birds
+  country: Morocco
+  city: Fez
+  tags: [birds]
+- file: architecture/fez-02.jpg
+  title: Sail of Glass
+  alt: "A tall, curved white and glass skyscraper rises against a deep blue sky."
+  sub: Modern
+  country: Morocco
+  city: Fez
+  tags: [skyline]
 - file: places/fez-17.jpg
   title: Secondhand Market Crowd
   alt: Shoppers browse piles of clothing in a crowded street market below a tiled minaret.
   country: Morocco
   city: Fez
   tags: [markets, street life]
+- file: places/fez-12.jpg
+  title: White Hillside Cemetery
+  alt: A hillside of whitewashed tombs rises behind trees and a black lamppost.
+  country: Morocco
+  city: Fez
+  tags: [countryside]
 - file: architecture/fez-29.jpg
   title: Triumphal Arch Ruin
   alt: A Roman triumphal arch stands among dry grass and fallen stones under a clear sky.
@@ -4821,6 +4821,12 @@
   country: Morocco
   city: Fez
   tags: [farm animals, rivers]
+- file: places/fez-18.jpg
+  title: Medina Street Corner
+  alt: Shoppers crowd a medina street lined with balconied buildings and parked cars.
+  country: Morocco
+  city: Fez
+  tags: [street life, old towns]
 - file: architecture/fez-25.jpg
   title: Moon in the Merlons
   alt: A half moon sits in the gap between two blurred crenellations against a blue dusk sky.
@@ -4828,25 +4834,19 @@
   country: Morocco
   city: Fez
   tags: [castles, sunset]
-- file: places/fez-19.jpg
-  title: Flag in the Archway
-  alt: A Moroccan flag hangs under a worn arch overlooking a busy souk with a minaret beyond.
-  country: Morocco
-  city: Fez
-  tags: [markets, street life, old towns]
-- file: architecture/fez-33.jpg
-  title: Stained Glass Hall
-  alt: Horseshoe arches frame a stained glass doorway and red carpets streaked with colored light.
+- file: architecture/fez-05.jpg
+  title: Lantern in the Riad
+  alt: A carved metal lantern hangs below a glass skylight in a wooden riad stairwell with wrought-iron railings.
   sub: "Islamic & Moorish"
   country: Morocco
   city: Fez
-  tags: [mosques, interiors, doors & windows]
-- file: places/fez-08.jpg
-  title: Souk Under Lattice
-  alt: Shoppers walk through a covered souk lit by sunlight filtering through wooden lattice overhead.
+  tags: [interiors, doors & windows]
+- file: places/fez-41.jpg
+  title: Bamboo and Red Pillars
+  alt: Bamboo stalks frame a covered walkway with red pillars and small lanterns.
   country: Morocco
   city: Fez
-  tags: [markets, street life, old towns]
+  tags: [gardens]
 - file: animals/fez-20.jpg
   title: Stork on the Pole
   alt: A white stork stands atop a utility pole against a deep blue sky.
@@ -5090,32 +5090,6 @@
   city: Lisbon
   tags: [monuments, street life]
 # Porto, Portugal
-- file: vehicles/porto-09.jpg
-  title: Tram on the Upper Deck
-  alt: A pair of yellow-striped metro cars crosses the upper deck of the iron bridge past walkers.
-  sub: "Trams & Buses"
-  country: Portugal
-  city: Porto
-  tags: [trams, bridges, street life]
-- file: vehicles/porto-01.jpg
-  title: Orange Locomotive
-  alt: An orange electric locomotive waits at a platform with colorful Porto buildings behind it.
-  sub: Trains
-  country: Portugal
-  city: Porto
-  tags: [trains]
-- file: places/porto-06.jpg
-  title: Red Roofs and Cable Car
-  alt: Gondola cabins glide over a dense sea of red tile roofs with a church tower beyond.
-  country: Portugal
-  city: Porto
-  tags: [rooftops, skyline]
-- file: places/porto-02.jpg
-  title: Stairway Between Roofs
-  alt: A narrow stairway runs between red corrugated walls and mossy terracotta roofs.
-  country: Portugal
-  city: Porto
-  tags: [rooftops]
 - file: places/porto-10.jpg
   title: Across the Douro
   alt: The tiered houses of Ribeira rise from the Douro with a church tower on the skyline and boats on the river.
@@ -5147,19 +5121,32 @@
   country: Portugal
   city: Porto
   tags: [skyline, rivers, boats, countryside]
-- file: vehicles/porto-07.jpg
-  title: Metro on the Bridge
-  alt: A metro train crosses the upper deck of the iron bridge as pedestrians walk beside it above Porto.
+- file: vehicles/porto-09.jpg
+  title: Tram on the Upper Deck
+  alt: A pair of yellow-striped metro cars crosses the upper deck of the iron bridge past walkers.
   sub: "Trams & Buses"
   country: Portugal
   city: Porto
   tags: [trams, bridges, street life]
-- file: places/porto-05.jpg
-  title: Douro and Ribeira
-  alt: Colorful houses stack up the hill above the Douro River with traditional rabelo boats in the foreground.
+- file: vehicles/porto-01.jpg
+  title: Orange Locomotive
+  alt: An orange electric locomotive waits at a platform with colorful Porto buildings behind it.
+  sub: Trains
   country: Portugal
   city: Porto
-  tags: [skyline, rivers, boats]
+  tags: [trains]
+- file: places/porto-06.jpg
+  title: Red Roofs and Cable Car
+  alt: Gondola cabins glide over a dense sea of red tile roofs with a church tower beyond.
+  country: Portugal
+  city: Porto
+  tags: [rooftops, skyline]
+- file: places/porto-02.jpg
+  title: Stairway Between Roofs
+  alt: A narrow stairway runs between red corrugated walls and mossy terracotta roofs.
+  country: Portugal
+  city: Porto
+  tags: [rooftops]
 - file: vehicles/porto-12.jpg
   title: Rabelo Boats and Iron Arch
   alt: Traditional rabelo boats rest on the Douro beneath the iron arch of the Dom Luis Bridge.
@@ -5167,6 +5154,19 @@
   country: Portugal
   city: Porto
   tags: [boats, bridges, rivers]
+- file: places/porto-05.jpg
+  title: Douro and Ribeira
+  alt: Colorful houses stack up the hill above the Douro River with traditional rabelo boats in the foreground.
+  country: Portugal
+  city: Porto
+  tags: [skyline, rivers, boats]
+- file: vehicles/porto-07.jpg
+  title: Metro on the Bridge
+  alt: A metro train crosses the upper deck of the iron bridge as pedestrians walk beside it above Porto.
+  sub: "Trams & Buses"
+  country: Portugal
+  city: Porto
+  tags: [trams, bridges, street life]
 # Sintra, Portugal
 - file: nature/sintra-02.jpg
   title: Cliffs at Cabo da Roca
@@ -6053,6 +6053,116 @@
   city: New York
   tags: [skyline]
 # Orange County, United States
+- file: nature/orange-county-28.jpg
+  title: Golden Sea Glow
+  alt: A bright sun and a long golden reflection fill the sky and sea above a dark shoreline.
+  sub: "Skies & Weather"
+  country: United States
+  city: Orange County
+  tags: [sunset, coast]
+- file: places/orange-county-25.jpg
+  title: Towers in the Glow
+  alt: Distant office towers stand in silhouette beneath a glowing golden sky with soft grass in the foreground.
+  country: United States
+  city: Orange County
+  tags: [skyline, sunset]
+- file: architecture/orange-county-35.jpg
+  title: Beneath the Pier
+  alt: Weathered wooden pilings and cross-beams recede under a pier above foamy green water.
+  sub: Bridges
+  country: United States
+  city: Orange County
+  tags: [coast]
+- file: animals/orange-county-17.jpg
+  title: Gull and Old Glory
+  alt: A gull soars below a waving American flag against an overcast sky.
+  sub: Birds
+  country: United States
+  city: Orange County
+  tags: [birds]
+- file: nature/orange-county-09.jpg
+  title: Wave Over the Rock
+  alt: A green-tinged wave curls in front of a dark rock offshore under a gray sky.
+  sub: Coast
+  country: United States
+  city: Orange County
+  tags: [coast]
+- file: places/orange-county-30.jpg
+  title: Evening on the Ridge
+  alt: Two hikers stand on a rocky outcrop above hillside homes under a pastel pink dusk sky.
+  country: United States
+  city: Orange County
+  tags: [street life, sunset, countryside]
+- file: animals/orange-county-05.jpg
+  title: Gull on Grey
+  alt: A seagull glides head-on with wings spread wide against an overcast grey sky.
+  sub: Birds
+  country: United States
+  city: Orange County
+  tags: [birds]
+- file: nature/orange-county-11.jpg
+  title: Surf at the Rocks
+  alt: A white wave crashes against a large brown rock formation under a heavy gray sky.
+  sub: Coast
+  country: United States
+  city: Orange County
+  tags: [coast]
+- file: vehicles/orange-county-19.jpg
+  title: Helicopters and Sailboat
+  alt: Two helicopters fly low over the ocean while a sailboat sits near the horizon.
+  sub: Planes
+  country: United States
+  city: Orange County
+  tags: [planes, boats, coast]
+- file: animals/orange-county-13.jpg
+  title: Fin in the Kelp
+  alt: "A dolphin's dorsal fin breaks the calm gray surface of the sea beside patches of kelp."
+  sub: Wildlife
+  country: United States
+  city: Orange County
+  tags: [wildlife, coast]
+- file: nature/orange-county-06.jpg
+  title: Palms at Dusk
+  alt: Silhouetted palm trees crown a dark headland above rolling gray-blue water under a glowing band of evening light.
+  sub: Coast
+  country: United States
+  city: Orange County
+  tags: [coast, sunset]
+- file: architecture/orange-county-24.jpg
+  title: Hangar in the Haze
+  alt: A huge airship hangar rises above a hazy suburban sprawl and distant hills.
+  sub: Modern
+  country: United States
+  city: Orange County
+  tags: [skyline]
+- file: animals/orange-county-20.jpg
+  title: Cormorant Rock
+  alt: Dark cormorants perch on a white-streaked rock off a shore lined with hillside homes.
+  sub: Birds
+  country: United States
+  city: Orange County
+  tags: [birds, coast, countryside]
+- file: nature/orange-county-10.jpg
+  title: Spray Among the Rocks
+  alt: White surf and flying droplets churn around dark rocks on the shore.
+  sub: Coast
+  country: United States
+  city: Orange County
+  tags: [coast]
+- file: architecture/orange-county-01.jpg
+  title: Fluted Concrete Facade
+  alt: Tall narrow windows set between cream concrete ribs on a modernist building seen from below.
+  sub: Modern
+  country: United States
+  city: Orange County
+  tags: [doors & windows]
+- file: animals/orange-county-12.jpg
+  title: Five Gulls Aloft
+  alt: Five gulls fly in loose formation as dark silhouettes against a deep gray sky.
+  sub: Birds
+  country: United States
+  city: Orange County
+  tags: [birds]
 - file: vehicles/orange-county-23.jpg
   title: Classic Mercedes Grille
   alt: "The chrome grille, star badge and glowing headlights of a vintage Mercedes-Benz in close-up."
@@ -6061,13 +6171,13 @@
   country: United States
   city: Orange County
   tags: [cars, old towns]
-- file: nature/orange-county-29.jpg
-  title: Sunset Over the Scrub
-  alt: The sun sinks toward a hazy horizon behind dark silhouetted brush.
-  sub: "Skies & Weather"
+- file: nature/orange-county-04.jpg
+  title: Purple Statice
+  alt: A dense cluster of vivid purple statice blooms with a soft green background.
+  sub: Flowers
   country: United States
   city: Orange County
-  tags: [sunset]
+  tags: [gardens, flowers]
 - file: architecture/orange-county-02.jpg
   title: Curving Concrete Arches
   alt: A sweeping row of cream concrete arches curves along a modernist building beside tall pine trees.
@@ -6082,147 +6192,23 @@
   country: United States
   city: Orange County
   tags: [coast, old towns]
-- file: animals/orange-county-20.jpg
-  title: Cormorant Rock
-  alt: Dark cormorants perch on a white-streaked rock off a shore lined with hillside homes.
-  sub: Birds
+- file: nature/orange-county-29.jpg
+  title: Sunset Over the Scrub
+  alt: The sun sinks toward a hazy horizon behind dark silhouetted brush.
+  sub: "Skies & Weather"
   country: United States
   city: Orange County
-  tags: [birds, coast, countryside]
-- file: architecture/orange-county-24.jpg
-  title: Hangar in the Haze
-  alt: A huge airship hangar rises above a hazy suburban sprawl and distant hills.
-  sub: Modern
-  country: United States
-  city: Orange County
-  tags: [skyline]
-- file: nature/orange-county-10.jpg
-  title: Spray Among the Rocks
-  alt: White surf and flying droplets churn around dark rocks on the shore.
-  sub: Coast
-  country: United States
-  city: Orange County
-  tags: [coast]
-- file: animals/orange-county-12.jpg
-  title: Five Gulls Aloft
-  alt: Five gulls fly in loose formation as dark silhouettes against a deep gray sky.
-  sub: Birds
-  country: United States
-  city: Orange County
-  tags: [birds]
-- file: nature/orange-county-04.jpg
-  title: Purple Statice
-  alt: A dense cluster of vivid purple statice blooms with a soft green background.
+  tags: [sunset]
+- file: nature/orange-county-03.jpg
+  title: Rosebuds in Green
+  alt: Clusters of rosebuds on a thorny stem stand out against a blurred green garden.
   sub: Flowers
   country: United States
   city: Orange County
-  tags: [gardens, flowers]
+  tags: [gardens]
 - file: nature/orange-county-16.jpg
   title: Barnacle Rock
   alt: A weathered sandstone ledge pitted with barnacle-filled hollows sits at the edge of the tide.
-  sub: Coast
-  country: United States
-  city: Orange County
-  tags: [coast]
-- file: animals/orange-county-05.jpg
-  title: Gull on Grey
-  alt: A seagull glides head-on with wings spread wide against an overcast grey sky.
-  sub: Birds
-  country: United States
-  city: Orange County
-  tags: [birds]
-- file: places/orange-county-30.jpg
-  title: Evening on the Ridge
-  alt: Two hikers stand on a rocky outcrop above hillside homes under a pastel pink dusk sky.
-  country: United States
-  city: Orange County
-  tags: [street life, sunset, countryside]
-- file: nature/orange-county-11.jpg
-  title: Surf at the Rocks
-  alt: A white wave crashes against a large brown rock formation under a heavy gray sky.
-  sub: Coast
-  country: United States
-  city: Orange County
-  tags: [coast]
-- file: animals/orange-county-17.jpg
-  title: Gull and Old Glory
-  alt: A gull soars below a waving American flag against an overcast sky.
-  sub: Birds
-  country: United States
-  city: Orange County
-  tags: [birds]
-- file: architecture/orange-county-35.jpg
-  title: Beneath the Pier
-  alt: Weathered wooden pilings and cross-beams recede under a pier above foamy green water.
-  sub: Bridges
-  country: United States
-  city: Orange County
-  tags: [coast]
-- file: places/orange-county-25.jpg
-  title: Towers in the Glow
-  alt: Distant office towers stand in silhouette beneath a glowing golden sky with soft grass in the foreground.
-  country: United States
-  city: Orange County
-  tags: [skyline, sunset]
-- file: nature/orange-county-36.jpg
-  title: Sunset Stroll
-  alt: A couple walks along the surf line as the sun sets in a golden haze over the ocean.
-  sub: Coast
-  country: United States
-  city: Orange County
-  tags: [sunset, street life, coast]
-- file: vehicles/orange-county-21.jpg
-  title: Freeway Curve
-  alt: A black sedan and a red pickup truck follow a curving freeway ramp lined with palms.
-  sub: Cars
-  country: United States
-  city: Orange County
-  tags: [cars]
-- file: animals/orange-county-07.jpg
-  title: Leaping Dolphin
-  alt: A dolphin leaps from the gray sea beyond drifting strands of kelp.
-  sub: Wildlife
-  country: United States
-  city: Orange County
-  tags: [wildlife, coast]
-- file: nature/orange-county-32.jpg
-  title: Sea Foam
-  alt: Frothy white foam spreads across wet sand in an abstract texture.
-  sub: Coast
-  country: United States
-  city: Orange County
-  tags: [coast]
-- file: vehicles/orange-county-22.jpg
-  title: Southwest on Final
-  alt: A Southwest Airlines jet descends over a crowded parking lot with hazy mountains behind.
-  sub: Planes
-  country: United States
-  city: Orange County
-  tags: [planes, mountains]
-- file: nature/orange-county-31.jpg
-  title: Wave on the Sand
-  alt: A small wave bursts into white spray on a sandy beach.
-  sub: Coast
-  country: United States
-  city: Orange County
-  tags: [coast]
-- file: animals/orange-county-13.jpg
-  title: Fin in the Kelp
-  alt: "A dolphin's dorsal fin breaks the calm gray surface of the sea beside patches of kelp."
-  sub: Wildlife
-  country: United States
-  city: Orange County
-  tags: [wildlife, coast]
-- file: vehicles/orange-county-19.jpg
-  title: Helicopters and Sailboat
-  alt: Two helicopters fly low over the ocean while a sailboat sits near the horizon.
-  sub: Planes
-  country: United States
-  city: Orange County
-  tags: [planes, boats, coast]
-- file: nature/orange-county-09.jpg
-  title: Wave Over the Rock
-  alt: A green-tinged wave curls in front of a dark rock offshore under a gray sky.
   sub: Coast
   country: United States
   city: Orange County
@@ -6234,41 +6220,6 @@
   country: United States
   city: Orange County
   tags: [boats, coast]
-- file: architecture/orange-county-01.jpg
-  title: Fluted Concrete Facade
-  alt: Tall narrow windows set between cream concrete ribs on a modernist building seen from below.
-  sub: Modern
-  country: United States
-  city: Orange County
-  tags: [doors & windows]
-- file: nature/orange-county-06.jpg
-  title: Palms at Dusk
-  alt: Silhouetted palm trees crown a dark headland above rolling gray-blue water under a glowing band of evening light.
-  sub: Coast
-  country: United States
-  city: Orange County
-  tags: [coast, sunset]
-- file: nature/orange-county-28.jpg
-  title: Golden Sea Glow
-  alt: A bright sun and a long golden reflection fill the sky and sea above a dark shoreline.
-  sub: "Skies & Weather"
-  country: United States
-  city: Orange County
-  tags: [sunset, coast]
-- file: nature/orange-county-03.jpg
-  title: Rosebuds in Green
-  alt: Clusters of rosebuds on a thorny stem stand out against a blurred green garden.
-  sub: Flowers
-  country: United States
-  city: Orange County
-  tags: [gardens]
-- file: nature/orange-county-14.jpg
-  title: Wall of Spray
-  alt: Foaming white spray fills the frame above a blurred dark rock in the foreground.
-  sub: Coast
-  country: United States
-  city: Orange County
-  tags: [coast]
 - file: places/orange-county-26.jpg
   title: Hillside Street
   alt: A quiet street climbs toward terraced hillside homes under a clear blue sky.
@@ -6283,16 +6234,44 @@
   country: United States
   city: Orange County
   tags: [planes]
-- file: nature/orange-county-27.jpg
-  title: Sun Over the Pacific
-  alt: The setting sun burns through haze and clouds above a glittering sea.
-  sub: "Skies & Weather"
+- file: nature/orange-county-14.jpg
+  title: Wall of Spray
+  alt: Foaming white spray fills the frame above a blurred dark rock in the foreground.
+  sub: Coast
   country: United States
   city: Orange County
-  tags: [sunset, coast]
-- file: nature/orange-county-33.jpg
-  title: Low Over the Waves
-  alt: "Rolling gray-blue waves stretch toward a distant pier from a low vantage point at the water's edge."
+  tags: [coast]
+- file: vehicles/orange-county-21.jpg
+  title: Freeway Curve
+  alt: A black sedan and a red pickup truck follow a curving freeway ramp lined with palms.
+  sub: Cars
+  country: United States
+  city: Orange County
+  tags: [cars]
+- file: animals/orange-county-07.jpg
+  title: Leaping Dolphin
+  alt: A dolphin leaps from the gray sea beyond drifting strands of kelp.
+  sub: Wildlife
+  country: United States
+  city: Orange County
+  tags: [wildlife, coast]
+- file: nature/orange-county-31.jpg
+  title: Wave on the Sand
+  alt: A small wave bursts into white spray on a sandy beach.
+  sub: Coast
+  country: United States
+  city: Orange County
+  tags: [coast]
+- file: vehicles/orange-county-22.jpg
+  title: Southwest on Final
+  alt: A Southwest Airlines jet descends over a crowded parking lot with hazy mountains behind.
+  sub: Planes
+  country: United States
+  city: Orange County
+  tags: [planes, mountains]
+- file: nature/orange-county-32.jpg
+  title: Sea Foam
+  alt: Frothy white foam spreads across wet sand in an abstract texture.
   sub: Coast
   country: United States
   city: Orange County
@@ -6304,6 +6283,27 @@
   country: United States
   city: Orange County
   tags: [planes]
+- file: nature/orange-county-33.jpg
+  title: Low Over the Waves
+  alt: "Rolling gray-blue waves stretch toward a distant pier from a low vantage point at the water's edge."
+  sub: Coast
+  country: United States
+  city: Orange County
+  tags: [coast]
+- file: nature/orange-county-36.jpg
+  title: Sunset Stroll
+  alt: A couple walks along the surf line as the sun sets in a golden haze over the ocean.
+  sub: Coast
+  country: United States
+  city: Orange County
+  tags: [sunset, street life, coast]
+- file: nature/orange-county-27.jpg
+  title: Sun Over the Pacific
+  alt: The setting sun burns through haze and clouds above a glittering sea.
+  sub: "Skies & Weather"
+  country: United States
+  city: Orange County
+  tags: [sunset, coast]
 # Palomar Mountain, United States
 - file: nature/palomar-mountain-10.jpg
   title: Crimson Dusk
@@ -6475,13 +6475,6 @@
   city: Red Rock Canyon
   tags: [red rocks, desert]
 # San Luis Obispo, United States
-- file: vehicles/san-luis-obispo-05.jpg
-  title: Wreck in the Shallows
-  alt: A rusting shipwreck lies tilted in shallow water among rocks along the coast.
-  sub: Boats
-  country: United States
-  city: San Luis Obispo
-  tags: [boats, coast]
 - file: nature/san-luis-obispo-01.jpg
   title: Paddling Out Toward Morro Rock
   alt: "A surfer paddles on a board across calm blue water, with Morro Rock in the hazy distance."
@@ -6489,9 +6482,16 @@
   country: United States
   city: San Luis Obispo
   tags: [coast, street life]
-- file: animals/san-luis-obispo-04.jpg
-  title: Gull on the Lamp
-  alt: A seagull perches on a street lamp seen from below against a deep blue sky.
+- file: vehicles/san-luis-obispo-05.jpg
+  title: Wreck in the Shallows
+  alt: A rusting shipwreck lies tilted in shallow water among rocks along the coast.
+  sub: Boats
+  country: United States
+  city: San Luis Obispo
+  tags: [boats, coast]
+- file: animals/san-luis-obispo-03.jpg
+  title: Gull Against the Blue
+  alt: A gull soars alone against a clear blue sky.
   sub: Birds
   country: United States
   city: San Luis Obispo
@@ -6509,9 +6509,9 @@
   country: United States
   city: San Luis Obispo
   tags: [sunset, old towns]
-- file: animals/san-luis-obispo-03.jpg
-  title: Gull Against the Blue
-  alt: A gull soars alone against a clear blue sky.
+- file: animals/san-luis-obispo-04.jpg
+  title: Gull on the Lamp
+  alt: A seagull perches on a street lamp seen from below against a deep blue sky.
   sub: Birds
   country: United States
   city: San Luis Obispo
