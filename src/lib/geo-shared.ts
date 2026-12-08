@@ -126,7 +126,8 @@ export function placeLabels(
   const lines: Seg[] = [];
   const candidates = (p: (typeof pins)[number]) => {
     const out: { dx: number; dy: number }[] = [];
-    for (const step of [0, 1, 2, 3, 4]) {
+    // Farther rings come last, for crowded areas (e.g. Southern California).
+    for (const step of [0, 1, 2, 3, 4, 5, 6, 7]) {
       const g = GAP + step * (p.h * 0.75);
       out.push(
         { dx: g, dy: -p.h / 2 }, // right
@@ -173,7 +174,11 @@ export function placeLabels(
       y1: Math.min(b.y1, bounds.height),
     };
     c += ((b.x1 - b.x0) * (b.y1 - b.y0) - Math.max(0, inside.x1 - inside.x0) * Math.max(0, inside.y1 - inside.y0)) * 4;
-    for (const o of placed) c += overlap(b, o);
+    // Labels must never cover each other: any overlap costs more than a long leader line.
+    for (const o of placed) {
+      const a = overlap(b, o);
+      if (a > 0) c += 4000 + a * 10;
+    }
     pins.forEach((q, j) => {
       // A margin round each dot, so a label never sits so close to another city's dot that it
       // reads as that city's name.
