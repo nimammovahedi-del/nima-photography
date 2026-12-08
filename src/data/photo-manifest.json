@@ -1,4 +1,19 @@
 {
+ "animals/alexandria-07.jpg": {
+  "etag": "1f8f89389b1a8aa9f67e89d16e59a2ee",
+  "hash": "c0e3acadac",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOg7wDZRFjjMvFlrV58QcGL0ADw4oIpWW80tnBLPATm51NcijctpDpRW0hTeG/dkIBngk7FIWJipcMesWYivHMz2aFApYXEUVecHaa46wStriI1LHZQQoCI3/conPh+6Vn6wt53b64SJaQQIPI9BtCvrZypt5YlX172mYOACHgAAAA=",
+  "exif": "Canon EOS 7D Mark II · 98mm · ƒ/4 · 1/500s · ISO 100"
+ },
  "animals/cairngorms-38.jpg": {
   "etag": "d1c26bdcbe2c1890594a307646c4c8b4",
   "hash": "e18c616be7",
@@ -13,6 +28,68 @@
   ],
   "blur": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZQAD5eoG+sKWVqClkZggAAD+7UVRaVoPQmCzfKTbj4i+3JSIPTMvZzAWHOqte+bCc+zAnTOdUjcqXjOgU/ittN6p/+kJkG6ap2XNeZWbMh0SLVWHiGQ/sCb5Rv8Mh3Qg77sXuyJKwaA7y1bb7PBFxlsnpGhfsemPlfIk0ebb78/7QnqJJfI7d/OFmnkvGCnmEAAA",
   "exif": "Canon EOS 7D Mark II · 105mm · ƒ/4.5 · 1/6400s · ISO 100"
+ },
+ "animals/cairo-03.jpg": {
+  "etag": "2a1857d75bfd84d3cd14a75f9cf1b0a8",
+  "hash": "936fd806d6",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBYd5YA0LPdVpu/ckUd0AAD+tA6OH+FTew4Et/U3UhY2fGI00qNL7iiZVELoVihYUO0jdS2x+xUUa4Kvks8simoPi1cJ34t4lsQHqHEw7n4Sph2bveB9YCNmpkqCx0WmZvLDIO1VG1HY+k9CSNOdHEgxLkcM8WbAAA==",
+  "exif": "Canon EOS 7D Mark II · 105mm · ƒ/4 · 1/3200s · ISO 100"
+ },
+ "animals/cairo-05.jpg": {
+  "etag": "ab165833c62cab969a98e988fdb2d880",
+  "hash": "6d9abeb188",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAACwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdABrGF7j7huRMAADN00yIpWIjdnnpmUOSLJdIom/xPZiB8TL/vuw/EH0U9898ZG360x/IoEp+/dMwXMSTfLTman00Uo6XHPcbt/KqJQ9qdjfoqbRh4bQF4kvlrwAAAA==",
+  "exif": "Canon EOS 7D Mark II · 105mm · ƒ/4 · 1/6400s · ISO 100"
+ },
+ "animals/cairo-06.jpg": {
+  "etag": "0bcecd50b6b81fd6f6bfe904581ebe99",
+  "hash": "be7b1c900e",
+  "width": 2400,
+  "height": 1600,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoQAAsAA4BaJbACdAEPDPr6RF4AAP7GBd92e2sTXwGPYTUO1MMujCQWYBGMGXoSEAexVxY9JQ7eQJec+Roswh2v4kcuGj1Pj7+jGTOeI/zxz9zXorgXy3k0gAA=",
+  "exif": "Canon EOS 7D Mark II · 32mm · ƒ/4 · 1/3200s · ISO 100"
+ },
+ "animals/cairo-07.jpg": {
+  "etag": "c37d0376890e697252233021c294ce9e",
+  "hash": "a9415bb5df",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAADQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JaACdMoBOAbS42nB9Ur+YACjKFhPUAAD+WBx76DzGAwrwnoTntJqq0gT9fx3wWN8jiMCZ4jk8IZjRrpD1kjxZrl530v+AMYpxnFm4me5w/zMcNTMG8wxDyTykiN7yZJGj64bHRczLkbaWIiYlDi14dRZuxeC5bz/RU+nSm5wRuY9GspoaIhqEBcjOv4xEgeNOUA6ADdar9AtAAAA=",
+  "exif": "Canon EOS 7D Mark II · 75mm · ƒ/4 · 1/3200s · ISO 100"
  },
  "animals/cambridge-09.jpg": {
   "etag": "1e5863fca59232b6d648ed25c0d6bb15",
@@ -75,6 +152,96 @@
   ],
   "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAAAwBACdASoQABgAPu1iqk2ppaQiMAgBMB2JbACdACIKGoszRFbAkA4/WQAA/u6+i5bc6XxsIY/mOOtjTFhpiSeYfyEPwTCbbHYZ0XQ7tpk72d3VlhHcD5zhFVQvmxjyGD6N1Se2781s3uH2REHecHDDFeDGvgfVp8D99qbXOY3YXeR/vxZ4IHfvaSbZ6wAA",
   "exif": "Canon EOS 7D Mark II · 105mm · ƒ/5 · 1/800s · ISO 100"
+ },
+ "animals/fez-03.jpg": {
+  "etag": "d853b474bf0c2b15b5759fb962b7bdf6",
+  "hash": "da60661a7a",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAQBACdASoQABgAPu1mq04ppaQiMAgBMB2JbACdAGlXexNP75bYcUG5+AD+54uw81ubxM/qvj7z8VBMpf1duwVckCXSE/rTP3Wrtd2t435pv8jf88xLruLp3XOGVqu5SwLKGDwwNRDelrB6f4yXLBoAAAA=",
+  "exif": "Canon EOS 7D Mark II · 40mm · ƒ/4 · 1/800s · ISO 100"
+ },
+ "animals/fez-07.jpg": {
+  "etag": "16805eca0e807c1841c832cf7ceddb47",
+  "hash": "24cb915352",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwC7ABuUG6TNT/2sm2kGgAD+olQUFpfjUrwglf+k5XBYcmxYOvCXsz/KHuw5XokiLIlwG5hrZeFz4/ktgABEWUu9iqa6/l6kY6TEe4yL+7Ihb1WyokTMBz2JrHKCMa0RwDhyAAA=",
+  "exif": "Canon EOS 7D Mark II · 82mm · ƒ/4 · 1/160s · ISO 160"
+ },
+ "animals/fez-11.jpg": {
+  "etag": "d7496c1357d67f312cd14013b726adcd",
+  "hash": "888ba93cef",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAQBACdASoQABgALrV2u12jqampiYC0S2AE6ZQYwOwzBSW+AmcHYn/CgAD+nOEUu2x9gY3b0H93vStf1c5aeW39r//EOfin34UHvCx6NTci7f+QY/MP8X+hcNpWvpGqNeFvratdUSwSB+a6IMpdYbB/WtL+o3sL7eS+MBwR/vT5XhBhlD1lFVxc/AAAAA==",
+  "exif": "Canon EOS 7D Mark II · 82mm · ƒ/4 · 1/2500s · ISO 100"
+ },
+ "animals/fez-14.jpg": {
+  "etag": "9f604b3aa80f28d6fa79a33bd702bca7",
+  "hash": "753ecaedc8",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAADQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdMoR3AdCgkB5f/uAjVWvV0TTFAAD3HuzKUuBvNIT2omFDmGDrcBTfwMR7zEbeZLh4zl2hisgpVPANEHSGnLyDLCChJZjSbtAljfybHaBOvk+5XXjWdH3mJjcQMnz48YgsN4TPYbOvAV5bXgQO+vIzCz8X/Mqiz7auNhEKVVeWQy2wK7ysLI1Nx6BgAAA=",
+  "exif": "Canon EOS 7D Mark II · 105mm · ƒ/4 · 1/200s · ISO 400"
+ },
+ "animals/fez-15.jpg": {
+  "etag": "a51bfde149c4ea9ecb91ff1525353525",
+  "hash": "f84ee3762e",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAADQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZACdLwAVgSqtl6AA5cbrY7CkNwo6AAD+5oUYiNzBJVscMt4x9p72WMMIDpADqoJfYOpkuzmIVXOhQaAT4asd2j79xjVwsM9F5G1jjet9MgKQ2l20MBzx35VyGNrvO07ByFb4iouzrLqbRFMMaM2rJZH41nLARJvG/+tJqu07WcPSj8v3CJXWiCnUIsIAAAA=",
+  "exif": "Canon EOS 7D Mark II · 105mm · ƒ/4 · 1/200s · ISO 100"
+ },
+ "animals/fez-20.jpg": {
+  "etag": "96dd6cfad7ee2f03342e0424ea04801c",
+  "hash": "8a84d3fa18",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABwAwCdASoQABgALrV2u12jqampiYC0S2AE6ZQKszBqqhiWV9gA/uucXH0673jP3HYfNAjP+4PCjqfUv/wHz197N/4oBZqqxlGJwMtVsuHF4ed/zKl3afgtNrHMixuYMRD/18mQN1Gt90kAAAA=",
+  "exif": "Canon EOS 7D Mark II · 105mm · ƒ/4 · 1/1250s · ISO 100"
  },
  "animals/galway-01.jpg": {
   "etag": "c28bd78aad4b4d1337566f3c5c046adf",
@@ -165,6 +332,328 @@
   ],
   "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAACwAwCdASoQABgAPu1iqU2ppaQiMAgBMB2JZgAAXK+WV8SlxltdkAD+6UYw9xgGY7X8eDCfHXbvgF/waBPhe6+1ZGz/kCTU3oV6dddkBuHoCYbi6iESgcjGJOEyaWttWz8AAA==",
   "exif": "Canon EOS 7D Mark II · 105mm · ƒ/4 · 1/2000s · ISO 100"
+ },
+ "architecture/alexandria-03.jpg": {
+  "etag": "60dec77b56627607c6a313205e63209e",
+  "hash": "9896b7f34b",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAACwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JYwCdMoAlnwOcnI2JwAD+3bAiSzTzOJS3zGr0Basddwmu+kEbQwyRLW1eEwcdmSZ60RgOOY7YBfpn+HX5Txg3NBd8y+0amkG8EevL0BloOzPn8XIUNKzPrqZs/oBRNyRR0c2GWOvHZH1UoWKKMzBpqsODIGcdtHPGBZr68knEcZ0O/hCVW4bqxQLfYLOQ68ugRvdkhGYQPoL4MizBDKhAAAA=",
+  "exif": "Canon EOS 7D Mark II · 24mm · ƒ/4 · 1/40s · ISO 100"
+ },
+ "architecture/alexandria-08.jpg": {
+  "etag": "9995289b563621dfec94683882bb934c",
+  "hash": "76760e2d51",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JagCdMoMYAEo/TxayW2WHYv1YAAD+tg0wxjSLM9Tds5Y2URKxjL46ZbNeCbluGq3Rd1bL6m69nr7RA80FfBC4vE3LYfeWEMxH7RBlnrwDBmORn9FuekHMnFX0NFzoBpFbJh6X8JHX0xTYoRtv48Pabtei5pPa2pIyFuE1vyAAAA==",
+  "exif": "Canon EOS 7D Mark II · 28mm · ƒ/4 · 1/1250s · ISO 100"
+ },
+ "architecture/alexandria-09.jpg": {
+  "etag": "b23c61313f3cdfaf7c13807923a63e46",
+  "hash": "1e91669e52",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAwBACdASoQABgAPu1iqk2ppaQiMAgBMB2JbACdMoRwAClx6pluor3atQAA/phMhDO28UjjTbTbc9ciD9RgFJRWiiCj/82vfdjypJHd/f3aTNhuLKL/VUfisOwE/txFwk4ugNF/WXZsUH09GegmhA0OODTbPXLWZWdGk/2XHRgAAA==",
+  "exif": "Canon EOS 7D Mark II · 50mm · ƒ/4 · 1/2000s · ISO 100"
+ },
+ "architecture/alexandria-10.jpg": {
+  "etag": "e0d26194f647bd4b0d03b7521148a088",
+  "hash": "9b2f8a1e4d",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JagCdMoMYACItzCctdiXlcAD3BCUh2/vZ2Hreq9KoL/xuz1oe8SmWpn4uvkKxOvSm/EVy8TM5m3JWhG08KyTLe3j4DM6IwfqQZpdQsOfUxqdkdDXo86unZJTy98zCdMJ9jSHvBcKdsD+0YF8lvi3+dpGcGRzR9zTP+FU3GAAAAA==",
+  "exif": "Canon EOS 7D Mark II · 105mm · ƒ/4 · 1/1250s · ISO 100"
+ },
+ "architecture/aswan-04.jpg": {
+  "etag": "74469657b2ed73d4b28f8eb616297e3e",
+  "hash": "044e11ce4b",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAQBACdASoQABgALrV2u12jqampiYC0S2AE6NcABZ4mNS9Ma4WFxohRsAD93f9eV1QVWLfEdtne0bCzXp+pxXL6AuPsH2RAk/1Y61aLrGDen7be82o9CmV7B7/Dtl8KarC7VmcGRxpl2hkgYY084E0QRpuL7DxAAAA=",
+  "exif": "Canon EOS 7D Mark II · 28mm · ƒ/4 · 1/800s · ISO 100"
+ },
+ "architecture/aswan-05.jpg": {
+  "etag": "3c36417b2789737e47fae60bd3a4cd3f",
+  "hash": "ce03a7be7f",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAABwBACdASoQABgAPu1kqk4ppaQiMAgBMB2JbACdMoFWkgUpFLn9EvPZeuApwAD+g9ZWs9sUT02EEyaNrCLi84rS9U9syMtoVM12sUIFT+BCGNg6+Up3WEkuUr7IFw9JYJ7vuKIKxHApMQZXe91DYjI2r+2zHCkX3xa5o9T/KHW+KHuqCfln1WgdiNasNAAA",
+  "exif": "Canon EOS 7D Mark II · 50mm · ƒ/4 · 1/1000s · ISO 100"
+ },
+ "architecture/aswan-06.jpg": {
+  "etag": "1b246d111c4b208ea5ba83473c508167",
+  "hash": "173ab5d94a",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAABQBACdASoQABgAPu1iqk2ppaQiMAgBMB2JbACdMoR3ACWhP92uo1dU/nWkAP7TTs9m3LEOkJUsSCfUfpQ1TenN1YBCce2eHCHfZ+EQpoKnBVaB6Zj+iRonBn9039t8d/EmXgDQcWWIYRp9pCMyQSxO1beZDkFkAFmtWxbRiMsAChVQaI7nJZYUrECBKAAA",
+  "exif": "Canon EOS 7D Mark II · 58mm · ƒ/4 · 1/640s · ISO 100"
+ },
+ "architecture/aswan-07.jpg": {
+  "etag": "38e311f16c2be292581f182b5ffe83d1",
+  "hash": "05eab3e083",
+  "width": 1659,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   1659
+  ],
+  "blur": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAwBACdASoQABcAPu1iqU2ppaQiMAgBMB2JbACdMoMYAEjWkRM2ViQxsnAA/ZTrB2/+8l25gI45U3YGSTm8lqNmLoXNZ7jAbc/G/dflT2HqVRaauHz1OljnoMsgPjHiwBU91i/2i705T2BJ217UJPVZI07dLmIqqoIwQ44w6rXuS1f+SO+tp4AA",
+  "exif": "Canon EOS 7D Mark II · 35mm · ƒ/4 · 1/60s · ISO 1600"
+ },
+ "architecture/aswan-08.jpg": {
+  "etag": "22f0b21dcf51c2945e69434df9354f4c",
+  "hash": "d7cd706411",
+  "width": 2400,
+  "height": 1600,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoQAAsAA4BaJbACdLoAAbHZUgAA+3/WWCJHz0+1DngriQFyQgCJegox2T4nXzfVvzdFVv8W6f77O9+KC31CAAAA",
+  "exif": "Canon EOS 7D Mark II · 45mm · ƒ/4 · 1/60s · ISO 3200"
+ },
+ "architecture/aswan-09.jpg": {
+  "etag": "36d54beb6f181cf271a61b28132bed10",
+  "hash": "4d57349663",
+  "width": 2400,
+  "height": 1600,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQAAsAA4BaJagCdLoAAYPH2YAA/Mviu8BheTnX6Arln9y2iomFyICxQRo/kFCnH/wG68c4t/FBcFJWwAA=",
+  "exif": "Canon EOS 7D Mark II · 40mm · ƒ/4 · 1/60s · ISO 5000"
+ },
+ "architecture/aswan-10.jpg": {
+  "etag": "96a162c905e5cd9fd05d91f5f774d7e8",
+  "hash": "2ae2cd0072",
+  "width": 2400,
+  "height": 1600,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAACQAQCdASoQAAsAA4BaJagCdLoAA5gA/uPRJdmlxU8vAUVrGeD/3HYG68W/iguCkrYAAA==",
+  "exif": "Canon EOS 7D Mark II · 47mm · ƒ/4 · 1/200s · ISO 100"
+ },
+ "architecture/aswan-11.jpg": {
+  "etag": "b371bb25b373e7e4627f0bf72e399167",
+  "hash": "7e8cf8fd01",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAQBACdASoQABgAPu1iqk2ppaQiMAgBMB2JagCdACHfthUpAP/lBd7bAAD+0vuSpUtPgQEWtQpsjKdxf1rFrcNHlKMoy9l6ZCv0zoN+Rgo46SkB3+JkWPOgO30Ny4q7Gv1FOltXlsF31IUIj4EkEr2zCIq+PkFCYwIOH0OXeSqsgAAA",
+  "exif": "Canon EOS 7D Mark II · 32mm · ƒ/4 · 1/60s · ISO 200"
+ },
+ "architecture/barcelona-09.jpg": {
+  "etag": "677babbcf87ac3bdc162c54516366902",
+  "hash": "00a8695059",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAQBACdASoQABgAPu1iqU2ppaQiMAgBMB2JbACdMoADTqv5fb9gAs84UAD+wy9BcoGPY9xuru9Sn9vf8gpsumnvXOrK4AjbpiR4LN5mPqyAwX7HIvoKk/jis8LkE0ezpERyL6t3APW79cJZAlvTbKt4B7CnFsMNmacCx1DfQAA=",
+  "exif": "Canon EOS 7D Mark II · 24mm · ƒ/4 · 1/400s · ISO 100"
+ },
+ "architecture/barcelona-10.jpg": {
+  "etag": "43fe04989b63d9a78f3b12ea4b70ac1f",
+  "hash": "d4ac48fedf",
+  "width": 1497,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1497
+  ],
+  "blur": "data:image/webp;base64,UklGRuoAAABXRUJQVlA4IN4AAACwBACdASoQABoAPu1iqU2ppaOiMAgBMB2JZgCdMoAlsBgbvzwQ1JBvY9JoT7BQAPQG2yK9tsUfrCSDuMi25+AaFX5ApMcDAOxKJK4ddw9dUIUt4h1kGHxccn8/E6+s82PBfqFsQ4ujXmeCfD71MDKJ5Fv2zINkfQ3CHwJbWqP7fm2tWRq1N+Te6GzL60GJdE9jX/HnlR91fTKOH6cskGSyzEkXtII3U3LsOZUW9i+/pR/3WruCdhZ0wsUTT1YfBJ4g/tii3amqVekSg+Ild9POt+pnKSRDCMO7Q24BgAA=",
+  "exif": "Canon EOS 7D Mark II · 24mm · ƒ/4 · 1/40s · ISO 320"
+ },
+ "architecture/barcelona-11.jpg": {
+  "etag": "0bd90f63963e0fb5ebf1c4793f6d9586",
+  "hash": "4494b8176c",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABwAwCdASoQABgAPu1qrU8ppiQiMAgBMB2JaQAAJuMwesBdWIAA+Avml2XYSkeAvhaIMhWyu8ezpSnlJ+qIyddYiZPV7ibN+KpbBeTlXQglPeMmV006xfQtgDp7fbwlRdFqT9h5WgAAAA==",
+  "exif": "Canon EOS 7D Mark II · 24mm · ƒ/4 · 1/30s · ISO 100"
+ },
+ "architecture/barcelona-14.jpg": {
+  "etag": "10d6db763e6afff950d7c498b45eca29",
+  "hash": "66070ea928",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADwAwCdASoQABgAPu1orU2ppqSiMAgBMB2JYwCo9CHJqSAe4ovdyV+AAP7Dg5Ig66WOEjj/IXl+C0bHQqrcrzYWWY+CJNBKKf8Onr0uEfYawof/QkBJ70Xt4QuxpNI0E722uH2xXxNGehNDWora0Q0RBqpgAA==",
+  "exif": "Canon EOS 7D Mark II · 24mm · ƒ/4 · 1/1250s · ISO 100"
+ },
+ "architecture/barcelona-15.jpg": {
+  "etag": "a70f7bfac323d22cbb1de852098d9e07",
+  "hash": "1ce65b6753",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAQBACdASoQABgAPu1kqU4ppaOiMAgBMB2JZQABHupE1e0Y+3N/vSj3oAD++hO2kKqQbmxfjRpUMEbe+yblQS/iPf/HKAKuI38r/fwXrm+/Ju3HgK/BzqOEEcKD06/pd6BD7lv4fdVN9LqAJXSChAAA",
+  "exif": "Canon EOS 7D Mark II · 90mm · ƒ/4 · 1/1000s · ISO 100"
+ },
+ "architecture/barcelona-16.jpg": {
+  "etag": "56cb9191d1526fee9bcabb55bff98995",
+  "hash": "09385f2bd5",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAADwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JQBfnBCVgFlK+BM46XmhAAP7qoXtrTlSUmJFfXifudUkyX/HxEZzDPKSlZsEA5PwBj4vQoHqOSsJKSEjB25/2q05R9eZUZbTFcMRmshp6CxWqA4fzm+VNQOHheAWR2Sc/kiO5q4wHVE9mRrvTb4jT4/eZtpek2rPWyzT4e5cAAA==",
+  "exif": "Canon EOS 7D Mark II · 35mm · ƒ/4 · 1/160s · ISO 100"
+ },
+ "architecture/barcelona-17.jpg": {
+  "etag": "77704867359af9e33346cf724e192535",
+  "hash": "9cb396afc6",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZQBUFYVQPYYFI2bJNuqEAAD+6/j0aefAywLonWLOVvuel9vnx35AxCPpGTulr8PnnQ9m0vxRBA1y4kPATMp/OsP7av1H+rAN1oH6DLn0NfE7DUOg0FBAd4L2s+eriJXwDabjeaFQlZPZxsTPNoiFkgsLHRzLPrHIRELk+/UfhaBIwAA=",
+  "exif": "Canon EOS 7D Mark II · 35mm · ƒ/4 · 1/50s · ISO 2000"
+ },
+ "architecture/barcelona-19.jpg": {
+  "etag": "32bce0d10b41f4571aecabba5ed3f9e8",
+  "hash": "13a901841f",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZwAIEDyADN73dcnxMuXLtlMAAP47nFZ8HDJVkSrVbBrGZX8NE0B/+ECPaDq6GcHtygEwS3SFW7DWN7uQC4CJ4fkykT8wPRwWPWcdJJtDYmQnbjSHcIWMHw9I9hMquNi9N+w7GDgMeyKJeAAAAA==",
+  "exif": "Canon EOS 7D Mark II · 50mm · ƒ/4 · 1/60s · ISO 125"
+ },
+ "architecture/barcelona-20.jpg": {
+  "etag": "51854a1cb9b03eeea2d61475131f9a43",
+  "hash": "7c7403fe2b",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAAAwBACdASoQABgAPu1qrU8ppiQiMAgBMB2JZgC7MoADTtS3nSw+icDQ5AAA/u9Ju9ukQ6/6/Sl4dDgMU+kh0e7IzQ4hLovhjVFW5CBm0De8yGi+oMasctt9V2PPie371ggyiCokO5MPvA3o9a/zO+kZrhHu8gkSL7Tm9rYkiBKGNVdaokFEhAABGqA5DIp6AAA=",
+  "exif": "Canon EOS 7D Mark II · 35mm · ƒ/4 · 1/50s · ISO 12800"
  },
  "architecture/bath-01.jpg": {
   "etag": "bb86fd82cdb2409c19c75cf6f8eb5b72",
@@ -330,6 +819,604 @@
   "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAACwAwCdASoQABgAPu1kqU2ppaOiMAgBMB2JZwAAO8IJKwgVwuAw2AD8XbUan/HZU1MkDCKej327FrFAJOCqEIAtpEVsO7gcOJJQ0sTAQHGE9k22FvEOe5RjesobvE+wlN6aLN704jlS3H40wxsGvPjdjeIxvEZr+Q7wsG/e4ltIOopgh+g+MrmHkAA=",
   "exif": "Canon EOS 7D Mark II · 24mm · ƒ/4 · 1/200s · ISO 100"
  },
+ "architecture/berlin-01.jpg": {
+  "etag": "dec41e14683d213bb81ff58b498f982d",
+  "hash": "420a26fdb6",
+  "width": 1365,
+  "height": 2048,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1365
+  ],
+  "blur": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAADQBACdASoQABgAPu1iqU2ppaQiMAgBMB2JbACdMoMYJZAywACxPsVYKlLwAhp6YAD+Irhmy6Jzejf+B+VPpVfMn/9S5MWFnMHFNi2GgM04wUwUJHorDmq+Zr4y+dhPH4PIccRO67txPquUTQVY1UrnVu2HxC11T4Ip4fWlbU64yZczQmWuGtd+DDvx/gxNcGG4MO/H+DYJS3MN/JlQwAAA",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/7.1 · 1/250s · ISO 100"
+ },
+ "architecture/berlin-02.jpg": {
+  "etag": "8414eed2ddd5f4404cc747fd99153f69",
+  "hash": "908030d8f0",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAsAA4BaJYgCdAD2N5bc9WAA/pt0ivlp6oAFIVrtvMC1pbnsmDeV6udZ4g1ShWUHzeQ3OxKtkavKxFutmgnzGGM+XgH8AAA=",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/7.1 · 1/250s · ISO 100"
+ },
+ "architecture/berlin-03.jpg": {
+  "etag": "956d41241192ce24af7cc1143114d8c0",
+  "hash": "4033a13dbf",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAsAA4BaJQBOgB4JC61p6oAA/smFBobUAPuwFReCgERzBHHcQafAG5+Djqr9evxupLTI1AThVYqt+J5QMlNWMIOAgtbcAAA=",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/6.3 · 1/250s · ISO 100"
+ },
+ "architecture/berlin-05.jpg": {
+  "etag": "892637e65d99672c913d923036bf181e",
+  "hash": "ed1cf271b6",
+  "width": 1365,
+  "height": 2048,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1365
+  ],
+  "blur": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAADQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOgA2VbjzlRH3qFWQAA/tlZ95kJIRXejY++zC3L13GuHTMUQVgQQJsZ8htO3J0A3I++N/5UOCTuXtftu2Vg6eK6rf1XMJchaE9JpZhO9KtyNHt/ogrkhMUvTwf0ZWNEFjqTdZw+ycpKmyB01PEXsYtgBJ/gWNYrc6vEGzOGTXU/kXdzrzbDAnjNgAAA",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/5.6 · 1/160s · ISO 100"
+ },
+ "architecture/berlin-07.jpg": {
+  "etag": "812588c4ce70eb50aefd79f31ac5d334",
+  "hash": "ff1c778392",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoQAAsAA4BaJQBOgCHhBiF5OgAA/urYwV91mVCN7a7M3sfdVXpCTjgjFaDo3kf+VM0t6iUJMfjJNmyCYsB2E56fyYggeViAKT4eNVkAAAA=",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/8 · 1/320s · ISO 100"
+ },
+ "architecture/berlin-08.jpg": {
+  "etag": "9873f4dc4952d90b6ea3c45148415fcd",
+  "hash": "704b2c7c25",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAgCdASoQAAsAA4BaJZQCdADv1irwHcAAAP7v/KN6W/xGtM9caGGZg30acD9K0vA4yMHbDYnEhZGjTck5bFMX4RoV/AAA",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/6.3 · 1/200s · ISO 100"
+ },
+ "architecture/berlin-09.jpg": {
+  "etag": "7f1a1020009fb37a6995561cb0a0fc0c",
+  "hash": "2e1ca33fb0",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAsAA4BaJQBOgCG+LBGNDAAA/ugxTX18upj3gzTiBLBkspjFJflVqo2Huptcxb6RoC3RDQBOkOQRQhjKlPce+u1O/R4AAAA=",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/8 · 1/400s · ISO 100"
+ },
+ "architecture/berlin-10.jpg": {
+  "etag": "a50c5f84adad7bc6df4cb617394a0dae",
+  "hash": "77f72d1be4",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoQAAsAA4BaJQBOgBb4WVF0DAD+n0Hb5U0yhMVZe7qPbFIVP2sS2ijSdwiacLQ9p7zIOmEdttlprkYfLu9g0LHDwdqDfngAAAA=",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/8 · 1/320s · ISO 100"
+ },
+ "architecture/berlin-13.jpg": {
+  "etag": "26bd1a852305874fa3322e96d023cb9d",
+  "hash": "11d0530ab6",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoQAAsAA4BaJYgAAxZr6HV6PD8AAP7tltXqBS1U8x7WNLXB96Cbg3pTW8Zymyrqz48dbvchmIk9Z1pSwYCmguEjigAAAA==",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/8 · 1/320s · ISO 100"
+ },
+ "architecture/berlin-14.jpg": {
+  "etag": "44755366075fe8c6e21f4693406acd62",
+  "hash": "3c62628235",
+  "width": 1365,
+  "height": 2048,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1365
+  ],
+  "blur": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAADwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOmUI8DSQHurPrhXTgEuK5co7q9m8AA/ZkP+6k/3Ft+SN2u/OclszOWGumvSKt8oGLTaUgvbLDxZFzBvYai4cY/xJLyQnRbDcVOktL68uG9enUmV+eNVSeZSiU8vGPh+8oULFp6SIb/POhUYMuWdSGYf9R0OCwVX/xodjYvBGLkYkAAAA==",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/1.6 · 1/40s · ISO 400"
+ },
+ "architecture/berlin-15.jpg": {
+  "etag": "29b6eb9df58e6099bd5b657a01df8401",
+  "hash": "a7c7adf18f",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAwAgCdASoQAAsAA4BaJYgCdADiaHq/XTlUgAD+qrQl9n76h/RHQE/QbN1jf6WrbQixsbg7knxBGwwidXKvV5XAAAA=",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/1.4 · 1/40s · ISO 400"
+ },
+ "architecture/berlin-20.jpg": {
+  "etag": "7086bd4528106487de7b323aebcdd85b",
+  "hash": "60a7ededbd",
+  "width": 1365,
+  "height": 2048,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1365
+  ],
+  "blur": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBWAA9KZtYAi9W763OQnRIAA+XC6XjF+eKntSuqOMiRZth2jfIKLUNfzEXyeX9Sk4U1w+YWPQdme+m1CQltuuN17q54sgQlHcs6H2TOHHbKEMnSZvZrudkYJFObV9DTlAkl8pMQAAA==",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/4 · 1/100s · ISO 100"
+ },
+ "architecture/berlin-21.jpg": {
+  "etag": "679d86eb8d794aaaaab1ee60cbc6af3a",
+  "hash": "b41a29bcee",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoQAAsAA4BaJQBOgCE6g6pvsAAA/tUV+x4nDJungYWCdG5hchA92MY1UV4BFsFANjf/KgVu5IN1xg+sCIBRL3F5flR3G2EMXsB/Pwiovu6FwAAA",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/3.2 · 1/50s · ISO 100"
+ },
+ "architecture/berlin-22.jpg": {
+  "etag": "bdfcf2ff2484a0f1e93f2d62c4acd427",
+  "hash": "fc60de47d7",
+  "width": 1365,
+  "height": 2048,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1365
+  ],
+  "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQBACdASoQABgAPu1kqU2ppaOiMAgBMB2JYwDCgCHZ4wQShpYOshshBAD+uSq4suHmgoU0WJLiiYCXm4/2KjjouNbX3daEvNSuR8NzwxFwe7ouG01ThJlyd3rv8Qq6azvJRm/PBDCw8fZsseOWbulUkebnYgazpSwE8AAA",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/3.5 · 1/60s · ISO 100"
+ },
+ "architecture/berlin-23.jpg": {
+  "etag": "467e4c79ada88d85eb03de41244c61e8",
+  "hash": "a5a4f3449c",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAsAA4BaJQBOgCHhPqWoEGlgAP7hkiJBCYEc0til7BY6U8cQFwp1Gt7AdDUv8keoT8pJjWSBG3stqmP/rwM+JsiCWs5yePoYLc0fgAA=",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/8 · 1/400s · ISO 100"
+ },
+ "architecture/berlin-24.jpg": {
+  "etag": "ce6c7cbc0e262599099218e531352311",
+  "hash": "889d2e6a80",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoQAAsAA4BaJZQAAqH6GJ7X3iAA/vIJE9SRik/5sfQzJmLk1QUxaIFoe7XVgSSrqDPSfJunl/kAAA==",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/8 · 1/400s · ISO 100"
+ },
+ "architecture/berlin-26.jpg": {
+  "etag": "e8340dc93542031158bf9837887fb006",
+  "hash": "182279e116",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQAgCdASoQAAsAA4BaJagC7AEU/WrOwftgAP6cKYNNE/gDac+0wDAec5IOzeHQQB0xhM4gSXZGAWUHU1tj10N25HJow0PAPKBUsZ8hYv+rbMPKCFWBObSd6P+N42zmHAAAAA==",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/7.1 · 1/250s · ISO 100"
+ },
+ "architecture/berlin-27.jpg": {
+  "etag": "c0bbb31c7953be4897ee2939bb8b79c2",
+  "hash": "6675520789",
+  "width": 1365,
+  "height": 2048,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1365
+  ],
+  "blur": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZgCdMoR4PoACAME9wVrncFdHBlAA/saq/ONj/0srC4Vk8ihRNrlpQJ1BMDX6ddPWCJi5esdYyAHntukVkBDLIYax3IX6fzCV77JtaiFIdauvxqk+pZnBRocQJguguv5Qs1O3R9RgQnXEq2sTLJAA",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/8 · 1/400s · ISO 100"
+ },
+ "architecture/cairo-01.jpg": {
+  "etag": "2f10a48a0409de232ed9e6c9d4683313",
+  "hash": "3e80d2f26f",
+  "width": 2400,
+  "height": 1600,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAwAgCdASoQAAsAA4BaJZACdH8AFXHJA1vgwAD+W3I4emEh4W4Laxfi+69qTtPYfLe73AnGyJWf3O9P/f4b3EWEmlLAAA==",
+  "exif": "Canon EOS 7D Mark II · 24mm · ƒ/4 · 1/5000s · ISO 100"
+ },
+ "architecture/cairo-02.jpg": {
+  "etag": "be0cfed87b74e65479207d9a72112b50",
+  "hash": "e08b579630",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAABwBACdASoQABgAPu1qrU8ppiQiMAgBMB2JZACdMoMYAEoyxUsccQNeZMsQAADLJgoJLNf4/1D8167A4bcKuQsaK3QoP+RmrouFkkA/Za9/aI3cfuEzz5+2koj/LEC1au519bROR2AiyLmSGgBcL+tr57eTLnS4I+WuljOUMxn2ySEo8jPMqX/YcAA=",
+  "exif": "Canon EOS 7D Mark II · 28mm · ƒ/4 · 1/5000s · ISO 100"
+ },
+ "architecture/cairo-04.jpg": {
+  "etag": "742026c975e4937c04667aa86c796406",
+  "hash": "f541ffd91a",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAABwBACdASoQABgAPu1kqU2ppaQiMAgBMB2JZACdMoR3ACnbuhrAhkLftX62AAD+WTPsiQsr+7XIEpVMfl6EeY1TDnJkP25hvBOdVVH5UoqRacrvnMgbKUeJa8Ety7kV25VBvfz8qbDW30LryEkYfxLjGhezLSVgJMgEzhNyoP7zex8AAAA=",
+  "exif": "Canon EOS 7D Mark II · 45mm · ƒ/4 · 1/5000s · ISO 100"
+ },
+ "architecture/cairo-08.jpg": {
+  "etag": "2f1efd83d4684c4712fc6d3ac192e0bf",
+  "hash": "2524d015fe",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAACQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JaACdAB4vkO/ieJIAAPoOM7S51gq+W8IXYYxn57KooNedL42nkdvt2X1bJ5m7SDyzzKo74lzpj8KUtZ7bpdy3sWzjS5G8qV1hRoQKPUuvKz23zlW9JFSzDaqCFEyAAAA=",
+  "exif": "Canon EOS 7D Mark II · 32mm · ƒ/4 · 1/5000s · ISO 100"
+ },
+ "architecture/cairo-09.jpg": {
+  "etag": "da7642e3e2aa41eb9a5534a556eaa34b",
+  "hash": "22e1ea04bf",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADwAwCdASoQABgAPu1mqk4ppaOiMAgBMB2JagCw7CHvohbBgs4jaWloAP7ZO3MZosRIJeuyd8TbCZztWvVWVlAMlxSOTzkI6p2rU/nffoEaRprCQB1KXn5mxZ/zakNgHZag5M0tuasYAAAA",
+  "exif": "Canon EOS 7D Mark II · 24mm · ƒ/4 · 1/6400s · ISO 100"
+ },
+ "architecture/cairo-10.jpg": {
+  "etag": "b68a2dc42ac5b94c09258a335790d102",
+  "hash": "2ab08fa69b",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADQAwCdASoQABgAPu1Ct1apoqakGAEwHYlkALDsZ9J98AIlVDrqh0AA/sVtAPFESfPFw2Y5GKXj/bfEp7zEShmRWi2GOLfbxmtCl9MC6f8XddFVRfQrYzsDj3AY4Rye8wiDL2/iQ6d1YBHwAAA=",
+  "exif": "Canon EOS 7D Mark II · 35mm · ƒ/4 · 1/4000s · ISO 100"
+ },
+ "architecture/cairo-11.jpg": {
+  "etag": "89e5ac08a3f95e2de6b52e62e7c7c165",
+  "hash": "00e5cc24af",
+  "width": 2400,
+  "height": 1600,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoQAAsAA4BaJbACdAEf1h6lcXhAAP7y15nyaYXqNk8shi6RP3KtrMLCiDZqpXG/eeZPHAIGYELJm5m1vO61YZhrUpAAAA==",
+  "exif": "Canon EOS 7D Mark II · 40mm · ƒ/4 · 1/6400s · ISO 100"
+ },
+ "architecture/cairo-12.jpg": {
+  "etag": "fea2ec4b05a28679888f32219e7ed2c1",
+  "hash": "618819b069",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JZgCdACHXSzmpv1HQGagA/uP67zL+RlvGPy59n+pLiK93Y+R1+Gr1nDvbU1V6XbvW23BDw6FsQGpNLT59gbjW6lYhVjwg+mUCzjkKi25G0H0cAAA=",
+  "exif": "Canon EOS 7D Mark II · 24mm · ƒ/4 · 1/6400s · ISO 100"
+ },
+ "architecture/cairo-13.jpg": {
+  "etag": "24506b96d2ccdda8e8ade478979194b6",
+  "hash": "c084ad3f1d",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdMoADThYZrLdDppUmAgAA/ruaShnKmdRS7QiVoD+KGvedF2vM/nC72SfqGnDnBVQWiZV6oOm+oQDZRw2wfVIPH9BJgAA=",
+  "exif": "Canon EOS 7D Mark II · 45mm · ƒ/4 · 1/2500s · ISO 100"
+ },
+ "architecture/cairo-14.jpg": {
+  "etag": "4bfe71be4d0a088c617ada2571e9f2f5",
+  "hash": "50bdecc7e8",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABwAwCdASoQABgAPu1iqU2ppaQiMAgBMB2JQBWABA+q7/G8oVgA/o0xEuEuEWbei2FSgjOmuTo+noqP4hpnwzOBhEH0bvLKAT2qyRxWs9TPZA8vD15TkD2fFk7JDUwXVV3VoyOl85zZtRUNsLozOCjf+rKMBsAA",
+  "exif": "Canon EOS 7D Mark II · 24mm · ƒ/4 · 1/40s · ISO 640"
+ },
+ "architecture/cairo-15.jpg": {
+  "etag": "20b8f4a1def6144f88f7fc9cb8780663",
+  "hash": "9a1ab53c92",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADQAwCdASoQABgAPu1iqU2ppaQiMAgBMB2JQBOgAz2NI+dvd9Tz6wAA/tQ0pL+EYc5t9lL+IA536msiDF1tir962WiTtk+RVPBqsVtMhu5Wa3V0u0DwCLGyWcgssjChXzqeNFXh77ExMcuXR/TWlgAA",
+  "exif": "Canon EOS 7D Mark II · 24mm · ƒ/4 · 1/40s · ISO 640"
+ },
+ "architecture/cairo-16.jpg": {
+  "etag": "457b861b2eeef642c033200375abb171",
+  "hash": "2b9d936482",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACQAwCdASoQABgAPu1iqU2ppaQiMAgBMB2JYgAAW+q6f6GFx6nAAP7nFTCOHBkBKGM8lNS3nlz3/zMNv5BGb0+qGc//5zGaO/SjjUwU5I/7AAAA",
+  "exif": "Canon EOS 7D Mark II · 75mm · ƒ/4 · 1/500s · ISO 100"
+ },
+ "architecture/cairo-17.jpg": {
+  "etag": "3a7336b77001ae1c314f28c3221f4e9c",
+  "hash": "093757e42b",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZACdAywBzZafP0B+8qEFk+FQ+kQA+6MYdLkpEmNEp3d/Y2FBDQOd1GYq5JQpM8YN14lgWSMfE4IOH6nYMth3HzYq2OCCREK/DstdBGs5ld4NWG74MGty4zdehi1Nci4jr0VFhfinWk6boK1TmKnZn9GKGXd6y+K2Sz8n23sBKOQuEu78rowACWyEsi0AAAA=",
+  "exif": "Canon EOS 7D Mark II · 47mm · ƒ/4 · 1/80s · ISO 1000"
+ },
+ "architecture/cairo-18.jpg": {
+  "etag": "d42706941bcd7c83d2a3e2dde8b558d0",
+  "hash": "e4c031112d",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAACwAwCdASoQABgAPu1kqU2ppaQiMAgBMB2JQBWADAiiKbpjokJ6MAD+9OLH9O03b+b+71u6174OuGqayDBgHaPKPtSLrAf4znUHTlna2iHHjvlKRHdpt9HhUPmu1rV0odG8JDNz+YeyUehgmY6zNFc3sET15P9i+0EopJIdhsUHuAAA",
+  "exif": "Canon EOS 7D Mark II · 58mm · ƒ/4 · 1/2000s · ISO 100"
+ },
+ "architecture/cairo-22.jpg": {
+  "etag": "a52d9bbcef541b3a07c358140c01c7ef",
+  "hash": "db3e1e26ef",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JaACdMoACdb9080jZyOrm4SK5KAD8LtfhqOeWXhZRKlvzXqLOm4h6EUv7RsC9eN1nUyzyF9Fw2o3Hlqmtv3fTlFFmXoxak04WUG7YUrzKrazPucfqnvpGEznswOeDpExAnqUQzX+GXvmUE38QyBnbIBuLfa4xAkiDzsti8Tk98b8gAAA=",
+  "exif": "Canon EOS 7D Mark II · 24mm · ƒ/4 · 1/40s · ISO 640"
+ },
+ "architecture/cairo-23.jpg": {
+  "etag": "b556db6b2eaaf099f97eb1f54fe499b1",
+  "hash": "3111bcb778",
+  "width": 1562,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1562
+  ],
+  "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADwAwCdASoQABkAPu1iqU2ppaQiMAgBMB2JQBYdhD1HcF9p1NjgwejAAMyfmUsY+CAa1GH8lTupF4efq7zIOsXUQPZMBiH8OqcJgrJE3L1oshdj3AsXOKwU6wjNyoVechnAFmSP4mxp4yrV4G17Q7hv/mnLLjLdQF+H+sci56xvhyUjHePFloMAAAA=",
+  "exif": "Canon EOS 7D Mark II · 24mm · ƒ/4 · 1/30s · ISO 5000"
+ },
+ "architecture/cairo-24.jpg": {
+  "etag": "742d029d63d17283f67610d5902f6100",
+  "hash": "e07db430cb",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAABQBACdASoQABgAPu1iqU2ppaQiMAgBMB2JbACdMoAC6KA4BrwhvxXVpBMAAPpgxjWJKv86i4K9NJa+7QFsH/FjlvL4y/0Mwj93CII3B8r9qepzXuUtjd6MfNtSKDRhqvlIC70QoB4NMUpjG/gv1kp7pc4dEEG6Vry23bM6qxo5aod1btNd7jCoc60RI83hcO+l1QAA",
+  "exif": "Canon EOS 7D Mark II · 24mm · ƒ/4 · 1/1250s · ISO 100"
+ },
+ "architecture/cairo-25.jpg": {
+  "etag": "c390643b3a5469eda54b058e7ff96e69",
+  "hash": "013ec9985b",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAADQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JZgCw7BhtfdosWGC+V8AA/swynrqGgrGjj+dAjuIf2zvx8zmn1UqE78t/TbX6p2gZWqMI3wRf7W4SnmxKqv2/Je5w8BvG/zddDbj8yYduIkk7Zm+wGV4qysLZgxfciPLFujZa7/qdIwD38zNdx7szvbY6qh3drVt0Y2vDDxm2dzrIqJYv80AA",
+  "exif": "Canon EOS 7D Mark II · 24mm · ƒ/4 · 1/40s · ISO 2000"
+ },
+ "architecture/cairo-26.jpg": {
+  "etag": "962bd632aba7214a36c1627701ff3ff6",
+  "hash": "d4dd57cf84",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JagCdOUE6UITMQLgcy442HNDBmAD2kOBu0qgOtfn+TinZdJVLo9A1p5ergljUqC4nGXAZmAElrK1ICDh0OD4FQDIUu+eFXaI1NK19lBMsEpPqAD2v+UC9U/WWDNpQLWtfQszT00iTi3ygE+Arjn0C8L5yisui0W82vxcYFz1DLWLwnfxN7DF9BkAAAA==",
+  "exif": "Canon EOS 7D Mark II · 24mm · ƒ/4 · 1/40s · ISO 2000"
+ },
+ "architecture/cairo-33.jpg": {
+  "etag": "94100ccf78960e993e606a47ebce6cf0",
+  "hash": "9259302ad7",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAABQBACdASoQABgAPu1kqk4ppaQiMAgBMB2JZgCdMoADSvX1blclTKVw4rUIAP1T+s7yBKZAePAehyR/l7UqCeH47bAGdkMw5Me/XZ4+VV9QQ2nmht0z0ua/FGGlGVSD2lTkAiyt2MRTfCiPg+7n5NhyigFsUfqt2qQ55nb9haFc6dWhoEBLnKug9ydOEKb2bGU8G6ywrQJUnctgAAA=",
+  "exif": "Canon EOS 7D Mark II · 98mm · ƒ/4 · 1/200s · ISO 100"
+ },
  "architecture/cambridge-02.jpg": {
   "etag": "70b189e1a007037335238690560a07aa",
   "hash": "a663cd65a0",
@@ -393,6 +1480,51 @@
   ],
   "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZAC7ACFl4i/4S53TWxh03aAA/sc/nG3eOwhkNamjZJnIC4xZ8hY1kmfT5aiIAGBJqORvoVgANxbyuiN92x8ayMs5vNWKp8w51j2lux8DYkgX+7oCBSHlzN3oWVoSd8AYFIJAbdY2UAAA",
   "exif": "FUJIFILM X-E1 · 21mm · ƒ/6.4 · 1/420s · ISO 200"
+ },
+ "architecture/casablanca-01.jpg": {
+  "etag": "404fd6cc80edf61cfd145c28f302c5a4",
+  "hash": "97c4f1fd3d",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABwBACdASoQABgAPu1yrU+pp6QiMAgBMB2JQBOmUAS2iUdKD7qb539w9NsPAAD+9NalEaTjfxv/BYU+/mMyQFgsuAOVOlpxNix+hhx3Knmwthx8WsTBmVqYRkHyoADr1zlXU0zvu7MHYrTr2fFqsZgrvjYdN8CSvu160zflRgBTzBB8/ztJLZmXhljdtCFvsPvCDiRxMgAAAA==",
+  "exif": "Canon EOS 7D Mark II · 35mm · ƒ/4 · 1/320s · ISO 100"
+ },
+ "architecture/casablanca-02.jpg": {
+  "etag": "68cc7e9ef995c72e426b8fef7efaf2f6",
+  "hash": "511a1386bb",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JaQAD5XItOrjrNl+oNNU7erfx2gAA/XdxwHOD3uhOCV7ny/mJhtUbGleSgybHMVGWAKJrNLhyP+l1AutCiAlfkemOyph9exhY6Tmh5a/qEdcpjczJE9WbAaMZlLkmYZymD/RQj1YBzYR3u1jwmyXqE3eXv+zcp8/w0Ogj5etM6RAOVv62+AAA",
+  "exif": "Canon EOS 7D Mark II · 58mm · ƒ/4 · 1/320s · ISO 100"
+ },
+ "architecture/casablanca-04.jpg": {
+  "etag": "acc74f1030ca3961ce72924b80788737",
+  "hash": "2e87f1b018",
+  "width": 1599,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1599
+  ],
+  "blur": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAADwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JZACdACEbre4uwr5f+27wAP7noKk4tH8R6M+Bqnil01pkndXq14jqDnxEyed9Rvwc8hQc5/L6FcsziRx0FdzMT5HAPlZzH5s2NH/qkPhcDNcQX+6yXmFnZPMiHaCGgbet4pxSjg5mcsuJjT8BGRNe+ATqG4llAAA=",
+  "exif": "Canon EOS 7D Mark II · 28mm · ƒ/4 · 1/200s · ISO 100"
  },
  "architecture/cork-02.jpg": {
   "etag": "85b36fb86bc79d5921848ac73f3ff460",
@@ -470,6 +1602,181 @@
   ],
   "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZQC7ACHgcCGwyyLswdS/eUAA/vKfRno4sbGMeTHcSDonYNWHstiVjfCIoO4xmBcyLQRcYPMjAhc3o5lsCFRrYG+4NPM1tMVi7W/VCvl0OgSYRO1PKQnVXErJHGnC48ZfnVZsYh6jAAAA",
   "exif": "Canon EOS 7D Mark II · 32mm · ƒ/4 · 1/60s · ISO 4000"
+ },
+ "architecture/dresden-01.jpg": {
+  "etag": "c0da551192d4068542aefb04b661688f",
+  "hash": "8691118827",
+  "width": 1365,
+  "height": 2048,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1365
+  ],
+  "blur": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAADwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JQBOgA4RvW2qMBSEF22QAAP7XbOUj+JJyGTmLw4xFSM62FfcXsYU3ErDmAvdL25bVgtnovPMqrSzX7HrmSTnZM/sxn93vHoyRf4wImVD6qH2UxDcBsEfwnvlLXzsYPmYQ2nzJKebEZDc2YP/rdiMxlRmfeBXvsxyKRRDe/MAqQAAA",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/7.1 · 1/250s · ISO 100"
+ },
+ "architecture/dresden-02.jpg": {
+  "etag": "03095a52edd95581319a293f726e8fa4",
+  "hash": "a6cd5c114e",
+  "width": 1365,
+  "height": 2048,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1365
+  ],
+  "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQBACdASoQABgAPu1iqU2ppaQiMAgBMB2JZQDA3B4bI+4JLtSOoc8hyAD+4TxEs2fCT2p24NhHb+8+UUJdotBZ4JFRblIC1U0xAc5rx0uDo7Gt0Gwx4/6r2Jv71O73hp0QjcmL+dGiCueK60k6dLQxEjKAAA==",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/8 · 1/400s · ISO 100"
+ },
+ "architecture/dresden-05.jpg": {
+  "etag": "f99aa978bf430afe31196880a75b34f9",
+  "hash": "7834dcfe5b",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAABQAgCdASoQAAsAA4BaJYwC7AED/6dQJALuaQAA/t/5KbljHlmjJy8RkiOj3LI2bhmHLIoQOX8PfU8VEdz48uMVegGebnNsG4om56ds01KrMIrXkNKPpfQA",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/7.1 · 1/250s · ISO 100"
+ },
+ "architecture/dresden-06.jpg": {
+  "etag": "92cb83652923902ec698d311da1eafed",
+  "hash": "2d66b6b486",
+  "width": 1365,
+  "height": 2048,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1365
+  ],
+  "blur": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAADQAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JZACdL0iBHlBM1/nwKgAA96DAuGhs6eUJ63e4wRrdd8iP3MFsfee/Wof1Df991/iTdv8quakmk+zF/9WQd0C5l3xTdAtXlzbwmmBk/+DzmaKyRblsvvtU5gmC6kSrGPaQnxkFdcOh/u+rx5j+9KMVbgAAAA==",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/8 · 1/320s · ISO 100"
+ },
+ "architecture/dresden-07.jpg": {
+  "etag": "60e33eedac117e582fa2e6688369c313",
+  "hash": "f1252f295c",
+  "width": 1365,
+  "height": 2048,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1365
+  ],
+  "blur": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAQBACdASoQABgAPu1kqU4ppaOiMAgBMB2JbACdAFugBzAaBkZQzmzgAAD6ZulJlnQQIa6BxtFR0Gv5aITVH7olTU0PGVbXkHHl5sRvI4R8XphNfWP5auhFvw6G3f+SXfhzTCIvzbyNf9y4RS2tHhF973QQ0Nf0eeQhV+Pr9DUPBNw2xmPtNTRLuyAAAA==",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/6.3 · 1/200s · ISO 100"
+ },
+ "architecture/dresden-09.jpg": {
+  "etag": "0f883de2b5d532ae0d9183dcc61fd084",
+  "hash": "3d35ddcdca",
+  "width": 1365,
+  "height": 2048,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1365
+  ],
+  "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQBACdASoQABgAPu1oqk6ppiQiMAgBMB2JaACdACB8BfcsLwxspjn8QADKkcAe39lpOdhQpJdsEfbpNwpgDO0G1K2a9YZIi/ZreWukf12G5WfEWJfuI1KUku5K51DbtNPEL6yeimdYEVUwwSVf5RFqVwAAAA==",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/6.3 · 1/200s · ISO 100"
+ },
+ "architecture/dresden-11.jpg": {
+  "etag": "0886e2a32b9ab45fd36b7394836ed1d5",
+  "hash": "242da0ef2c",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAQCdASoQAAsAA4BaJbACdAD6boVrkIAA/KWr4GyR0WyemiM99w40Abpu3ckYloV3Wd5WS6Cm73mEAZtM1irsHL+GKwd8I0b/7kuvFOs8yksNIBWJr6nDI+3ypwOFeogAAA==",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/5 · 1/125s · ISO 100"
+ },
+ "architecture/dresden-14.jpg": {
+  "etag": "437fa2bbbeedbf93d2209b44859c67cd",
+  "hash": "befe7dac51",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoQAAsAA4BaJQBOgCKUW9oGTIAA/vCbV8rPNuHTeI6jYQoOoxsYLXEqSWRETLUFhuPoVLNx7AZuAwjEV6T+q13gNolMpIpUHMkFHThUFVdSQAAA",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/7.1 · 1/320s · ISO 100"
+ },
+ "architecture/dresden-15.jpg": {
+  "etag": "e02658f1135a27ccf608777aac64b238",
+  "hash": "1e45a9a238",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAQCdASoQAAsAA4BaJQBOgCLA9sDAbEAA/sWsvrdRlYWpMWGbQrBNVFAc2z0ql/nSUcC2h9vqc2itg8embHcswuJmFL/Oomm8DQqAB94w2V+NFQ4Bn3OKF3IAAA==",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/7.1 · 1/250s · ISO 100"
+ },
+ "architecture/dresden-16.jpg": {
+  "etag": "ee70cd85c7cb359e8bcb0a9fd9ab8146",
+  "hash": "30d25a6904",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoQAAsAA4BaJZACdGuAAszx0SuAAP7dtqwrVSPgFy0ERX8mP6WG1KZyJtCDudlJAr0xGAf72z5N+A0IQHHAJAw05gCgAA==",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/1.4 · 1/40s · ISO 250"
+ },
+ "architecture/dresden-17.jpg": {
+  "etag": "67ddb566af4f0418454b39975fee762e",
+  "hash": "3acaeeabb4",
+  "width": 1365,
+  "height": 2048,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1365
+  ],
+  "blur": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAAAwBQCdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdMoMYNdX/5iHADra1zRtQDIai7hYRAAD+8M67BKiUzbkUtjB5DrVQXBuKxPOnqixIa98dfX1nHe6R0dN5m+pSDIvxRJ8YqAF//pLvjN/40sMLfCHOLpoMb7e26O6bfF2p9Abjes+p1V8OMUid4IPTb5Z+xTvoZ5b3N1vL9DJY0nIXmZbaP7wdiTRX7gA=",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/1.6 · 1/40s · ISO 3200"
  },
  "architecture/dublin-01.jpg": {
   "etag": "b1d8465e3b87f77da2a90387ee8293dc",
@@ -630,6 +1937,80 @@
   ],
   "blur": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAQBACdASoQABgAPu1Ct1apoqakGAEwHYlsAJ0yhHcAG4H60Fx0AF6MAAD9FIlDQe3fGGa19AwkdzZ4g66DAcoc8cgaJmAREbNXJts5IoOmeeh1v+5Om3c4nPu0SR2jwwaS5v1yu0nHudkvGPATo/Rbo7MYBgEJEnW0x/mlAAA=",
   "exif": "Canon EOS 7D Mark II · 50mm · ƒ/5 · 1/1600s · ISO 100"
+ },
+ "architecture/fez-02.jpg": {
+  "etag": "3f7c1ff7c476a2de9a808209cefd0e08",
+  "hash": "8d5f96626d",
+  "width": 1485,
+  "height": 2228,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1485
+  ],
+  "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAADwAwCdASoQABgAPu1Ct1apoqakGAEwHYlsAJ0yhHA3oABMTrHP4YWQAP5xe7fXEzsXo0seOlLaw22/KFxn34534zvKDKftWwwjG62mm0G1tiT/kl0EYirTdiba9EFcVe+k4owwuphJnyLCR1E73Gewr3fX2abaifTSM+AA"
+ },
+ "architecture/fez-05.jpg": {
+  "etag": "9038951103b0660c4ae4f5d3d7f35083",
+  "hash": "ad54d10437",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBWAMWRdu62k4eJIXIjnfginAAD+0pQT9qtXx+p9otU6+nV9j0eZY3X+L+ziE4awHIQS4U2LVVY8icfXJ029n+kfm/SXNFUse680ASqUEjYWimFwdhKwpXctGEkfPJcbVHn5eqRMWIHpziRnEn/S6n/G4X2P/n1eRbalfBcJRhcWAWl5W8SdU9KqQZSBuFA4GXg4AAA=",
+  "exif": "Canon EOS 7D Mark II · 28mm · ƒ/4 · 1/40s · ISO 500"
+ },
+ "architecture/fez-10.jpg": {
+  "etag": "0b474e871c8e2b38aa82d94f2f56383f",
+  "hash": "1084ae7f8b",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAQBACdASoQABgALrV2u12jqampiYC0S2AE6ZQjuAKjdVw1txODkyjbAAD+EB/Bx7lU2RHfvSyZdP3gdD5WXzmUa65AyXupcj/x/43hadxpAJDWBE8FN/+Qal4DX44G2ER7/qRa7O4o91+l8FjdkOv4lXzd90TeZua3THmrhMbu1j8SBRrVUgAAAAA=",
+  "exif": "Canon EOS 7D Mark II · 47mm · ƒ/4 · 1/1600s · ISO 100"
+ },
+ "architecture/fez-13.jpg": {
+  "etag": "15b2c1a7f38b940f92febacaa7526b1b",
+  "hash": "b1b2132fc0",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAACwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZgCdMoS6CeZgOO2awy0zA8abHTjwAP70Ko6v5TIzkx5fJ6YySOToquXB6HSW1H2z2vBH/1+LM6byGE8xRyVG3T+tzA8+C8qCl6kr7ndtibVokKox6yB/ps06Dlx4g/zlm6M2w3+sChlVmWuuzDKPTsEj0ZRJSokuqoka+2/tAAAA",
+  "exif": "Canon EOS 7D Mark II · 35mm · ƒ/4 · 1/1250s · ISO 100"
+ },
+ "architecture/fez-16.jpg": {
+  "etag": "8ab9987490dcf4db6551f339c57cf2c2",
+  "hash": "56ab3577cb",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAAAQBACdASoQABgAPu1iqU2ppaQiMAgBMB2JbACdMoAC5mNZCL5JxxL2AAD54aPfOg9Xtuds0A2cRk0ezQGKWmgFC3ecX033i1oSPzaz+J2ktnsAjLz3c8IunxdcCLD74f1noj115IOJRg/N1mVR85lI1A6Q+Y2AvRUbOB/eKNV+BATcOEC0UY8F1cuv3HXb02C8sQIzVgQHAAAA",
+  "exif": "Canon EOS 7D Mark II · 40mm · ƒ/4 · 1/2000s · ISO 100"
  },
  "architecture/flam-03.jpg": {
   "etag": "07cf6b956f12832c5f97577e4e7d45ea",
@@ -1305,6 +2686,96 @@
   "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JagCdACICF85ytykxcmoacAD+W6QiQdlH2WIxsaSgPtEb21jb+zzOvmbynPQbPzbVBxbgpeF/24rqi8fn/YVtZJqWqjcACVqJq6rR/sfDnH3+njwaRaoAAAA=",
   "exif": "Canon EOS 7D Mark II · 47mm · ƒ/4 · 1/500s · ISO 100"
  },
+ "nature/alexandria-04.jpg": {
+  "etag": "1515439512fadc3413b92d99886d0c4c",
+  "hash": "37cc61048b",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwBACdASoQABgAPu1iqk2ppaQiMAgBMB2JagCdMoMYAEIY1x20TK1/9WAAyq4WgIutZG/Y/pbmE9SqE+Py5D4n3H0ZmDOVzVj/hASoI/OfJh0RE3Cr0GMAqK5ODq3aH+VehNUuwAA=",
+  "exif": "Canon EOS 7D Mark II · 24mm · ƒ/4 · 1/500s · ISO 100"
+ },
+ "nature/aswan-03.jpg": {
+  "etag": "53e5a5b510a4b4b9b74ab0b521ed86aa",
+  "hash": "bd37a64822",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAACwAwCdASoQABgAPu1iqk4ppaQiMAgBMB2JQBYdhEDWJBzDf7PFKAD+rkuvbbC81x4q97diC41UjG8I3tidmDZLjjttkE8mT1Fcl9OnDCRzOjB8If9tbWU3XaiQ9AcRRXfZrpOeBHffJ+Kuj0/WeuEFQgAAAA==",
+  "exif": "Canon EOS 7D Mark II · 67mm · ƒ/4 · 1/1000s · ISO 100"
+ },
+ "nature/barcelona-02.jpg": {
+  "etag": "1b112aa567c9ce4d19f9c47f57d83d2e",
+  "hash": "68c9841a42",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZACdLwAB0SnOzKByguX0AAD+5AIIg+1CeMCdynhvtteuJsb6P9+0e02zoK7dZ1JcoVfytzwbpfSlDlEyAh33zBQABOkR/e44UJAA",
+  "exif": "Canon EOS 7D Mark II · 32mm · ƒ/4 · 1/2000s · ISO 100"
+ },
+ "nature/barcelona-03.jpg": {
+  "etag": "adc518c82dd6e72fc51f60e9d8cfa7f0",
+  "hash": "2f40bac464",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAACwAwCdASoQABgAPu1orU2ppqSiMAgBMB2JYwABHwabFWW8d8IvQAD+7U+bR2ffsbaed0dZ5D9OY48uYIfxxmXkRnSw09kczIqwy98x98nsOm33ZVesGXkzs6TeJhtqXMNsbRvycf9cSKcrJmEQAA==",
+  "exif": "Canon EOS 7D Mark II · 82mm · ƒ/4 · 1/3200s · ISO 100"
+ },
+ "nature/barcelona-04.jpg": {
+  "etag": "f90e9f0dd15020e9072b7b1581ff3d72",
+  "hash": "66e5571630",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JagCdMoRgAAwizwMfY17JgbR50AD+sPyZViEkTaL/Lmz9fb7Pvt747OSIhizlZxbfdT9O5PFBqKSkXUTsNdL4oQX6k5f/DwAAAA==",
+  "exif": "Canon EOS 7D Mark II · 50mm · ƒ/4 · 1/1000s · ISO 100"
+ },
+ "nature/barcelona-05.jpg": {
+  "etag": "89e083796304c9f5ab72dd2b80f8517c",
+  "hash": "0877d39509",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAADQAwCdASoQABgAPu1iqU2ppaQiMAgBMB2JZV/2U0CtoJQ7iMxMusAA/tvuTDU/dfswJwiGyrFLeAzS6mrdvvIw0jh4h32RQYf3pDZv7sjF9CumHZFnL+dlCjHDvB8iiBWxHZEyaUJpSqXcMnuAizhr0UE4FaRs8/c/ZRCoglAAAA==",
+  "exif": "Canon EOS 7D Mark II · 70mm · ƒ/4 · 1/2000s · ISO 100"
+ },
  "nature/bergen-11.jpg": {
   "etag": "63a48b62163ac455c0194563a10a8957",
   "hash": "50e18a8f62",
@@ -1605,6 +3076,36 @@
   "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoQAAsAA4BaJZQCdAEf/kkD+4AA/tUWppucuiSJ1kMPsFzkwos57pIEmAB7l3R7YDlyjDrIAv55hqedc5IIZvGIAAA=",
   "exif": "Canon EOS 7D Mark II · 24mm · ƒ/4.5 · 1/8000s · ISO 100"
  },
+ "nature/cairo-31.jpg": {
+  "etag": "b44c8eb93f9b41be493a28f26861e256",
+  "hash": "dbce1c9a9f",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQBACdASoQABgAPu1iqk2ppaQiMAgBMB2JbACdLoAAYQtZhNu139oosAD+dsIVaeud95Ld5mgxG2hDEhOWGsnMp1/H+xv7YqvNbgQ9DqRgyKYO+agQJlIGL06IAA==",
+  "exif": "Canon EOS 7D Mark II · 105mm · ƒ/4 · 1/6400s · ISO 100"
+ },
+ "nature/cairo-32.jpg": {
+  "etag": "1c4e8a16a91cd61b1c22a089fb68bd20",
+  "hash": "61886fc638",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQBACdASoQABgAPu1kqU2ppaQiMAgBMB2JYgC7Ef/gJ6EKshjMUqkPwADxscg9JaXsp0+wD54Kx0bKED/LDzRuMR9xUhIAxi1asBIfPIikkHR5IYbhAeB6fMRxqFlgAAA=",
+  "exif": "Canon EOS 7D Mark II · 24mm · ƒ/4 · 1/320s · ISO 100"
+ },
  "nature/cambridge-12.jpg": {
   "etag": "9c661daac028164d590ef23338e55755",
   "hash": "3101c14e12",
@@ -1636,6 +3137,21 @@
   ],
   "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACQAwCdASoQABgAPu1iqk2ppaQiMAgBMB2JYgABHsTHgcGFdfYAAPGM2+kDImv/8UObLS1dnxldOGk7GxNeCS//fgdNYgAAAAA=",
   "exif": "FUJIFILM X-E1 · 26mm · ƒ/4.5 · 1/17s · ISO 200"
+ },
+ "nature/casablanca-03.jpg": {
+  "etag": "80104cad2dc677a289921d6971fde403",
+  "hash": "b2617e8213",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAwBACdASoQABgAPu1orU6ppiSiMAgBMB2JQBUehEAa9lnpmbbacWPwkAAA/o3ycbWy93PCAH1Lt1PCo2OpnCaOoP3FwLiubmNfsY41vzJS7v5yeG2RustnYvjet3XkVnpWkHiJWALeQd1Zn2My+LdraCWMEJ0EAAA=",
+  "exif": "Canon EOS 7D Mark II · 105mm · ƒ/4 · 1/160s · ISO 250"
  },
  "nature/dingle-02.jpg": {
   "etag": "e226f918c00d7c1e85ddfc293a2b97da",
@@ -1761,6 +3277,23 @@
   "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAACwAwCdASoQABgALrV2u12jqampiYC0S2AF2I//A9D13nPOoNsxAAD+8czFk40eh5VdfsbCiAe/kTt5/fwZxeykvmb6+bvL9hQ0dOyV2Kxrt3FbE2/jRHBqqSt+n71jBK2s2yOE1iIs+ezzYnw+Njv/U3iLtCQOx1D5hwAA",
   "exif": "Canon EOS 7D Mark II · 81mm · ƒ/4 · 1/1000s · ISO 100"
  },
+ "nature/dresden-08.jpg": {
+  "etag": "79659bd3deacaa47ca81edb7d54ea4a9",
+  "hash": "8aca6db293",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAQAgCdASoQAAsAA4BaJZQCdAEN7Pz6eBYAAP7zo/C3DfXK9+7QevpcRm2fA/tixFZQf3cdd2KymsARkKI6fOTvcAAAAA==",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/6.3 · 1/200s · ISO 100"
+ },
  "nature/edinburgh-14.jpg": {
   "etag": "de5ed1697b2f24551d49ef50f70d22c2",
   "hash": "f6e4e9bcef",
@@ -1882,6 +3415,21 @@
   ],
   "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADwAwCdASoQABgAPu1krU2ppaSiMAgBMB2JYwDE2CIiu87+AkNyUrQAAP5VI2OQtGgZtPSHQQYpkefGtFzNz6nT8vZX15z3X95qYZBuSSwBdWyHHIqhUom5wyt95Fbb+Ci7H6KUyJE+3QAA",
   "exif": "Canon EOS 7D Mark II · 73mm · ƒ/5 · 1/1600s · ISO 100"
+ },
+ "nature/fez-04.jpg": {
+  "etag": "836b5d19b3ff9e1fe88fdd6637e02275",
+  "hash": "1c2ccbcba4",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABwAwCdASoQABgAPu1kqU2ppaOiMAgBMB2JYgCdADJnWsYQWoAA/uOkf9B//LyMf/4IRr5cMyi2oXrCuAD/sF6G4tN37+URLdW/zvBRKoiafqko9KirOxaw3Ld+Fg4YAAA=",
+  "exif": "Canon EOS 7D Mark II · 70mm · ƒ/4 · 1/800s · ISO 100"
  },
  "nature/flam-02.jpg": {
   "etag": "8084910fba1904d6a68ae823307aa652",
@@ -2371,6 +3919,141 @@
   "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAQCdASoQAAkAA4BaJZACdADNsshnfAD9j9aMYjVbQJcO4W51bL8rV+NyakSyepN3XlZrjKQTQvG0QHoPprV4AAA=",
   "exif": "FUJIFILM X-E1 · 39mm · ƒ/22 · 1/400s · ISO 800"
  },
+ "places/alexandria-01.jpg": {
+  "etag": "4f47dad014377fc5038ee190d8179b12",
+  "hash": "5e385c2a20",
+  "width": 1471,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1471
+  ],
+  "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAACQAwCdASoQABoAPu1mq04ppaQiMAgBMB2JbACdAGlSNANjg3/QAP7aRnmFsehIU6LgJY0hWxY+PyojfuQ1zEqdy/k7IXErN/7ULuU0Jf7I+GjU+Hop2XROsg1whXR4ZNPzMRDNmvt+HeQAAAA=",
+  "exif": "Canon EOS 7D Mark II · 85mm · ƒ/4 · 1/2000s · ISO 100"
+ },
+ "places/alexandria-05.jpg": {
+  "etag": "c2a6e94c4d660a2bbc72113d823dd631",
+  "hash": "d60d6a0df4",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACw7CG/u627hnHbGyDegAD+7FTABvbC00mudA2Np3TCzVq59nQw1bQ0RzjWHLYKL+l/L+lxU7rp8Q3Jfj+P0Q1ETTp4RW+y++NazJ1Kn0w3wa+bKQUQAAA=",
+  "exif": "Canon EOS 7D Mark II · 105mm · ƒ/4 · 1/1250s · ISO 100"
+ },
+ "places/alexandria-06.jpg": {
+  "etag": "2c6fdc8ade67b5978861eaa098c0eef7",
+  "hash": "9adf253fab",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBWABC8jmKOKh65iQ0Xjd5IAAP0C5NTluupOAgZpqTaOsI5UW/QmnV0whWr6qacUPbR/uRaITmQAP8q6GFqv8BMZhPovZK29gVdVWFYKzHagVddo46uQ/32JEgkwJ4mgWSxlXFkUsxoHnS1vwAAA",
+  "exif": "Canon EOS 7D Mark II · 28mm · ƒ/4 · 1/640s · ISO 100"
+ },
+ "places/aswan-01.jpg": {
+  "etag": "49d5d4369c78728d7fcd249017686053",
+  "hash": "1c99ec8493",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAwBACdASoQABgAPu1kqU2ppaQiMAgBMB2JQBYdsYTcJUBVbCpyVCNOHVAA/H+EfxXrotCFjDYDHR6gWktlfgM7APjS8Zl6I8aAxKe43KcWuREV798/Zkp4ddClB2kDE8vUOSBYS3aFVbI9IjqoMw/I+bmSN4Q1bH85OBtdCSEoMNMi14vSYPs0PuBoAA==",
+  "exif": "Canon EOS 7D Mark II · 24mm · ƒ/4 · 1/1250s · ISO 100"
+ },
+ "places/aswan-02.jpg": {
+  "etag": "871531f229117251a4722e8e0fb53a9e",
+  "hash": "184eb03dee",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADwAwCdASoQABgAPu1kq04ppaQiMAgBMB2JZACdMoAA8aczMVTcPu0AANaF3kWiSjhdiWVBYrp4Nta89FfGDpboFm6R6Kcguy10V5FjB8wSyJrChqoWDsvwYIQzrYNNTrS/XdCZWsfOlqKCW2r6oBAA",
+  "exif": "Canon EOS 7D Mark II · 50mm · ƒ/4 · 1/1250s · ISO 100"
+ },
+ "places/barcelona-08.jpg": {
+  "etag": "42b9c9a3fdf715ac8d6e0b22c135d2b4",
+  "hash": "9ae973c48a",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JagCdACIBakXBS+N5q3QXvLwA/eNB2qOCwPVbYATbgnM1TqUYB792GGvHwujI2uxFffi5zOjH/DbJj4l9S1FnJQgs3nV33l2CT8nP3wfTbfQANyvCUxi0WFu8Dwx5mMzxKI6XckOzPpo4OJOllevZZPXPaHy24nLFECQvEcVVwwdVIq3xOx8CrwAAAA==",
+  "exif": "Canon EOS 7D Mark II · 85mm · ƒ/4 · 1/1250s · ISO 100"
+ },
+ "places/barcelona-12.jpg": {
+  "etag": "d7cf14a0e153d021f9b29b929dd85645",
+  "hash": "202e149e8c",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAABwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBWAMW5RHMuLWWEdKQYnHABDwAD9awn8zIYMpM+JeRodB9PGngn5NczhpZqlx4xCFYJGw55Y6dH18nueZkp/8MT5awtoTRvSba9tSzwgB3cKdKm5FJj6bXsA80P/ipXcbP3ZIfFfN6eRaNyJdMlYoyVXyUC/78FpvEHEXn4GOk1wAAA=",
+  "exif": "Canon EOS 7D Mark II · 28mm · ƒ/4 · 1/160s · ISO 100"
+ },
+ "places/barcelona-13.jpg": {
+  "etag": "32b1411eeec7c5d6d2a362ceb261c578",
+  "hash": "603e401807",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYwC7AYxExU49SjV3b06IAADidESJz4NeSM/vLp4X0QDiCn3fnVwf/4EgVVk2dRcBCSiH0o9iij+3hZsoVpkfKXDCgflcmQeHCuqCXtlYBXi0S37JAE9ld+ZUEKe6DVy3dJ7WVOYusJ9OiQrl0uUcJLgTVGlckRL+FIsfkvBso+AQleOTcY3GCVAZWygA",
+  "exif": "Canon EOS 7D Mark II · 32mm · ƒ/4 · 1/640s · ISO 100"
+ },
+ "places/barcelona-18.jpg": {
+  "etag": "fc11a15bb84e76cb87a4b8041d2375d3",
+  "hash": "2271cfc34f",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAACwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZACdH8EwAAUovvHzuOh7Vpt6MLAAAP5+rJNL8Bso7gfF4YPQbfYXwov5uGE78MO8Qo6YZCVMrtDjzaawuKmV+MfDuGvBfadoOWIsLdNstq/ipmh8GPHBMWtoBPjjKb2+PpEfRJ7O4BqDP6p7Vqr3uIG5G4g5Qda0o/k7/2DvrHv3lVaHMAAA",
+  "exif": "Canon EOS 7D Mark II · 105mm · ƒ/4 · 1/200s · ISO 2000"
+ },
  "places/bath-05.jpg": {
   "etag": "1bfdc9c5c6b3d9ee374eaa0a0dedeebe",
   "hash": "82084eff11",
@@ -2748,6 +4431,155 @@
   ],
   "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQBACdASoQABgAPu1kqU2ppaOiMAgBMB2JZQDDNCG7XVXXZ5xD2gFKgAD+8c+Kvc7N9wwF57didziGKXy4WAuvgQmJ2b9CKrhzzPXdT0ROFQdzqJ5JFfyk4JiiQgwafAZtC0CyxcVQ3cOh6+GXMiTRtQAAAA==",
   "exif": "Canon EOS 7D Mark II · 35mm · ƒ/4 · 1/100s · ISO 100"
+ },
+ "places/berlin-04.jpg": {
+  "etag": "a028c9439fc482d5d61660667e211914",
+  "hash": "6f42989d2c",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADQAQCdASoQAAsAA4BaJYwC7ACeHds9QAD+TTSoVzYGaqKNfiBaNulTz/QAh5URRa9kGaJfdQQRFX65NH8vMRp3hLF7fvAvzUR2nxJ35g6rNuQKyKRUAAAA",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/2.8 · 1/40s · ISO 125"
+ },
+ "places/berlin-06.jpg": {
+  "etag": "006f8532466015c67f3bceb21e424ba8",
+  "hash": "43ff772bd6",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoQAAsAA4BaJYwCdAYuHvoQTJy3gAD+7ZjNSfmOr/xsr5MrBeobiep6G5HeubyK27I6MDykoTy7nqaxTX1m+S9zHF18BhpD7i/hQEAA",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/7.1 · 1/320s · ISO 100"
+ },
+ "places/berlin-11.jpg": {
+  "etag": "4b2ad9384c8eab0ae945943066de4faf",
+  "hash": "388c890be2",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAACQAQCdASoQAAsAA4BaJQAAXM8zmfAA/vTUSqE02rHkN1MvoJcgCmtc4+bTAzbZf3uVv1Z8AAA=",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/8 · 1/400s · ISO 100"
+ },
+ "places/berlin-12.jpg": {
+  "etag": "9d779b0dc71b5171e161873f23ea46cd",
+  "hash": "3b49bd2113",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAQCdASoQAAsAA4BaJYwAAvrBtf9KgbAA/vJXnaAKlQN9SY9PTvkq8MUnpjfx/qtiXwPCOr6iDPDbSykMBWouYeOKI6aOFaOgMy/FdeQM+/JAUVhNXimJIZfBLgAA",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/5.6 · 1/200s · ISO 100"
+ },
+ "places/berlin-16.jpg": {
+  "etag": "8f071a00aa86075f467573151e909e9c",
+  "hash": "c3c77f358a",
+  "width": 1365,
+  "height": 2048,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1365
+  ],
+  "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADwAwCdASoQABgAPu1kq04ppaQiMAgBMB2JZwABHqVyL7O9qbBJ9vBoAP7zqy7QztJRdeXWUmlh5Qw7STmsE3gLidirxEpBPrpafCONcfHWiP4YyHMhjAMEl4WB4M2bhdE37vjXXx9AAAAA",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/8 · 1/400s · ISO 100"
+ },
+ "places/berlin-17.jpg": {
+  "etag": "06fe261314d00ba06bf82e0fcb12ee8d",
+  "hash": "e1d48737c2",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoQAAsAA4BaJQAAXL6c6YJwAAD+1wAZPtgSmumkcfjzzob1juJ23zItN8HTh6zPdLb46xtdD8aSgwXUVfNP2x/YAAA=",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/6.3 · 1/200s · ISO 100"
+ },
+ "places/berlin-18.jpg": {
+  "etag": "ac4ffa55eb3fdc25f8a225f0765c8a16",
+  "hash": "c69af0aaed",
+  "width": 1365,
+  "height": 2048,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1365
+  ],
+  "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JZwAAUq2K6yV14h93HM3AAPz74EL3UeHXHthY1HNrtNA+mL++xysfbYTg5cQKm7DJjXL42NK/P5ejdb5ztoW3JMH3sP4m8moppMcRdR1IzbZofd1YHd/eRs2AAA==",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/8 · 1/400s · ISO 100"
+ },
+ "places/berlin-19.jpg": {
+  "etag": "480e64d9b7b877872e5fca4df945967e",
+  "hash": "361711328d",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAsAA4BaJZwAAi198mRsowAA/u3sPzc1TYjXX5nge0d1S9tEQGSveYreq6Dfp6MPR1XVyHYNW0AxSn36+ABWASTg8AAA",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/6.3 · 1/250s · ISO 100"
+ },
+ "places/berlin-25.jpg": {
+  "etag": "c49162d8ce0ed3adc99752066e9958ed",
+  "hash": "5738bdb4d2",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAsAA4BaJbAC7AEO4ZFBoAAA/u2yWRCT2GJJzwsVJ+VnFRbtUNdV1HTKbhLf8YUcmFn8OT1pYIiB9qkLysDomOQrxvvazM8AAA==",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/6.3 · 1/200s · ISO 100"
  },
  "places/cairngorms-01.jpg": {
   "etag": "97d7412ce9b8421e35fccf5f1c5e3f0c",
@@ -3215,6 +5047,190 @@
   "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZQC06CFwpiaMXYaej8UIAAD+xbcKYBAWB3TiQHpC1KO1hoohWf4aKPHy8JYZzY8xPPVVA+q+r1hlsesPkPcyztGQpwCN8wYOu1zKRMenkXRJHtV4JptYDLwKoo2f8qEky8AA",
   "exif": "Canon EOS 7D Mark II · 67mm · ƒ/4 · 1/5000s · ISO 100"
  },
+ "places/cairo-19.jpg": {
+  "etag": "444422fa83794bd53454ac32e2d98e17",
+  "hash": "0e22086579",
+  "width": 2400,
+  "height": 1600,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABQAgCdASoQAAsAA4BaJbACdAYvr2VyPvbL1YAA/uX8yNwFjArQwypTOOYMD5YzsifYMWclPrVuiDw7foYMGczwYVlWnb5+InjMgfgxm9845j6uapLfynrzo5OyEx1GNw1VKCbLkaTSrEoVlWjAXCMAofE+hwAA",
+  "exif": "Canon EOS 7D Mark II · 40mm · ƒ/4 · 1/60s · ISO 4000"
+ },
+ "places/cairo-20.jpg": {
+  "etag": "42e1dd951299e4ad21978a23bdc98758",
+  "hash": "5dc0012887",
+  "width": 1350,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1350
+  ],
+  "blur": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAADwBACdASoQAB0ALrV2u12jqampiYC0S2AE6ZQYwewG8AFQCX+qV/Wavl3wpHhh6AAA/vewhFNV8cyaMGHp6C/Ea4coz2hh3kBWRXL7j+7xpswhh4FvZ09rT5zBQ7I3lnLs/4TISGqzuf/I9Z5Hq5FL9p1a8Qv0UFPdhi8T535N3YSqBCD+P025lKqjLYhIVmWTzMKUq8ZBtkPwNwnyj7YoQTyB+FBesNQMrRRDnZCW52EBakX9HqzGDuxQAA==",
+  "exif": "Canon EOS 7D Mark II · 70mm · ƒ/4 · 1/100s · ISO 2500"
+ },
+ "places/cairo-21.jpg": {
+  "etag": "810c80dead6fc58e78b547fdbebf610b",
+  "hash": "9c30450894",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAADQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdMoR3A8AVyowO7a9s/AXwcQSIUAD+24EIrHXrxdihJqFma0cp6UF88yVjmwNu6n0xCU3tu976bilcseveiHcaTP2+QQOYkEORbEg8HqU6p/UEWe3LeWb+ADZtUtMper0Rs+n8J0pXJq1kt80TjRack9z2gevehy4wg2tHd9UJG6hZIgtSNzmpQJjrbqtgnkPXkHVznGGUAAA=",
+  "exif": "Canon EOS 7D Mark II · 24mm · ƒ/4 · 1/30s · ISO 6400"
+ },
+ "places/cairo-27.jpg": {
+  "etag": "319383c77153b819f01cbaa957fa2b57",
+  "hash": "9726ea840d",
+  "width": 2400,
+  "height": 1600,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2400
+  ],
+  "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADQAQCdASoQAAsAA4BaJQBOgB4BjgOUAAD+jTedqaLOa/smsua8emGtPPs8cVp8KufNNA24abRMIAAA",
+  "exif": "Canon EOS 7D Mark II · 50mm · ƒ/4 · 1/1600s · ISO 100"
+ },
+ "places/cairo-28.jpg": {
+  "etag": "1c1fb52a2b335316cb5f5d933da52ca1",
+  "hash": "7331c59d0d",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAACQBACdASoQABgAPu1iqk2ppaQiMAgBMB2JaQAD5E5oAzKvlNytBBA5XrotzwAA/vKqFFVaAlokwSnx2GIRh0hLzRwYNKWvwRnuI9T1K9o0xBmG1NtmZ1wZA4IYBMhIsSTowN8M4cRffzaCCDlw5Fa5WjlGZM6GCak/fQNcnHiEuDK0t8ncsB20eqXxouZvLiBPp6dA/7pn111kkvJXuanz5vTR5jmgG3Nz9kAAAAA=",
+  "exif": "Canon EOS 7D Mark II · 47mm · ƒ/4 · 1/80s · ISO 3200"
+ },
+ "places/cairo-29.jpg": {
+  "etag": "cbb2f81799cb66c45faec3d9f7eb95bd",
+  "hash": "4ad6e81db4",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAADwAwCdASoQABgAPu1kq04ppaQiMAgBMB2JYwC/OCG7OjZphszsmbcAAP7yscTrz64h5ZdbK7wV0QzfOKjWKZvauUDU+vQHjZujZ+zpxLXvy74ylM30CASBADU2NDXtgl39gGn0NmEVv/K3mkxzuBPdeN750MC3Wn2w3j9Z6AAAAA==",
+  "exif": "Canon EOS 7D Mark II · 50mm · ƒ/4 · 1/80s · ISO 640"
+ },
+ "places/cairo-30.jpg": {
+  "etag": "86d7680ee35a05ce5e245dcd1f9dd890",
+  "hash": "a1cf231db8",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZACdL1ABo4xDeKGTQptcAAD+unoUFGhi2cjPnvCpUAGhOXrjfAg6H7L635Ul7Or/Zt5j2wJP48sy4QqUui75FYs7FFPbQ5jTwf7oEtyIIYM6KUYaFuiMatL7zbUQwDtxCqiT76Rk9yWJnfajTiodtCbv6w4SZoAAAA==",
+  "exif": "Canon EOS 7D Mark II · 24mm · ƒ/4 · 1/30s · ISO 800"
+ },
+ "places/cairo-34.jpg": {
+  "etag": "44744b60c6ca28016946a03e0ba54eef",
+  "hash": "e103f6d863",
+  "width": 1344,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1344
+  ],
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQBACdASoQAB0APu1iqU2ppaOiMAgBMB2JYwCdAGmKFMfYBqhLpHrgAAD++AQSK3TPgfov0a0QMDyeJsBZwqE/8oGC0IpriVLSpevQJV2g/MeiwRZcluGByC3rFY3UAAA=",
+  "exif": "Canon EOS 7D Mark II · 47mm · ƒ/4 · 1/1250s · ISO 100"
+ },
+ "places/cairo-35.jpg": {
+  "etag": "cfbce6d3763497f9056f1d8ce06ab3b9",
+  "hash": "6a9d752ad4",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAACQAwCdASoQABgAPu1iqk2ppaQiMAgBMB2JYwABHtmOgY5PDk4AAP7v8AVARwfy9IXkDRFwd6Aco3VqpP0cZ0N1/Ov/W2T9QF83IrJedsIrqzTs5BrU1thN6zD5FfyAAAA=",
+  "exif": "Canon EOS 7D Mark II · 65mm · ƒ/4 · 1/1600s · ISO 100"
+ },
+ "places/cairo-36.jpg": {
+  "etag": "e1c94e6e4c81e55006bc0b388ebe97c2",
+  "hash": "9c6853533c",
+  "width": 1337,
+  "height": 2005,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1337
+  ],
+  "blur": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAADwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JYwCsACFpWBbG49jThlIAAPGQrFAKsAHnPueyM59W8MSfs1bppIFk37NLfAGCE06BgOT51eKd0K0XxxA3oDbh5rQcTBgSMjEcLQTrFftfDz3rXKtErq0UHL0WHVkmgP4E+8nBnZwB/+kUAAA=",
+  "exif": "Canon EOS 7D Mark II · 105mm · ƒ/4 · 1/2000s · ISO 100"
+ },
+ "places/cairo-37.jpg": {
+  "etag": "e0f4f70a04751142ac679209d335326a",
+  "hash": "1b7a2862fb",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABwAwCdASoQABgAPu1kqU4ppaOiMAgBMB2JZQCsAE1o8bWyhAAAvALy/VBvjGDXh/D8NrDLqOfb/mVp4ownRCKYafk1M/Yv/EWU0FzpTqpRPmRHJyjuDqRdXJPGllDeXpAAAA==",
+  "exif": "Canon EOS 7D Mark II · 93mm · ƒ/4 · 1/1600s · ISO 100"
+ },
+ "places/cairo-38.jpg": {
+  "etag": "d05cf602e184b327f61862651e595b62",
+  "hash": "006fda6a4f",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAwCdASoQABgAPu1kqk2ppaQiMAgBMB2JZwDCgGMKj1RnT7wiRcAAu/974DasyhK2KzVQIn95c6+JRmsN4PzsNGys2f7hr7ruske5DHwAAA==",
+  "exif": "Canon EOS 7D Mark II · 80mm · ƒ/4 · 1/1600s · ISO 100"
+ },
  "places/cambridge-01.jpg": {
   "etag": "d681b918098e857b2e4d6a248e4cbd33",
   "hash": "534f683e76",
@@ -3459,6 +5475,57 @@
   "blur": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAABwBACdASoQABgAPu1iqU2ppaQiMAgBMB2JbACdMoAJq3jYsKamaVfSfvcEAAD+3x0xnX3bK8HrF+U0Xhx0yEZbBJZv+lpws6/LhjmllfjJTGNzKnYeDuPbJIgxzp1wQ0uxmygIhOSYKzYTYOMqEVoCV1fkdqsAAAA=",
   "exif": "Canon EOS 7D Mark II · 70mm · ƒ/4 · 1/1250s · ISO 100"
  },
+ "places/dresden-10.jpg": {
+  "etag": "90afe9e2d1ebfad9902b93a114ffc246",
+  "hash": "38d5d16584",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAwAgCdASoQAAsAA4BaJQBOjXAAW6Wz5zPyAAD+54wc/s78THPhmBxNZ4hMFWtJKmbbgZWR33UB+M25ZiKgjV+zHU64AAAA",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/5.6 · 1/200s · ISO 100"
+ },
+ "places/dresden-12.jpg": {
+  "etag": "6393c3a985333b9c8049809de165f22b",
+  "hash": "c59a42191b",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAQCdASoQAAsAA4BaJQBOgCGpXqwAAP39DRQi74y3c0tXJ1OnwgLEcW9GraoezmeQwKuCxf8LVmKBfMVVk8vAAAA=",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/9 · 1/400s · ISO 100"
+ },
+ "places/dresden-18.jpg": {
+  "etag": "3ef8bd65f76819e405f24ae5dadadbb7",
+  "hash": "3ed8465d01",
+  "width": 2048,
+  "height": 1365,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600,
+   2000,
+   2048
+  ],
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADQAQCdASoQAAsAA4BaJQBOgBZn3Gx+oAD+1P8N/qQOMi/rvckeV9U7zt2W0Xd6gGlr9VfyG4UeTwfOxmJEO0gI7MW5h1wAAAA=",
+  "exif": "Canon EOS 5D Mark II · 50mm · ƒ/8 · 1/320s · ISO 100"
+ },
  "places/dublin-02.jpg": {
   "etag": "56c32e268d6f8f7cacaa0a8a33fc000d",
   "hash": "feb6a74928",
@@ -3700,6 +5767,141 @@
   ],
   "blur": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAADwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JYwDE2BuIZEgafD54/49gAPzGj+0ToHiJgPV4k93S0bS6uvSkKaGZtAV/3agyFxQLpsKbrfn1++OeMiNgt9/bHYcXNilaAMN6s9e/iEfHvdclIDbxeRUhO6GXPI5A1r9a/lUUi13jbYZbLEgAAA==",
   "exif": "Canon EOS 7D Mark II · 28mm · ƒ/5 · 1/1250s · ISO 100"
+ },
+ "places/fez-06.jpg": {
+  "etag": "a5d944dfc182319103af646e4611beda",
+  "hash": "bd1420d64a",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAAAwBACdASoQABgAPu1kq04ppaQiMAgBMB2JagCsAYuu33Y0NSivxNzopUAA96OaXCiBSjksdQLQOOD8xmW8pluIXgGOPtb8Ldmwg/SwPi7sigl5fX3mF3wnhFuGfx7HeeWJ+W33ys2x76eMd+y6dMxhnqTLBAbjDyUpdbpStWs18COIz09HThAAAAA=",
+  "exif": "Canon EOS 7D Mark II · 40mm · ƒ/4 · 1/1250s · ISO 100"
+ },
+ "places/fez-08.jpg": {
+  "etag": "a4a1523688b763c535bd702192753a7a",
+  "hash": "4bc7b716d3",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAAAwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JQBadMZAW2Y+ngoEEvmC2tNAA/ty75on32S8v09HKv57RJZLnREqpuqO0Fo6kecmuu/tojJ5BnSh1L131AtfjwB+t4OQc5TPeLJj4seliFG1kley91yhM3Dn7SAdlhadpOsEFXLQWbhDCeb5fZTHfm1EXxHG5fKMZOkmaaSwzgAAA",
+  "exif": "Canon EOS 7D Mark II · 35mm · ƒ/4 · 1/60s · ISO 320"
+ },
+ "places/fez-09.jpg": {
+  "etag": "b20a06f65f3e8a7551c0607b7b4810aa",
+  "hash": "d186a595f5",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAABQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JZACdAYtU2webr2EZ3RaK/BPwAPRk1/yKce7oP2mmciIIc4FTY5G1pVtJqO4PZahBegeeStwCeqlLWHrtgu6RTDVzi8ht0bQ0JyCiaVDjVXgIjb3+j8BOLDTcmsDyyTIDEkqSdwbKrm5WDaJctAdS24rq8oK7re4tuQ+8P1BqL6v9CX1FkU2w+61Fj+8zcDLe2qnDLxSWXeV0Zg9tYawHFxoAAA==",
+  "exif": "Canon EOS 7D Mark II · 93mm · ƒ/4 · 1/125s · ISO 1000"
+ },
+ "places/fez-12.jpg": {
+  "etag": "bf499b4b4c21b3a8d5e219faca7d5ff1",
+  "hash": "c953d7dd38",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADwAwCdASoQABgAPu1iqU2ppaOiMAgBMB2JagCsACHe3buxuVISpsdIAP6Le4P3iPjPS9E1kcQGpTWYP6ZwFNSSkXtV9n7ecqUd+BnzbyFU2D9I9RwzEiWItEqqEv/s5lv5hVB6oz2TobqiQ2A1qL/1H4wDF6C3iK52LsgVwkq/H08TZSlx4AAA",
+  "exif": "Canon EOS 7D Mark II · 105mm · ƒ/4 · 1/1250s · ISO 100"
+ },
+ "places/fez-17.jpg": {
+  "etag": "146980b001f3e8b417d3ff01e9780d57",
+  "hash": "fb1d2873fb",
+  "width": 1350,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1350
+  ],
+  "blur": "data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAADQBACdASoQAB0APu1iqU2ppaQiMAgBMB2JbACdMoRgACXEylU0QRvMYoQ3p+M+AAD+hAPZaMuimNn/4bSPERnovJVHzPtLe1v2xCYafzmQoPR6MpluhNxauT//maPF18SsR/rwLaqqMO//8WhEgpzep16ktscFof1/n6QUQnon8FpBWHtp7AgyM1upLIc0/6tHkRX78my9DOSt6ntDg8+Qcq0K366YalwAAA==",
+  "exif": "Canon EOS 7D Mark II · 24mm · ƒ/4 · 1/1000s · ISO 100"
+ },
+ "places/fez-18.jpg": {
+  "etag": "59ca7b2b3dd363f0e8f872d4f6c50df4",
+  "hash": "d540056894",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JagCdAYv+xhsUBvmF7SkzzID81YAA/rX9zIhvex9Fo7z5GBHqh+ODNez2DEeBzMb3eDPccv/4/YvIyk3chzUAQWvCVJKspmkGKQKbE16G5nMhRlUvcfINHVvJrQHAlg7rFxinEzdZGJMXF7dC0i/nWdPmC4PSQQB8PNyhqQ01iTAioUAAAA==",
+  "exif": "Canon EOS 7D Mark II · 35mm · ƒ/4 · 1/500s · ISO 100"
+ },
+ "places/fez-19.jpg": {
+  "etag": "67245799deb39b9d8862dd39ee118bd2",
+  "hash": "4fa18318ca",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRswAAABXRUJQVlA4IMAAAACwBACdASoQABgAPu1iqU2ppaOiMAgBMB2JYgCdH8AgwRwar8OC3nOzfvSgmz+oAP6t4dNMJbXGU5cueLqLm/fTmpLp2J/XLNAPDOWgMiascrsmoI0Ec9Bb/idpON41V4kzSVbG6h/7o1ZinNBin11OAl1sMmyMp16VQpUDM5Qt787KdKw1WIk3pp1RPCWULuz8OoUQnXeEbSmG6yNLBTo3ZRqbr0eivYX9Nv7iWt766NhcOehjC0gb4BoLD3XAAAA=",
+  "exif": "Canon EOS 7D Mark II · 60mm · ƒ/4 · 1/200s · ISO 100"
+ },
+ "places/fez-21.jpg": {
+  "etag": "d7fffe199db4cd56bbc8a4e4606d1a93",
+  "hash": "e5ff6f9a0f",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAACQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdMoMYA+gCae0SqRluf9OspoAA/o+qMTGxcXO2Xwvof+rUNGQThSxS2L87/78RkvP8oc+h8IfGxgo/CSQOradLYajYo/Wnh8UR64x276yO/EkyC+WnG7HI0+vLrSxAIOI0IzstVNVFDolvRoTrsN2cIG6vlhDsfSZeSbfxDjxAAAA=",
+  "exif": "Canon EOS 7D Mark II · 28mm · ƒ/4 · 1/40s · ISO 1600"
+ },
+ "places/fez-22.jpg": {
+  "etag": "84213d279101f597e7b86e18130de878",
+  "hash": "c4fca86e0a",
+  "width": 1600,
+  "height": 2400,
+  "widths": [
+   480,
+   720,
+   960,
+   1280,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAQBACdASoQABgAPu1krU2ppaSiMAgBMB2JYgCdMoAKRM5bmHzfAeDkEAD+83DzuxDwTe/8bTUC52v+ROSLWhZxKeMGoJbsxO3yhxOOTtogv/k9mMgTECX7vyoOYd/GzdA57Taxcy/3wbfsJXlZy6ySDcyx2UWZohqAYNAA",
+  "exif": "Canon EOS 7D Mark II · 105mm · ƒ/4 · 1/1000s · ISO 100"
  },
  "places/flam-01.jpg": {
   "etag": "56c67351e43e8c65f10c615d41c66881",
