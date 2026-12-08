@@ -63,7 +63,7 @@ export const categories = [
       'Waterfalls',
     ],
   },
-  { slug: 'animals', label: 'Animals', subs: ['Birds', 'Farm Animals', 'Wildlife'] },
+  { slug: 'animals', label: 'Animals', subs: ['Birds', 'Cats', 'Farm Animals', 'Wildlife'] },
   { slug: 'vehicles', label: 'Vehicles', subs: ['Boats', 'Cars', 'Planes', 'Trains', 'Trams & Buses'] },
   { slug: 'film', label: 'Film', subs: [] },
 ] as const satisfies readonly { slug: string; label: string; subs: readonly string[] }[];

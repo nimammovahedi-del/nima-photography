@@ -2094,10 +2094,11 @@
 - file: animals/alexandria-07.jpg
   title: Curious Kitten
   alt: A tabby and white kitten with green eyes gazes into the camera in close-up.
-  sub: Wildlife
+  sub: Cats
+  cover: true
   country: Egypt
   city: Alexandria
-  tags: [wildlife, old towns]
+  tags: [cats, old towns]
 - file: places/alexandria-06.jpg
   title: City Rooftops
   alt: Weathered apartment blocks crowd together above a street lined with parked cars in warm light.
@@ -2229,14 +2230,14 @@
   cover: true
   country: Egypt
   city: Cairo
-  tags: [ancient egypt, desert, wildlife]
+  tags: [ancient egypt, desert]
 - file: animals/cairo-06.jpg
   title: Camel Rest at Giza
   alt: Two camels in patterned saddles rest on the sand while visitors and camel riders cross the desert behind them.
   sub: Farm Animals
   country: Egypt
   city: Cairo
-  tags: [desert, street life]
+  tags: [farm animals, desert, street life]
 - file: architecture/cairo-17.jpg
   title: Colossus in the Atrium
   alt: A towering statue of a pharaoh stands before a hieroglyph-covered wall in the glass-roofed atrium of the Grand Egyptian Museum.
@@ -2263,7 +2264,7 @@
   sub: Farm Animals
   country: Egypt
   city: Cairo
-  tags: [street life, desert]
+  tags: [farm animals, street life, desert]
 - file: places/cairo-20.jpg
   title: Golden Mask
   alt: The gold and lapis funerary mask of Tutankhamun gleams in a darkened display.
@@ -2289,7 +2290,7 @@
   sub: Farm Animals
   country: Egypt
   city: Cairo
-  tags: [desert, old towns]
+  tags: [farm animals, desert, old towns]
 - file: places/cairo-30.jpg
   title: "Museum Hall, Cairo"
   alt: A sarcophagus lies in the foreground of a grand skylit hall lined with display cases.
@@ -2336,7 +2337,7 @@
   sub: Farm Animals
   country: Egypt
   city: Cairo
-  tags: [desert]
+  tags: [farm animals, desert]
 - file: architecture/cairo-15.jpg
   title: "Tomb Relief, Cattle"
   alt: A painted relief of a man leading a long-horned ox above workers wrestling a bound animal.
@@ -3892,7 +3893,7 @@
   sub: Farm Animals
   country: England
   city: Surrey Hills
-  tags: [wildlife, countryside]
+  tags: [farm animals, countryside]
 - file: nature/surrey-hills-06.jpg
   title: Grazing Above the Weald
   alt: "Cattle and sheep graze on green hillside pastures stretching to a distant haze, with cut logs in the foreground."
@@ -3913,7 +3914,7 @@
   sub: Farm Animals
   country: England
   city: Surrey Hills
-  tags: [wildlife, countryside]
+  tags: [farm animals, countryside]
 - file: architecture/surrey-hills-09.jpg
   title: Oast Houses Down the Lane
   alt: "Two conical oast house roofs rise above a stone farm building, framed by bare branches, with a walker in a teal jacket at the lane below."
@@ -4592,10 +4593,10 @@
 - file: animals/fez-14.jpg
   title: Cat on Blue Tiles
   alt: A black and white cat rests on weathered blue zellige tiles and looks down.
-  sub: Wildlife
+  sub: Cats
   country: Morocco
   city: Fez
-  tags: [wildlife]
+  tags: [cats]
 - file: places/fez-06.jpg
   title: Fez Rooftops
   alt: Whitewashed rooftops and satellite dishes of Fez climb toward a minaret and a dry hillside.
@@ -4638,10 +4639,10 @@
 - file: animals/fez-07.jpg
   title: Two Cats on the Curb
   alt: "Two cats sit on a stone curb in a patch of sunlight, one tabby looking back at the camera."
-  sub: Wildlife
+  sub: Cats
   country: Morocco
   city: Fez
-  tags: [wildlife]
+  tags: [cats]
 - file: places/fez-39.jpg
   title: Hooded Figure in the Lane
   alt: A hooded figure with a cane walks a narrow lane between tall plaster walls.
@@ -4722,10 +4723,10 @@
 - file: animals/fez-24.jpg
   title: Tabby with a Stare
   alt: A tabby cat looks up at the camera beside a red and white patterned textile.
-  sub: Wildlife
+  sub: Cats
   country: Morocco
   city: Fez
-  tags: [wildlife]
+  tags: [cats]
 - file: architecture/fez-37.jpg
   title: Carved Gateway
   alt: A studded wooden door sits within a horseshoe arch of intricately carved stone and a green tile roof.
@@ -4736,10 +4737,10 @@
 - file: animals/fez-15.jpg
   title: Long-Haired Cat in Sun
   alt: A fluffy dark-and-ginger cat sits in a patch of sunlight on rough plaster.
-  sub: Wildlife
+  sub: Cats
   country: Morocco
   city: Fez
-  tags: [wildlife]
+  tags: [cats]
 - file: architecture/fez-34.jpg
   title: Carved Stucco and Cedar
   alt: "Intricately carved plaster, painted wood and tilework cover a wall and ceiling."
@@ -4805,7 +4806,7 @@
   sub: Farm Animals
   country: Morocco
   city: Fez
-  tags: [wildlife, countryside]
+  tags: [farm animals, countryside]
 - file: nature/fez-04.jpg
   title: Flock on Ploughed Earth
   alt: A distant flock of sheep grazes beyond a field of rust-red plowed soil under a hazy hill.
@@ -4819,7 +4820,7 @@
   sub: Farm Animals
   country: Morocco
   city: Fez
-  tags: [wildlife, rivers]
+  tags: [farm animals, rivers]
 - file: architecture/fez-25.jpg
   title: Moon in the Merlons
   alt: A half moon sits in the gap between two blurred crenellations against a blue dusk sky.

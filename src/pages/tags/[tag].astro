@@ -13,7 +13,15 @@ export async function getStaticPaths() {
 }
 
 const { tag } = Astro.props;
-const photos = (await getPhotos()).filter((p) => p.tags.includes(tag));
+// photos.yaml keeps each city together; here the cities take turns, so a tag page mixes places.
+const byCity = new Map<string, Awaited<ReturnType<typeof getPhotos>>>();
+for (const p of (await getPhotos()).filter((p) => p.tags.includes(tag))) {
+  const k = p.city ?? p.country ?? '';
+  byCity.set(k, [...(byCity.get(k) ?? []), p]);
+}
+const queues = [...byCity.values()];
+const photos = [];
+for (let i = 0; queues.some((q) => q.length > i); i++) for (const q of queues) if (q[i]) photos.push(q[i]);
 const label = tag.charAt(0).toUpperCase() + tag.slice(1);
 ---
 
