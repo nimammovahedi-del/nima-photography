@@ -62,9 +62,9 @@ function place(sizes: { w: number; h: number }[], cols: number) {
   return { tiles, holes, trailing: open, rows: grid.length };
 }
 
-function search(shapes: Shape[], cols: number) {
+function search(shapes: Shape[], cols: number, relaxed = false) {
   const opts = shapes.map((s) => OPTIONS[s].filter((o) => o.w <= cols));
-  let best: { score: number; tiles: Tile[] } | undefined;
+  let best: { score: number; tiles: Tile[]; trailing: number } | undefined;
 
   // Try every combination of sizes (a category has a handful of subcategories, so this is cheap).
   const pick: number[] = new Array(shapes.length).fill(0);
@@ -87,7 +87,14 @@ function search(shapes: Shape[], cols: number) {
     }
     const portraits = shapes.filter((s) => s === 'portrait').length;
     const talls = chosen.filter((o, i) => shapes[i] === 'portrait' && o.h === 2).length;
-    const mix = portraits >= 2 ? Math.abs(talls - Math.max(1, Math.round(portraits / 3))) : 0;
+    const target = Math.max(1, Math.round(portraits / 3));
+    // Relaxed: up to half the portraits may be tall, if that closes up a gap at the end.
+    const mix =
+      portraits < 2
+        ? 0
+        : relaxed
+          ? Math.max(0, target - talls) + Math.max(0, talls - Math.ceil(portraits / 2))
+          : Math.abs(talls - target);
     const score =
       holes * 100 +
       trailing +
@@ -95,12 +102,19 @@ function search(shapes: Shape[], cols: number) {
       rows * ROW_COST +
       mix * MIX_COST +
       outOfOrder * 2;
-    if (!best || score < best.score) best = { score, tiles };
+    if (!best || score < best.score) best = { score, tiles, trailing };
   }
-  return best!.tiles;
+  return best!;
 }
 
 /** Best mosaic for these covers in `cols` columns. */
 export function mosaic(shapes: Shape[], cols: number): { cols: number; tiles: Tile[] } {
-  return { cols, tiles: search(shapes, cols) };
+  const normal = search(shapes, cols);
+  // Only when the usual layout leaves open cells at the end (e.g. Animals with four covers)
+  // try more tall portraits to fill them; full grids keep exactly the layout they had.
+  if (normal.trailing > 0) {
+    const relaxed = search(shapes, cols, true);
+    if (relaxed.trailing < normal.trailing) return { cols, tiles: relaxed.tiles };
+  }
+  return { cols, tiles: normal.tiles };
 }
