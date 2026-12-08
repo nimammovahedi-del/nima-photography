@@ -41,7 +41,7 @@
       // Leave room at the bottom for the caption so it never covers the photo.
       paddingFn: (viewport) => ({
         top: viewport.x < 768 ? 56 : 64,
-        bottom: (viewport.x < 768 ? 88 : 96) + (numbered ? 84 : 0),
+        bottom: (viewport.x < 768 ? 88 : 96) + (numbered ? 84 : 36),
         left: viewport.x < 768 ? 0 : numbered ? 120 : 48,
         right: viewport.x < 768 ? 0 : numbered ? 120 : 48,
       }),
@@ -71,7 +71,13 @@
             const hint = numbered
               ? `<span class="pswp-hint">${zoomed ? 'Click to zoom out · drag to look around' : 'Click the photo to zoom in'}</span>`
               : '';
-            el.innerHTML = `<span class="pswp-title">${title}</span>${sim}${info}${hint}`;
+            // Tag chips: each opens that tag's page (/tags/<slug>), so a photo leads to others like it.
+            const tags = !numbered && d.tags
+              ? `<span class="pswp-tags">${(JSON.parse(d.tags) as [string, string][])
+                  .map(([label, slug]) => `<a class="pswp-tag" href="/tags/${esc(slug)}">${esc(label)}</a>`)
+                  .join('')}</span>`
+              : '';
+            el.innerHTML = `<span class="pswp-title">${title}</span>${sim}${info}${tags}${hint}`;
             infoBtn?.toggleAttribute('hidden', !d.exif);
           };
           pswp.on('change', () => {
@@ -195,6 +201,32 @@
   .pswp-sim {
     color: var(--muted);
     font-style: italic;
+  }
+  .pswp-tags {
+    display: flex;
+    flex-basis: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 4px;
+    pointer-events: auto;
+  }
+  .pswp-tag {
+    padding: 3px 10px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-decoration: none;
+    transition:
+      color 150ms ease,
+      border-color 150ms ease;
+  }
+  .pswp-tag:hover,
+  .pswp-tag:focus-visible {
+    border-color: var(--accent);
+    color: var(--text);
   }
   .pswp-exif {
     flex-basis: 100%;

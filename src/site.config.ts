@@ -31,10 +31,15 @@ export const categories = [
     slug: 'architecture',
     label: 'Architecture',
     subs: [
+      'Ancient Egyptian',
+      'Baroque & Imperial',
+      'Bridges',
       'Castles & Country Houses',
       'Churches & Cathedrals',
       'Colourful Terraces',
       'Georgian & Classical',
+      'Gothic',
+      'Islamic & Moorish',
       'Modern',
       'Monuments',
       'Victorian & Glasshouses',
@@ -48,6 +53,7 @@ export const categories = [
     subs: [
       'Coast',
       'Countryside',
+      'Deserts',
       'Fjords',
       'Flowers',
       'Forest',
@@ -57,7 +63,8 @@ export const categories = [
       'Waterfalls',
     ],
   },
-  { slug: 'animals', label: 'Animals', subs: ['Birds', 'Farm Animals'] },
+  { slug: 'animals', label: 'Animals', subs: ['Birds', 'Cats', 'Farm Animals', 'Wildlife'] },
+  { slug: 'vehicles', label: 'Vehicles', subs: ['Boats', 'Cars', 'Planes', 'Trains', 'Trams & Buses'] },
   { slug: 'film', label: 'Film', subs: [] },
 ] as const satisfies readonly { slug: string; label: string; subs: readonly string[] }[];
 
@@ -74,13 +81,18 @@ type City = { name: string; lon: number; lat: number };
 type Place = { name: string; map: string; region: (typeof regions)[number]; cities: City[] };
 
 export const places: Place[] = [
-  { name: 'Austria', map: 'Austria', region: 'Europe', cities: [] },
+  {
+    name: 'Austria', map: 'Austria', region: 'Europe',
+    cities: [{ name: 'Vienna', lon: 16.37, lat: 48.21 }],
+  },
   {
     name: 'Egypt', map: 'Egypt', region: 'Africa',
     cities: [
       { name: 'Alexandria', lon: 29.92, lat: 31.2 },
+      { name: 'Aswan', lon: 32.9, lat: 24.09 },
       { name: 'Cairo', lon: 31.24, lat: 30.04 },
       { name: 'Luxor', lon: 32.64, lat: 25.69 },
+      { name: 'Nile', lon: 32.87, lat: 24.98 }, // on the river at Edfu, between Luxor and Aswan
     ],
   },
   {
@@ -89,9 +101,10 @@ export const places: Place[] = [
       { name: 'Bath', lon: -2.36, lat: 51.38 },
       { name: 'Cambridge', lon: 0.12, lat: 52.21 },
       { name: 'London', lon: -0.13, lat: 51.51 },
-      { name: 'New Forest', lon: -1.57, lat: 50.87 },
       { name: 'Oxford', lon: -1.26, lat: 51.75 },
+      { name: 'Surrey Hills', lon: -0.4, lat: 51.2 },
       { name: 'Weymouth', lon: -2.46, lat: 50.61 },
+      { name: 'Windsor', lon: -0.61, lat: 51.48 },
       { name: 'York', lon: -1.08, lat: 53.96 },
     ],
   },
@@ -105,18 +118,17 @@ export const places: Place[] = [
     cities: [
       { name: 'Berlin', lon: 13.4, lat: 52.52 },
       { name: 'Dresden', lon: 13.74, lat: 51.05 },
+      { name: 'Frankfurt', lon: 8.68, lat: 50.11 },
       { name: 'Munich', lon: 11.58, lat: 48.14 },
     ],
   },
   {
     name: 'Ireland', map: 'Ireland', region: 'Europe',
     cities: [
-      { name: 'Clifden', lon: -10.02, lat: 53.49 },
       { name: 'Cork', lon: -8.47, lat: 51.9 },
       { name: 'Dingle', lon: -10.27, lat: 52.14 },
       { name: 'Dublin', lon: -6.26, lat: 53.35 },
       { name: 'Galway', lon: -9.05, lat: 53.27 },
-      { name: 'Kilkenny', lon: -7.25, lat: 52.65 },
       { name: 'Killarney', lon: -9.51, lat: 52.06 },
     ],
   },
@@ -134,7 +146,6 @@ export const places: Place[] = [
     cities: [
       { name: 'Bergen', lon: 5.32, lat: 60.39 },
       { name: 'Flåm', lon: 7.11, lat: 60.86 },
-      { name: 'Oslo', lon: 10.75, lat: 59.91 },
       { name: 'Sognefjord', lon: 6.6, lat: 61.12 }, // the main fjord, north-west of Flåm
     ],
   },
@@ -154,16 +165,23 @@ export const places: Place[] = [
       { name: 'Stirling', lon: -3.94, lat: 56.12 },
     ],
   },
-  { name: 'Spain', map: 'Spain', region: 'Europe', cities: [] },
+  {
+    name: 'Spain', map: 'Spain', region: 'Europe',
+    cities: [{ name: 'Barcelona', lon: 2.17, lat: 41.39 }],
+  },
   {
     name: 'United States', map: 'United States of America', region: 'America',
     cities: [
+      { name: 'Joshua Tree', lon: -115.9, lat: 33.87 },
+      { name: 'Los Angeles', lon: -118.24, lat: 34.05 },
+      { name: 'Mojave Desert', lon: -115.7, lat: 35.1 }, // Mojave National Preserve, California
       { name: 'New York', lon: -74.01, lat: 40.71 },
       { name: 'Orange County', lon: -117.83, lat: 33.72 },
-      { name: 'Palm Desert', lon: -116.37, lat: 33.72 },
-      { name: 'Philadelphia', lon: -75.17, lat: 39.95 },
+      { name: 'Palomar Mountain', lon: -116.86, lat: 33.36 },
       { name: 'Red Rock Canyon', lon: -115.43, lat: 36.13 }, // Nevada, west of Las Vegas
+      { name: 'San Luis Obispo', lon: -120.66, lat: 35.28 },
       { name: 'Seattle', lon: -122.33, lat: 47.61 },
+      { name: 'Southern Utah', lon: -112.6, lat: 37.3 },
       { name: 'Washington DC', lon: -77.04, lat: 38.91 },
       { name: 'Yosemite', lon: -119.57, lat: 37.74 }, // Yosemite Valley, California
     ],
