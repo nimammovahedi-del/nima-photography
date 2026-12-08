@@ -34,14 +34,19 @@
       showAnimationDuration: 300,
       hideAnimationDuration: 250,
       easing: 'cubic-bezier(0.23, 1, 0.32, 1)',
-      // A numbered set is for looking closely on a laptop: one click zooms in, another zooms out.
-      imageClickAction: numbered ? 'zoom' : 'close',
+      // One click on the photo zooms in (where you clicked), another zooms back out; drag to look
+      // around while zoomed. On phones: pinch or double-tap. Close with ×, Esc or a swipe down.
+      imageClickAction: 'zoom',
+      doubleTapAction: 'zoom',
+      // Zoomed in = about 2.5× the fitted size, up to the photo's full resolution.
+      secondaryZoomLevel: (zl) => Math.max(zl.initial * 2.5, Math.min(1, zl.initial * 4)),
+      maxZoomLevel: 4,
       tapAction: 'toggle-controls',
       wheelToZoom: false,
       // Leave room at the bottom for the caption so it never covers the photo.
       paddingFn: (viewport) => ({
         top: viewport.x < 768 ? 56 : 64,
-        bottom: (viewport.x < 768 ? 88 : 96) + (numbered ? 84 : 36),
+        bottom: (viewport.x < 768 ? 88 : 96) + (numbered ? 84 : 52),
         left: viewport.x < 768 ? 0 : numbered ? 120 : 48,
         right: viewport.x < 768 ? 0 : numbered ? 120 : 48,
       }),
@@ -68,9 +73,12 @@
             const sim = d.sim ? `<span class="pswp-sim">${esc(d.sim)}</span>` : '';
             const info =
               d.exif && showInfo ? `<span class="pswp-exif">${esc(d.exif)}</span>` : '';
-            const hint = numbered
-              ? `<span class="pswp-hint">${zoomed ? 'Click to zoom out · drag to look around' : 'Click the photo to zoom in'}</span>`
-              : '';
+            const touch = matchMedia('(hover: none)').matches;
+            const hint = `<span class="pswp-hint">${
+              zoomed
+                ? touch ? 'Pinch or double-tap to zoom out' : 'Click to zoom out · drag to look around'
+                : touch ? 'Pinch or double-tap to zoom in' : 'Click the photo to zoom in'
+            }</span>`;
             // Tag chips: each opens that tag's page (/tags/<slug>), so a photo leads to others like it.
             const tags = !numbered && d.tags
               ? `<span class="pswp-tags">${(JSON.parse(d.tags) as [string, string][])
@@ -85,14 +93,15 @@
             render();
           });
           pswp.on('info-toggle' as any, render);
-          if (numbered)
-            pswp.on('zoomPanUpdate', ({ slide }) => {
-              const z = slide === pswp.currSlide && slide.currZoomLevel > slide.zoomLevels.initial + 0.01;
-              if (z !== zoomed) {
-                zoomed = z;
-                render();
-              }
-            });
+          pswp.on('zoomPanUpdate', ({ slide }) => {
+            const z = slide === pswp.currSlide && slide.currZoomLevel > slide.zoomLevels.initial + 0.01;
+            if (z !== zoomed) {
+              zoomed = z;
+              // A band behind the caption keeps it readable over a zoomed-in photo.
+              pswp.element?.classList.toggle('pswp--zoomed', z);
+              render();
+            }
+          });
         },
       });
 
@@ -182,6 +191,7 @@
   }
   .pswp__custom-caption {
     position: absolute;
+    transition: background-color 200ms ease;
     left: 0;
     right: 0;
     bottom: 0;
@@ -288,13 +298,19 @@
     height: 190px;
     background: linear-gradient(to top, rgb(11 11 11 / 0.92) 60%, rgb(11 11 11 / 0));
   }
+  .pswp--zoomed .pswp__custom-caption {
+    background: color-mix(in oklab, var(--bg) 82%, transparent);
+  }
+  .pswp--numbered .pswp-hint {
+    font-size: 14px;
+  }
   .pswp--numbered .pswp__numbers {
     z-index: 2;
   }
   .pswp-hint {
     flex-basis: 100%;
     color: var(--muted);
-    font-size: 14px;
+    font-size: 11px;
     letter-spacing: 0.04em;
   }
   .pswp--numbered .pswp__numbers {

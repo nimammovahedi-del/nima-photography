@@ -3504,6 +3504,7 @@
   title: White Buck Standing Tall
   alt: A pale fallow buck with antlers stands beside a young deer and a fallen log.
   sub: Wildlife
+  cover: true
   country: England
   city: London
   tags: [wildlife]
@@ -3517,7 +3518,6 @@
   title: Antlered Buck at Rest
   alt: A fallow buck with broad antlers lies on the grass among the herd.
   sub: Wildlife
-  cover: true
   country: England
   city: London
   tags: [wildlife]
