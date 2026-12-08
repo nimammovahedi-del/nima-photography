@@ -2019,6 +2019,13 @@
   country: Austria
   city: Vienna
   tags: [skyline]
+- file: nature/vienna-02.jpg
+  title: Blue Hour Aloft
+  alt: Pink and violet bands of twilight fade into a blue layer of clouds seen from above.
+  sub: "Skies & Weather"
+  country: Austria
+  city: Vienna
+  tags: [sunset]
 - file: architecture/vienna-13.jpg
   title: Copper and Glass Tower
   alt: A glass tower rises above a stepped copper-colored office block against an overcast sky.
@@ -2026,6 +2033,12 @@
   country: Austria
   city: Vienna
   tags: [skyline]
+- file: places/vienna-08.jpg
+  title: Carousel at the Rathaus
+  alt: A glowing carousel stands before the spired Gothic city hall and a Christmas tree with a crowd below.
+  country: Austria
+  city: Vienna
+  tags: [markets, street life, gothic, night]
 - file: architecture/vienna-14.jpg
   title: Flags Before the Curve
   alt: A crescent-shaped modernist complex rises behind rows of national flags with a lone pedestrian below.
@@ -2033,12 +2046,6 @@
   country: Austria
   city: Vienna
   tags: [street life]
-- file: places/vienna-08.jpg
-  title: Carousel at the Rathaus
-  alt: A glowing carousel stands before the spired Gothic city hall and a Christmas tree with a crowd below.
-  country: Austria
-  city: Vienna
-  tags: [markets, street life, gothic, night]
 - file: places/vienna-11.jpg
   title: Eagle in the Chamber
   alt: A large metal eagle hangs on a wood-slatted wall between Austrian and European flags in a parliamentary chamber.
@@ -2070,13 +2077,6 @@
   country: Austria
   city: Vienna
   tags: [trains, street life, interiors]
-- file: nature/vienna-02.jpg
-  title: Blue Hour Aloft
-  alt: Pink and violet bands of twilight fade into a blue layer of clouds seen from above.
-  sub: "Skies & Weather"
-  country: Austria
-  city: Vienna
-  tags: [sunset]
 # Alexandria, Egypt
 - file: architecture/alexandria-03.jpg
   title: Library Reading Hall
@@ -2125,6 +2125,13 @@
   country: Egypt
   city: Alexandria
   tags: [coast, sunset, flowers]
+- file: architecture/alexandria-09.jpg
+  title: Lighthouse on the Breakwater
+  alt: "A small yellow lighthouse stands at the end of a breakwater, reflected in calm blue water."
+  sub: Monuments
+  country: Egypt
+  city: Alexandria
+  tags: [coast, reflections]
 - file: architecture/alexandria-10.jpg
   title: Palace Across the Water
   alt: "A tall-towered palace with red roofs sits on the shore, reflected in the bay below a clear sky."
@@ -2138,13 +2145,6 @@
   country: Egypt
   city: Alexandria
   tags: [night]
-- file: architecture/alexandria-09.jpg
-  title: Lighthouse on the Breakwater
-  alt: "A small yellow lighthouse stands at the end of a breakwater, reflected in calm blue water."
-  sub: Monuments
-  country: Egypt
-  city: Alexandria
-  tags: [coast, reflections]
 # Aswan, Egypt
 - file: architecture/aswan-08.jpg
   title: Isis and the Offering
@@ -2170,27 +2170,6 @@
 - file: architecture/aswan-10.jpg
   title: Horus Enthroned
   alt: "A falcon-headed god sits enthroned in a relief covered in hieroglyphs, with a worshiper at right."
-  sub: Ancient Egyptian
-  country: Egypt
-  city: Aswan
-  tags: [ancient egypt]
-- file: architecture/aswan-05.jpg
-  title: Pharaoh on the Pylon
-  alt: Carved reliefs of figures and hieroglyphs cover a golden temple pylon under a deep blue sky.
-  sub: Ancient Egyptian
-  country: Egypt
-  city: Aswan
-  tags: [ancient egypt]
-- file: architecture/aswan-06.jpg
-  title: Gateway to the Temple
-  alt: A shadowed doorway between two pylons is flanked by carved goddess figures in warm light.
-  sub: Ancient Egyptian
-  country: Egypt
-  city: Aswan
-  tags: [ancient egypt, doors & windows]
-- file: architecture/aswan-11.jpg
-  title: Temple Court at Dusk
-  alt: "Two carved pylons rise above a sandy courtyard under a soft, hazy evening sky."
   sub: Ancient Egyptian
   country: Egypt
   city: Aswan
@@ -2221,6 +2200,27 @@
   country: Egypt
   city: Aswan
   tags: [rivers, birds, countryside]
+- file: architecture/aswan-11.jpg
+  title: Temple Court at Dusk
+  alt: "Two carved pylons rise above a sandy courtyard under a soft, hazy evening sky."
+  sub: Ancient Egyptian
+  country: Egypt
+  city: Aswan
+  tags: [ancient egypt]
+- file: architecture/aswan-06.jpg
+  title: Gateway to the Temple
+  alt: A shadowed doorway between two pylons is flanked by carved goddess figures in warm light.
+  sub: Ancient Egyptian
+  country: Egypt
+  city: Aswan
+  tags: [ancient egypt, doors & windows]
+- file: architecture/aswan-05.jpg
+  title: Pharaoh on the Pylon
+  alt: Carved reliefs of figures and hieroglyphs cover a golden temple pylon under a deep blue sky.
+  sub: Ancient Egyptian
+  country: Egypt
+  city: Aswan
+  tags: [ancient egypt]
 # Cairo, Egypt
 - file: architecture/cairo-01.jpg
   title: Pyramids Over the Plateau
@@ -2230,33 +2230,6 @@
   country: Egypt
   city: Cairo
   tags: [ancient egypt, desert, wildlife]
-- file: architecture/cairo-04.jpg
-  title: Giza in Gold Light
-  alt: A camel looks on in the foreground as two pyramids glow in low golden light.
-  sub: Ancient Egyptian
-  country: Egypt
-  city: Cairo
-  tags: [ancient egypt, desert]
-- file: places/cairo-36.jpg
-  title: New Capital From the Air
-  alt: "Government buildings and wide boulevards of a planned city sit on the desert, with cloud at the lower edge."
-  country: Egypt
-  city: Cairo
-  tags: [skyline, desert]
-- file: nature/cairo-32.jpg
-  title: Nile at Dusk
-  alt: The Nile reflects a fading orange sky with a bridge and city towers along the far bank.
-  sub: "Lakes & Rivers"
-  country: Egypt
-  city: Cairo
-  tags: [rivers, sunset, skyline, reflections]
-- file: architecture/cairo-08.jpg
-  title: Apex of the Pyramid
-  alt: The weathered stone courses of a pyramid climb to its smooth capstone against deep blue sky.
-  sub: Ancient Egyptian
-  country: Egypt
-  city: Cairo
-  tags: [ancient egypt]
 - file: animals/cairo-06.jpg
   title: Camel Rest at Giza
   alt: Two camels in patterned saddles rest on the sand while visitors and camel riders cross the desert behind them.
@@ -2271,13 +2244,6 @@
   country: Egypt
   city: Cairo
   tags: [museums, statues, interiors]
-- file: animals/cairo-03.jpg
-  title: Camels and Carriages
-  alt: "Saddled camels, horses and carriages crowd a sandy hollow, one camel dressed in a red and white festive blanket."
-  sub: Farm Animals
-  country: Egypt
-  city: Cairo
-  tags: [street life, desert]
 - file: architecture/cairo-22.jpg
   title: Mosque Hall and Lanterns
   alt: Ornate lanterns hang in a tall mosque hall with a painted wooden ceiling and shafts of light.
@@ -2291,6 +2257,13 @@
   country: Egypt
   city: Cairo
   tags: [museums, statues, interiors, ancient egypt]
+- file: animals/cairo-03.jpg
+  title: Camels and Carriages
+  alt: "Saddled camels, horses and carriages crowd a sandy hollow, one camel dressed in a red and white festive blanket."
+  sub: Farm Animals
+  country: Egypt
+  city: Cairo
+  tags: [street life, desert]
 - file: places/cairo-20.jpg
   title: Golden Mask
   alt: The gold and lapis funerary mask of Tutankhamun gleams in a darkened display.
@@ -2310,13 +2283,6 @@
   country: Egypt
   city: Cairo
   tags: [museums, interiors, ancient egypt]
-- file: architecture/cairo-25.jpg
-  title: Under the Great Dome
-  alt: Glass lanterns hang beneath the painted domes and calligraphic medallions of a grand mosque.
-  sub: "Islamic & Moorish"
-  country: Egypt
-  city: Cairo
-  tags: [mosques, interiors]
 - file: animals/cairo-07.jpg
   title: Red Halter Camel
   alt: A close portrait of a camel in a bright red halter with a patterned saddle blanket behind.
@@ -2344,33 +2310,40 @@
   country: Egypt
   city: Cairo
   tags: [ancient egypt, monuments, statues]
-- file: architecture/cairo-12.jpg
-  title: Step Pyramid and Sleeping Dog
-  alt: "The Step Pyramid of Djoser rises above a low stone wall, with a dog asleep in the sand in the foreground."
+- file: places/cairo-28.jpg
+  title: Pharaoh in Shadow
+  alt: A weathered stone portrait of a pharaoh with a damaged nose emerges from darkness in dramatic side light.
+  country: Egypt
+  city: Cairo
+  tags: [museums, statues, ancient egypt]
+- file: architecture/cairo-25.jpg
+  title: Under the Great Dome
+  alt: Glass lanterns hang beneath the painted domes and calligraphic medallions of a grand mosque.
+  sub: "Islamic & Moorish"
+  country: Egypt
+  city: Cairo
+  tags: [mosques, interiors]
+- file: nature/cairo-31.jpg
+  title: Sun Over the Rooftops
+  alt: A blazing sun sets behind the silhouetted rooftops of the city in an orange sky.
+  sub: "Skies & Weather"
+  country: Egypt
+  city: Cairo
+  tags: [sunset, rooftops]
+- file: animals/cairo-05.jpg
+  title: Camel in Profile
+  alt: A camel in a colorful woven halter stands in profile against orange sand.
+  sub: Farm Animals
+  country: Egypt
+  city: Cairo
+  tags: [desert]
+- file: architecture/cairo-15.jpg
+  title: "Tomb Relief, Cattle"
+  alt: A painted relief of a man leading a long-horned ox above workers wrestling a bound animal.
   sub: Ancient Egyptian
   country: Egypt
   city: Cairo
-  tags: [ancient egypt, desert]
-- file: architecture/cairo-09.jpg
-  title: "Giant Blocks, Giza"
-  alt: "Massive stepped blocks of a pyramid tower over a low fence, with a second pyramid beyond."
-  sub: Ancient Egyptian
-  country: Egypt
-  city: Cairo
-  tags: [ancient egypt]
-- file: places/cairo-38.jpg
-  title: Endless Apartment Blocks
-  alt: "Packed apartment towers fill the view from above, fading into the haze."
-  country: Egypt
-  city: Cairo
-  tags: [skyline]
-- file: architecture/cairo-02.jpg
-  title: Camels Below the Pyramids
-  alt: Two pyramids stand under streaked sky behind camels resting on the sand.
-  sub: Ancient Egyptian
-  country: Egypt
-  city: Cairo
-  tags: [ancient egypt, desert]
+  tags: [ancient egypt, interiors]
 - file: places/cairo-27.jpg
   title: Cairo in the Haze
   alt: "A dense, hazy sweep of Cairo apartment blocks and minarets stretches to distant towers."
@@ -2397,6 +2370,12 @@
   country: Egypt
   city: Cairo
   tags: [ancient egypt, interiors]
+- file: places/cairo-34.jpg
+  title: City From Above
+  alt: Apartment blocks and an elevated roadway stretch toward a hazy horizon under heavy clouds.
+  country: Egypt
+  city: Cairo
+  tags: [skyline]
 - file: architecture/cairo-16.jpg
   title: Bent Pyramid at Dusk
   alt: The Bent Pyramid peeks over a rocky ridge in warm evening light.
@@ -2404,46 +2383,6 @@
   country: Egypt
   city: Cairo
   tags: [ancient egypt, desert, sunset]
-- file: places/cairo-34.jpg
-  title: City From Above
-  alt: Apartment blocks and an elevated roadway stretch toward a hazy horizon under heavy clouds.
-  country: Egypt
-  city: Cairo
-  tags: [skyline]
-- file: architecture/cairo-15.jpg
-  title: "Tomb Relief, Cattle"
-  alt: A painted relief of a man leading a long-horned ox above workers wrestling a bound animal.
-  sub: Ancient Egyptian
-  country: Egypt
-  city: Cairo
-  tags: [ancient egypt, interiors]
-- file: places/cairo-37.jpg
-  title: Stadium and Suburbs
-  alt: An aerial view shows a stadium and sprawling Cairo neighborhoods in thick haze.
-  country: Egypt
-  city: Cairo
-  tags: [skyline]
-- file: architecture/cairo-10.jpg
-  title: Two Pyramids
-  alt: "Rough stone steps of one pyramid frame a second, smoother-topped pyramid under a pale blue sky."
-  sub: Ancient Egyptian
-  country: Egypt
-  city: Cairo
-  tags: [ancient egypt]
-- file: architecture/cairo-24.jpg
-  title: Citadel Courtyard
-  alt: Visitors stand in a sunlit arcaded courtyard with an ablution fountain and a clock tower.
-  sub: "Islamic & Moorish"
-  country: Egypt
-  city: Cairo
-  tags: [mosques, street life]
-- file: architecture/cairo-13.jpg
-  title: Step Pyramid Up Close
-  alt: "The tiered Step Pyramid fills the frame, with a resting camel and a robed man below."
-  sub: Ancient Egyptian
-  country: Egypt
-  city: Cairo
-  tags: [ancient egypt, desert, old towns]
 - file: architecture/cairo-18.jpg
   title: Museum Facade and Statue
   alt: A small stone statue stands before the pale ribbed facade and steps of a modern museum.
@@ -2451,26 +2390,87 @@
   country: Egypt
   city: Cairo
   tags: [museums, statues]
-- file: animals/cairo-05.jpg
-  title: Camel in Profile
-  alt: A camel in a colorful woven halter stands in profile against orange sand.
-  sub: Farm Animals
+- file: architecture/cairo-13.jpg
+  title: Step Pyramid Up Close
+  alt: "The tiered Step Pyramid fills the frame, with a resting camel and a robed man below."
+  sub: Ancient Egyptian
   country: Egypt
   city: Cairo
-  tags: [desert]
-- file: nature/cairo-31.jpg
-  title: Sun Over the Rooftops
-  alt: A blazing sun sets behind the silhouetted rooftops of the city in an orange sky.
-  sub: "Skies & Weather"
+  tags: [ancient egypt, desert, old towns]
+- file: architecture/cairo-24.jpg
+  title: Citadel Courtyard
+  alt: Visitors stand in a sunlit arcaded courtyard with an ablution fountain and a clock tower.
+  sub: "Islamic & Moorish"
   country: Egypt
   city: Cairo
-  tags: [sunset, rooftops]
-- file: places/cairo-28.jpg
-  title: Pharaoh in Shadow
-  alt: A weathered stone portrait of a pharaoh with a damaged nose emerges from darkness in dramatic side light.
+  tags: [mosques, street life]
+- file: nature/cairo-32.jpg
+  title: Nile at Dusk
+  alt: The Nile reflects a fading orange sky with a bridge and city towers along the far bank.
+  sub: "Lakes & Rivers"
   country: Egypt
   city: Cairo
-  tags: [museums, statues, ancient egypt]
+  tags: [rivers, sunset, skyline, reflections]
+- file: architecture/cairo-08.jpg
+  title: Apex of the Pyramid
+  alt: The weathered stone courses of a pyramid climb to its smooth capstone against deep blue sky.
+  sub: Ancient Egyptian
+  country: Egypt
+  city: Cairo
+  tags: [ancient egypt]
+- file: places/cairo-38.jpg
+  title: Endless Apartment Blocks
+  alt: "Packed apartment towers fill the view from above, fading into the haze."
+  country: Egypt
+  city: Cairo
+  tags: [skyline]
+- file: places/cairo-36.jpg
+  title: New Capital From the Air
+  alt: "Government buildings and wide boulevards of a planned city sit on the desert, with cloud at the lower edge."
+  country: Egypt
+  city: Cairo
+  tags: [skyline, desert]
+- file: architecture/cairo-04.jpg
+  title: Giza in Gold Light
+  alt: A camel looks on in the foreground as two pyramids glow in low golden light.
+  sub: Ancient Egyptian
+  country: Egypt
+  city: Cairo
+  tags: [ancient egypt, desert]
+- file: places/cairo-37.jpg
+  title: Stadium and Suburbs
+  alt: An aerial view shows a stadium and sprawling Cairo neighborhoods in thick haze.
+  country: Egypt
+  city: Cairo
+  tags: [skyline]
+- file: architecture/cairo-02.jpg
+  title: Camels Below the Pyramids
+  alt: Two pyramids stand under streaked sky behind camels resting on the sand.
+  sub: Ancient Egyptian
+  country: Egypt
+  city: Cairo
+  tags: [ancient egypt, desert]
+- file: architecture/cairo-10.jpg
+  title: Two Pyramids
+  alt: "Rough stone steps of one pyramid frame a second, smoother-topped pyramid under a pale blue sky."
+  sub: Ancient Egyptian
+  country: Egypt
+  city: Cairo
+  tags: [ancient egypt]
+- file: architecture/cairo-12.jpg
+  title: Step Pyramid and Sleeping Dog
+  alt: "The Step Pyramid of Djoser rises above a low stone wall, with a dog asleep in the sand in the foreground."
+  sub: Ancient Egyptian
+  country: Egypt
+  city: Cairo
+  tags: [ancient egypt, desert]
+- file: architecture/cairo-09.jpg
+  title: "Giant Blocks, Giza"
+  alt: "Massive stepped blocks of a pyramid tower over a low fence, with a second pyramid beyond."
+  sub: Ancient Egyptian
+  country: Egypt
+  city: Cairo
+  tags: [ancient egypt]
 - file: places/cairo-29.jpg
   title: Museum Hall in Shadow
   alt: A shadowed museum hall leads to a falcon statue silhouetted before bright windows.
@@ -2492,6 +2492,41 @@
   country: Egypt
   city: Luxor
   tags: [ancient egypt]
+- file: nature/luxor-27.jpg
+  title: "Green Fields, Pale Hills"
+  alt: Bright green fields and palm trees lie below pale desert hills and power lines in warm afternoon light.
+  sub: Countryside
+  country: Egypt
+  city: Luxor
+  tags: [mountains, countryside]
+- file: architecture/luxor-23.jpg
+  title: Wall of Hieroglyphs
+  alt: "A tomb wall is filled with columns of colorful hieroglyphs of birds, figures and cartouches."
+  sub: Ancient Egyptian
+  country: Egypt
+  city: Luxor
+  tags: [ancient egypt, interiors]
+- file: architecture/luxor-24.jpg
+  title: "Hatshepsut's Terraces"
+  alt: "The terraced colonnades of the mortuary temple of Hatshepsut rest below tall sandstone cliffs, with visitors on the ramp."
+  sub: Ancient Egyptian
+  country: Egypt
+  city: Luxor
+  tags: [ancient egypt, street life]
+- file: architecture/luxor-12.jpg
+  title: Balloons over Karnak
+  alt: "Hot air balloons drift in a hazy morning sky above the ruins of Karnak, which are mirrored in the sacred lake."
+  sub: Ancient Egyptian
+  country: Egypt
+  city: Luxor
+  tags: [ancient egypt, reflections]
+- file: architecture/luxor-25.jpg
+  title: Climbing to the Temple
+  alt: Tourists walk along a path toward the terraced temple of Hatshepsut beneath towering limestone cliffs.
+  sub: Ancient Egyptian
+  country: Egypt
+  city: Luxor
+  tags: [ancient egypt, street life, mountains]
 - file: architecture/luxor-17.jpg
   title: Twin Cartouches
   alt: Two painted cartouches with ducks and hieroglyphs are set in a stone lintel.
@@ -2569,41 +2604,6 @@
   country: Egypt
   city: Luxor
   tags: [ancient egypt]
-- file: nature/luxor-27.jpg
-  title: "Green Fields, Pale Hills"
-  alt: Bright green fields and palm trees lie below pale desert hills and power lines in warm afternoon light.
-  sub: Countryside
-  country: Egypt
-  city: Luxor
-  tags: [mountains, countryside]
-- file: architecture/luxor-23.jpg
-  title: Wall of Hieroglyphs
-  alt: "A tomb wall is filled with columns of colorful hieroglyphs of birds, figures and cartouches."
-  sub: Ancient Egyptian
-  country: Egypt
-  city: Luxor
-  tags: [ancient egypt, interiors]
-- file: architecture/luxor-24.jpg
-  title: "Hatshepsut's Terraces"
-  alt: "The terraced colonnades of the mortuary temple of Hatshepsut rest below tall sandstone cliffs, with visitors on the ramp."
-  sub: Ancient Egyptian
-  country: Egypt
-  city: Luxor
-  tags: [ancient egypt, street life]
-- file: architecture/luxor-12.jpg
-  title: Balloons over Karnak
-  alt: "Hot air balloons drift in a hazy morning sky above the ruins of Karnak, which are mirrored in the sacred lake."
-  sub: Ancient Egyptian
-  country: Egypt
-  city: Luxor
-  tags: [ancient egypt, reflections]
-- file: architecture/luxor-25.jpg
-  title: Climbing to the Temple
-  alt: Tourists walk along a path toward the terraced temple of Hatshepsut beneath towering limestone cliffs.
-  sub: Ancient Egyptian
-  country: Egypt
-  city: Luxor
-  tags: [ancient egypt, street life, mountains]
 - file: architecture/luxor-14.jpg
   title: Hieroglyph Panel
   alt: A weathered stone panel with painted ducks and hieroglyphs is shown against a clear sky.
@@ -2676,13 +2676,6 @@
   country: Egypt
   city: Nile
   tags: [boats, rivers, sunset]
-- file: vehicles/nile-13.jpg
-  title: Rowboat Below the Ship
-  alt: A fisherman in a small blue rowboat passes beside the stern of a cream cruise ship on the Nile.
-  sub: Boats
-  country: Egypt
-  city: Nile
-  tags: [boats, rivers, street life]
 - file: architecture/nile-03.jpg
   title: Mosque Beyond the Felucca
   alt: "A felucca sails past a cream-colored mosque with two minarets on the Nile bank, with palms and desert hills behind."
@@ -2690,27 +2683,6 @@
   country: Egypt
   city: Nile
   tags: [mosques, boats, rivers]
-- file: vehicles/nile-08.jpg
-  title: Ship and Bridge in Haze
-  alt: "A blue and white cruise ship passes under a road bridge on the Nile, with dusty haze behind."
-  sub: Boats
-  country: Egypt
-  city: Nile
-  tags: [boats, bridges, rivers]
-- file: vehicles/nile-04.jpg
-  title: Cruise Ship Toward the Bridge
-  alt: A white cruise ship heads up the Nile toward a cable-stayed bridge at golden hour.
-  sub: Boats
-  country: Egypt
-  city: Nile
-  tags: [boats, bridges, rivers]
-- file: vehicles/nile-07.jpg
-  title: Cruise Ship Crossroads
-  alt: Several white Nile cruise ships cross paths on the hazy river.
-  sub: Boats
-  country: Egypt
-  city: Nile
-  tags: [boats, rivers]
 - file: architecture/nile-12.jpg
   title: Along the Barrage
   alt: The long stone barrage with round piers and gantry cabins stretches along the river toward the horizon.
@@ -2725,6 +2697,13 @@
   country: Egypt
   city: Nile
   tags: [rivers, boats]
+- file: vehicles/nile-04.jpg
+  title: Cruise Ship Toward the Bridge
+  alt: A white cruise ship heads up the Nile toward a cable-stayed bridge at golden hour.
+  sub: Boats
+  country: Egypt
+  city: Nile
+  tags: [boats, bridges, rivers]
 - file: places/nile-10.jpg
   title: Moored Boats and Minarets
   alt: Dahabiyas and feluccas crowd a Nile mooring in front of a town with minarets and church towers.
@@ -2754,12 +2733,33 @@
   country: Egypt
   city: Nile
   tags: [trains, desert, rivers, sunset]
+- file: vehicles/nile-13.jpg
+  title: Rowboat Below the Ship
+  alt: A fisherman in a small blue rowboat passes beside the stern of a cream cruise ship on the Nile.
+  sub: Boats
+  country: Egypt
+  city: Nile
+  tags: [boats, rivers, street life]
 - file: places/nile-09.jpg
   title: Feluccas at the Quay
   alt: Feluccas with striped masts and tour boats are moored along the riverfront below apartment blocks.
   country: Egypt
   city: Nile
   tags: [boats, rivers, street life, countryside]
+- file: vehicles/nile-07.jpg
+  title: Cruise Ship Crossroads
+  alt: Several white Nile cruise ships cross paths on the hazy river.
+  sub: Boats
+  country: Egypt
+  city: Nile
+  tags: [boats, rivers]
+- file: vehicles/nile-08.jpg
+  title: Ship and Bridge in Haze
+  alt: "A blue and white cruise ship passes under a road bridge on the Nile, with dusty haze behind."
+  sub: Boats
+  country: Egypt
+  city: Nile
+  tags: [boats, bridges, rivers]
 # London, England
 - file: film/london-038.jpg
   title: Colonnades and Skyline
@@ -2808,13 +2808,6 @@
   country: England
   city: London
   tags: [skyline]
-- file: architecture/london-067.jpg
-  title: Thurloe Square Terrace
-  alt: White stucco terraces with iron balconies line a sunlit Kensington street.
-  sub: "Georgian & Classical"
-  country: England
-  city: London
-  tags: [street life, cars]
 - file: film/london-037.jpg
   title: Naval College Axis
   alt: Twin domed buildings flank a stone path leading to a statue at the Old Royal Naval College.
@@ -2822,34 +2815,13 @@
   country: England
   city: London
   tags: [palaces, statues]
-- file: architecture/london-102.jpg
-  title: Balcony Curves Rising
-  alt: Looking up at a tower of curved grey balconies against a pale blue sky.
-  sub: Modern
-  country: England
-  city: London
-  tags: []
-- file: nature/london-090.jpg
-  title: Lone Tree at Dusk
-  alt: A bare oak stands in a field of bracken under a purple and blue sky.
-  sub: Countryside
-  country: England
-  city: London
-  tags: [countryside]
-- file: architecture/london-051.jpg
-  title: Barbican Lake View
-  alt: "A green pond reflects the Barbican's brick walkways, vaulted roofs, and terraced flats."
-  sub: Modern
-  country: England
-  city: London
-  tags: [reflections, gardens]
-- file: architecture/london-118.jpg
-  title: Whitehall Corner
-  alt: Neoclassical government buildings line an empty Westminster street beneath a leafy branch.
+- file: architecture/london-067.jpg
+  title: Thurloe Square Terrace
+  alt: White stucco terraces with iron balconies line a sunlit Kensington street.
   sub: "Georgian & Classical"
   country: England
   city: London
-  tags: [monuments, street life]
+  tags: [street life, cars]
 - file: film/london-039.jpg
   title: Empty Platform at Dusk
   alt: A curving rail line and a quiet platform with a brick clock tower in the evening light.
@@ -2871,182 +2843,54 @@
   country: England
   city: London
   tags: [skyline, street life]
-- file: architecture/london-101.jpg
-  title: Curving Balconies
-  alt: "Tall residential towers with rounded balconies stand beside glass buildings, with red buses below."
+- file: architecture/london-102.jpg
+  title: Balcony Curves Rising
+  alt: Looking up at a tower of curved grey balconies against a pale blue sky.
   sub: Modern
   country: England
   city: London
-  tags: [skyline, rooftops]
-- file: places/london-069.jpg
-  title: Corner Pub and Taxi
-  alt: A red brick pub with flower boxes and a taxi on a sunny corner.
+  tags: []
+- file: nature/london-090.jpg
+  title: Lone Tree at Dusk
+  alt: A bare oak stands in a field of bracken under a purple and blue sky.
+  sub: Countryside
   country: England
   city: London
-  tags: [street life, cars, flowers]
-- file: places/london-072.jpg
-  title: Evening Street Corner
-  alt: Sunlit white townhouses and parked cars line a Kensington street under a blue sky.
-  country: England
-  city: London
-  tags: [street life, cars]
-- file: architecture/london-141.jpg
-  title: Parliament Reflected
-  alt: The Victoria Tower and Houses of Parliament mirror in the Thames as a plane passes the flag.
-  sub: Gothic
-  country: England
-  city: London
-  tags: [gothic, palaces, reflections, rivers]
-- file: places/london-140.jpg
-  title: Quiet Thames at Dawn
-  alt: Moored boats and tall apartment towers reflect in the calm river under a blue morning sky.
-  country: England
-  city: London
-  tags: [rivers, reflections, boats, skyline, countryside]
-- file: architecture/london-001.jpg
-  title: Diamond Lattice Tower
-  alt: A glass tower wrapped in a white diagonal lattice rises against a deep blue sky above a Docklands Light Railway viaduct.
-  sub: Modern
-  country: England
-  city: London
-  tags: [skyline, trains]
-- file: places/london-002.jpg
-  title: Boardwalk Beside the Dock
-  alt: Walkers stroll along a timber boardwalk beside a dock lined with glass towers and a stacked white apartment block.
-  country: England
-  city: London
-  tags: [skyline, street life, rivers]
-- file: architecture/london-059.jpg
-  title: Painted Row
-  alt: "A row of red, blue, and white stucco houses behind a leafy tree and parked cars."
-  sub: Colourful Terraces
-  country: England
-  city: London
-  tags: [cars]
-- file: architecture/london-130.jpg
-  title: Spires in Sunlight
-  alt: Ornate Gothic pinnacles of the Houses of Parliament catch warm late light against deep blue sky.
-  sub: Gothic
-  country: England
-  city: London
-  tags: [gothic, palaces, sunset]
-- file: film/london-030.jpg
-  title: Gondolas in Silhouette
-  alt: Black cable car cabins hang from their lines against a bright cloudy sky above a riverside walk.
+  tags: [countryside]
+- file: film/london-035.jpg
+  title: Pickup Game at Dusk
+  alt: Players shoot hoops on a fenced court as towers and a cloudy sky fill the background.
   filmSim: Monochrome
   country: England
   city: London
-  tags: [rivers, skyline]
-- file: film/london-142.jpg
-  title: Big Ben Cyclist
-  alt: "A cyclist rides past the Elizabeth Tower, backlit by bright sun, in black and white."
-  filmSim: Monochrome
-  country: England
-  city: London
-  tags: [street life, monuments]
-- file: architecture/london-064.jpg
-  title: Albert Memorial
-  alt: The gilded Albert Memorial with its spire and marble frieze under billowing clouds.
-  sub: Monuments
-  country: England
-  city: London
-  tags: [monuments, statues]
-- file: architecture/london-077.jpg
-  title: Curved White Crescent
-  alt: A curving white terrace of bay windows and balconies under a blue sky.
-  sub: "Georgian & Classical"
-  country: England
-  city: London
-  tags: [doors & windows]
-- file: architecture/london-129.jpg
-  title: Parliament in Golden Light
-  alt: The spires and towers of the Palace of Westminster glow in low sun against a clear blue sky.
-  sub: Gothic
-  cover: true
-  country: England
-  city: London
-  tags: [gothic, palaces, sunset]
-- file: places/london-103.jpg
-  title: Battersea Beyond the Bridge
-  alt: A red bridge with double-decker buses crosses the Thames before the Battersea Power Station chimneys.
-  country: England
-  city: London
-  tags: [rivers, bridges, skyline]
-- file: architecture/london-121.jpg
-  title: Big Ben Behind Bars
-  alt: The Elizabeth Tower rises above iron railings under heavy grey clouds.
-  sub: Gothic
-  country: England
-  city: London
-  tags: [gothic, monuments]
-- file: architecture/london-105.jpg
-  title: Power Station Chimneys
-  alt: The four chimneys of Battersea Power Station rise above the Thames under heavy clouds.
-  sub: Modern
-  country: England
-  city: London
-  tags: [rivers, skyline]
-- file: architecture/london-075.jpg
-  title: Grand White Terrace
-  alt: A long white terrace with columned porches curves along a street as a red bus passes.
-  sub: "Georgian & Classical"
-  country: England
-  city: London
-  tags: [street life, cars]
-- file: places/london-154.jpg
-  title: Umbrellas and Cranes
-  alt: "A red crane rises above the Jas. Smith & Sons umbrella shop and a red bus under a stormy sky."
-  country: England
-  city: London
-  tags: [street life, storms]
-- file: architecture/london-076.jpg
-  title: Columns and Flower Boxes
-  alt: Stone porch columns frame a street of white houses with pink flower boxes.
-  sub: "Georgian & Classical"
-  country: England
-  city: London
-  tags: [street life, doors & windows, flowers]
-- file: places/london-133.jpg
-  title: Shard Down the Street
-  alt: A busy street with a red bus leads toward City towers glowing in late sunlight.
-  country: England
-  city: London
-  tags: [street life, skyline, sunset]
-- file: architecture/london-065.jpg
-  title: Royal Albert Hall Corner
-  alt: The red brick Royal Albert Hall curves beside terracotta mansion blocks under a blue sky.
-  sub: "Victorian & Glasshouses"
-  country: England
-  city: London
-  tags: [street life]
-- file: architecture/london-052.jpg
-  title: Towers Over the Terrace
-  alt: "A tall Barbican tower rises over cantilevered flats, reeds, and a still pond."
+  tags: [street life, skyline]
+- file: architecture/london-051.jpg
+  title: Barbican Lake View
+  alt: "A green pond reflects the Barbican's brick walkways, vaulted roofs, and terraced flats."
   sub: Modern
   country: England
   city: London
   tags: [reflections, gardens]
-- file: nature/london-092.jpg
-  title: Willows by the Stream
-  alt: Golden willows line a narrow stream that reflects the trees and sky.
-  sub: "Lakes & Rivers"
+- file: architecture/london-118.jpg
+  title: Whitehall Corner
+  alt: Neoclassical government buildings line an empty Westminster street beneath a leafy branch.
+  sub: "Georgian & Classical"
   country: England
   city: London
-  tags: [reflections, rivers]
-- file: architecture/london-109.jpg
-  title: Dragon on the Bar
-  alt: A bronze dragon stands on a pedestal before a stone clock tower.
-  sub: Monuments
+  tags: [monuments, street life]
+- file: vehicles/london-007.jpg
+  title: Red Train at the Platform
+  alt: A red and blue Docklands Light Railway train pulls in beside a curved platform canopy with apartment blocks behind.
+  sub: Trains
   country: England
   city: London
-  tags: [statues, monuments, gothic]
-- file: architecture/london-110.jpg
-  title: Stone Towers and Turrets
-  alt: A Gothic Revival stone building with turrets and pointed windows under a pale sky.
-  sub: Gothic
+  tags: [trains]
+- file: places/london-135.jpg
+  title: Capsules in Twilight
+  alt: London Eye capsules and bare branches silhouetted against a peach and blue evening sky.
   country: England
   city: London
-  tags: [gothic, doors & windows]
+  tags: [sunset]
 - file: architecture/london-022.jpg
   title: Spillers Mill
   alt: "A derelict flour mill with faded lettering stands beside a canal under a hazy sky, with new apartment towers behind."
@@ -3082,132 +2926,280 @@
   country: England
   city: London
   tags: [wildlife]
-- file: film/london-035.jpg
-  title: Pickup Game at Dusk
-  alt: Players shoot hoops on a fenced court as towers and a cloudy sky fill the background.
+- file: architecture/london-065.jpg
+  title: Royal Albert Hall Corner
+  alt: The red brick Royal Albert Hall curves beside terracotta mansion blocks under a blue sky.
+  sub: "Victorian & Glasshouses"
+  country: England
+  city: London
+  tags: [street life]
+- file: architecture/london-052.jpg
+  title: Towers Over the Terrace
+  alt: "A tall Barbican tower rises over cantilevered flats, reeds, and a still pond."
+  sub: Modern
+  country: England
+  city: London
+  tags: [reflections, gardens]
+- file: nature/london-092.jpg
+  title: Willows by the Stream
+  alt: Golden willows line a narrow stream that reflects the trees and sky.
+  sub: "Lakes & Rivers"
+  country: England
+  city: London
+  tags: [reflections, rivers]
+- file: architecture/london-109.jpg
+  title: Dragon on the Bar
+  alt: A bronze dragon stands on a pedestal before a stone clock tower.
+  sub: Monuments
+  country: England
+  city: London
+  tags: [statues, monuments, gothic]
+- file: architecture/london-110.jpg
+  title: Stone Towers and Turrets
+  alt: A Gothic Revival stone building with turrets and pointed windows under a pale sky.
+  sub: Gothic
+  country: England
+  city: London
+  tags: [gothic, doors & windows]
+- file: architecture/london-075.jpg
+  title: Grand White Terrace
+  alt: A long white terrace with columned porches curves along a street as a red bus passes.
+  sub: "Georgian & Classical"
+  country: England
+  city: London
+  tags: [street life, cars]
+- file: places/london-154.jpg
+  title: Umbrellas and Cranes
+  alt: "A red crane rises above the Jas. Smith & Sons umbrella shop and a red bus under a stormy sky."
+  country: England
+  city: London
+  tags: [street life, storms]
+- file: architecture/london-130.jpg
+  title: Spires in Sunlight
+  alt: Ornate Gothic pinnacles of the Houses of Parliament catch warm late light against deep blue sky.
+  sub: Gothic
+  country: England
+  city: London
+  tags: [gothic, palaces, sunset]
+- file: film/london-030.jpg
+  title: Gondolas in Silhouette
+  alt: Black cable car cabins hang from their lines against a bright cloudy sky above a riverside walk.
   filmSim: Monochrome
   country: England
   city: London
-  tags: [street life, skyline]
-- file: architecture/london-153.jpg
-  title: Plane Trees and Terrace
-  alt: A tree-lined street of white and red-brick Victorian mansion flats with traffic cones in the foreground.
-  sub: Colourful Terraces
+  tags: [rivers, skyline]
+- file: film/london-142.jpg
+  title: Big Ben Cyclist
+  alt: "A cyclist rides past the Elizabeth Tower, backlit by bright sun, in black and white."
+  filmSim: Monochrome
   country: England
   city: London
-  tags: [street life, doors & windows]
-- file: animals/london-097.jpg
-  title: White Buck Standing Tall
-  alt: A pale fallow buck with antlers stands beside a young deer and a fallen log.
-  sub: Wildlife
+  tags: [street life, monuments]
+- file: architecture/london-077.jpg
+  title: Curved White Crescent
+  alt: A curving white terrace of bay windows and balconies under a blue sky.
+  sub: "Georgian & Classical"
   country: England
   city: London
-  tags: [wildlife]
-- file: animals/london-095.jpg
-  title: Deer at Rest
-  alt: "Fallow deer rest on sunlit grass, with a white deer at the left."
-  sub: Wildlife
+  tags: [doors & windows]
+- file: architecture/london-064.jpg
+  title: Albert Memorial
+  alt: The gilded Albert Memorial with its spire and marble frieze under billowing clouds.
+  sub: Monuments
   country: England
   city: London
-  tags: [wildlife]
-- file: animals/london-096.jpg
-  title: Antlered Buck at Rest
-  alt: A fallow buck with broad antlers lies on the grass among the herd.
-  sub: Wildlife
+  tags: [monuments, statues]
+- file: architecture/london-129.jpg
+  title: Parliament in Golden Light
+  alt: The spires and towers of the Palace of Westminster glow in low sun against a clear blue sky.
+  sub: Gothic
   cover: true
   country: England
   city: London
-  tags: [wildlife]
-- file: animals/london-098.jpg
-  title: Egyptian Goose in Profile
-  alt: "An Egyptian goose stands on grass with its wing folded, showing brown, white and green feathers."
+  tags: [gothic, palaces, sunset]
+- file: places/london-103.jpg
+  title: Battersea Beyond the Bridge
+  alt: A red bridge with double-decker buses crosses the Thames before the Battersea Power Station chimneys.
+  country: England
+  city: London
+  tags: [rivers, bridges, skyline]
+- file: architecture/london-105.jpg
+  title: Power Station Chimneys
+  alt: The four chimneys of Battersea Power Station rise above the Thames under heavy clouds.
+  sub: Modern
+  country: England
+  city: London
+  tags: [rivers, skyline]
+- file: architecture/london-059.jpg
+  title: Painted Row
+  alt: "A row of red, blue, and white stucco houses behind a leafy tree and parked cars."
+  sub: Colourful Terraces
+  country: England
+  city: London
+  tags: [cars]
+- file: places/london-060.jpg
+  title: Cobbled Mews
+  alt: A dark vintage car is parked on a cobbled mews lined with brick and blue houses.
+  country: England
+  city: London
+  tags: [cars, street life, old towns]
+- file: architecture/london-138.jpg
+  title: Glass Giants
+  alt: The Shard appears between curved glass towers and the Oxo Tower in clear blue light.
+  sub: Modern
+  country: England
+  city: London
+  tags: [skyline]
+- file: architecture/london-100.jpg
+  title: Spires Against the Sky
+  alt: Gothic spires and turrets of the Palace of Westminster rise against a blue sky.
+  sub: Gothic
+  country: England
+  city: London
+  tags: [gothic, palaces, monuments]
+- file: places/london-137.jpg
+  title: Dome Across the Thames
+  alt: "The dome of St Paul's rises over the river with moored barges in the foreground at dusk."
+  country: England
+  city: London
+  tags: [skyline, rivers, boats, sunset, countryside]
+- file: places/london-020.jpg
+  title: Royal Docks Panorama
+  alt: "Blue water of the Royal Docks leads toward the Canary Wharf skyline, with old cranes and cable car lines."
+  country: England
+  city: London
+  tags: [skyline, reflections, rivers]
+- file: places/london-025.jpg
+  title: Cable Car Pylon
+  alt: A tall white cable car pylon rises above a DLR train on a viaduct under a streaked blue sky.
+  country: England
+  city: London
+  tags: [trains, skyline]
+- file: architecture/london-139.jpg
+  title: Shard Through the Spire
+  alt: A blurred weathervane frames the Shard in a soft purple evening sky.
+  sub: Modern
+  country: England
+  city: London
+  tags: [skyline, sunset]
+- file: places/london-104.jpg
+  title: Parliament from the River
+  alt: The Victoria Tower and Big Ben rise over the Thames beneath dramatic clouds.
+  country: England
+  city: London
+  tags: [rivers, skyline, gothic, boats]
+- file: places/london-155.jpg
+  title: Victoria Palace
+  alt: The white Victoria Palace Theatre stands at the foot of a tall modern office tower.
+  country: England
+  city: London
+  tags: [street life, skyline]
+- file: places/london-024.jpg
+  title: Dockside Skyline
+  alt: "Cranes, cable car pylons and the Canary Wharf towers rise over a calm blue dock."
+  country: England
+  city: London
+  tags: [skyline, reflections, rivers]
+- file: animals/london-091.jpg
+  title: Coot on Rippled Water
+  alt: A coot with a white bill swims on blue rippling water.
   sub: Birds
   country: England
   city: London
   tags: [birds]
-- file: animals/london-094.jpg
-  title: Herd on the Green
-  alt: A large herd of fallow deer gathers on bright green grass around a fallen branch.
-  sub: Wildlife
+- file: places/london-140.jpg
+  title: Quiet Thames at Dawn
+  alt: Moored boats and tall apartment towers reflect in the calm river under a blue morning sky.
   country: England
   city: London
-  tags: [wildlife]
-- file: architecture/london-132.jpg
-  title: Hall of Statues
-  alt: Marble statues and chandeliers fill a vaulted Gothic hall in the Palace of Westminster.
+  tags: [rivers, reflections, boats, skyline, countryside]
+- file: architecture/london-141.jpg
+  title: Parliament Reflected
+  alt: The Victoria Tower and Houses of Parliament mirror in the Thames as a plane passes the flag.
   sub: Gothic
   country: England
   city: London
-  tags: [gothic, interiors, statues, palaces]
-- file: animals/london-093.jpg
-  title: Fallow Deer Among Trees
-  alt: A pale fallow buck stands with other deer among trees in winter sun.
-  sub: Wildlife
-  country: England
-  city: London
-  tags: [wildlife]
-- file: film/london-032.jpg
-  title: Lift This Way
-  alt: "A lit sign points to the lift on a crowded underground platform, rendered in sepia."
-  filmSim: Sepia
-  country: England
-  city: London
-  tags: [street life, interiors]
-- file: film/london-070.jpg
-  title: Oratory in Sepia
-  alt: "The Brompton Oratory dome and facade beyond a busy junction, in sepia tones."
-  filmSim: Sepia
-  country: England
-  city: London
-  tags: [churches]
-- file: animals/london-099.jpg
-  title: Young Deer Looking Aside
-  alt: A young deer with small antlers looks left while others graze behind.
-  sub: Wildlife
-  country: England
-  city: London
-  tags: [wildlife]
-- file: architecture/london-106.jpg
-  title: Colored Glass Facade
-  alt: "A curving glass facade of tall colored panels in yellow, purple and blue, with a bus below."
+  tags: [gothic, palaces, reflections, rivers]
+- file: architecture/london-001.jpg
+  title: Diamond Lattice Tower
+  alt: A glass tower wrapped in a white diagonal lattice rises against a deep blue sky above a Docklands Light Railway viaduct.
   sub: Modern
   country: England
   city: London
-  tags: [street life]
-- file: vehicles/london-007.jpg
-  title: Red Train at the Platform
-  alt: A red and blue Docklands Light Railway train pulls in beside a curved platform canopy with apartment blocks behind.
-  sub: Trains
+  tags: [skyline, trains]
+- file: places/london-021.jpg
+  title: Cranes and Cable Cars
+  alt: Dockside cranes and houses on the left with the cable car line and towers rising over still water.
   country: England
   city: London
-  tags: [trains]
-- file: places/london-135.jpg
-  title: Capsules in Twilight
-  alt: London Eye capsules and bare branches silhouetted against a peach and blue evening sky.
+  tags: [skyline, reflections, rivers]
+- file: vehicles/london-023.jpg
+  title: Landing at City Airport
+  alt: A jet on final approach over the dock with the airport runway in the distance.
+  sub: Planes
   country: England
   city: London
-  tags: [sunset]
-- file: film/london-143.jpg
-  title: Victoria Tower Crowd
-  alt: Crowds pass beneath the Victoria Tower of Parliament in a warm brown-toned image with traffic signs.
-  filmSim: Sepia
+  tags: [planes, rivers]
+- file: places/london-002.jpg
+  title: Boardwalk Beside the Dock
+  alt: Walkers stroll along a timber boardwalk beside a dock lined with glass towers and a stacked white apartment block.
   country: England
   city: London
-  tags: [street life, gothic]
-- file: architecture/london-112.jpg
-  title: Clock Beyond the Branches
-  alt: "A Gothic stone building with a clock tower, framed by bare tree branches."
+  tags: [skyline, street life, rivers]
+- file: film/london-148.jpg
+  title: Eye at the End of the Street
+  alt: The London Eye rises behind buildings and a parked car on a vivid blue-sky day.
+  filmSim: Velvia
+  country: England
+  city: London
+  tags: [street life, skyline, cars]
+- file: places/london-029.jpg
+  title: Gondola Over the Branches
+  alt: A purple cable car hangs from its line above bare trees and curved apartment towers.
+  country: England
+  city: London
+  tags: []
+- file: architecture/london-076.jpg
+  title: Columns and Flower Boxes
+  alt: Stone porch columns frame a street of white houses with pink flower boxes.
+  sub: "Georgian & Classical"
+  country: England
+  city: London
+  tags: [street life, doors & windows, flowers]
+- file: places/london-133.jpg
+  title: Shard Down the Street
+  alt: A busy street with a red bus leads toward City towers glowing in late sunlight.
+  country: England
+  city: London
+  tags: [street life, skyline, sunset]
+- file: architecture/london-050.jpg
+  title: Barbican Balconies
+  alt: Rows of planted balconies and barrel-vaulted roofs on the Barbican estate above brick arcades.
+  sub: Modern
+  country: England
+  city: London
+  tags: []
+- file: vehicles/london-111.jpg
+  title: Maroon Classic on the Curb
+  alt: A maroon vintage Rolls-Royce is parked in front of a large stone building.
+  sub: Cars
+  country: England
+  city: London
+  tags: [cars]
+- file: architecture/london-108.jpg
+  title: Law Courts Turrets
+  alt: Gothic turrets and a clock tower of the Royal Courts of Justice under an overcast sky.
   sub: Gothic
   country: England
   city: London
-  tags: [gothic]
-- file: film/london-144.jpg
-  title: Taxi Toward the Theatre
-  alt: A black taxi and vans head down a busy street toward the domed London Coliseum tower.
-  filmSim: Classic Chrome
+  tags: [gothic, doors & windows]
+- file: nature/london-082.jpg
+  title: Crimson Tree Reflected
+  alt: A large tree in red and orange autumn leaves reflects in still water.
+  sub: Forest
   country: England
   city: London
-  tags: [street life, cars]
+  tags: [reflections, gardens]
 - file: film/london-147.jpg
   title: Dragon on the Strand
   alt: The Temple Bar dragon crowns a stone pedestal above a street of ornate buildings.
@@ -3229,233 +3221,76 @@
   country: England
   city: London
   tags: [museums]
-- file: nature/london-082.jpg
-  title: Crimson Tree Reflected
-  alt: A large tree in red and orange autumn leaves reflects in still water.
-  sub: Forest
+- file: animals/london-095.jpg
+  title: Deer at Rest
+  alt: "Fallow deer rest on sunlit grass, with a white deer at the left."
+  sub: Wildlife
   country: England
   city: London
-  tags: [reflections, gardens]
-- file: vehicles/london-111.jpg
-  title: Maroon Classic on the Curb
-  alt: A maroon vintage Rolls-Royce is parked in front of a large stone building.
-  sub: Cars
+  tags: [wildlife]
+- file: architecture/london-153.jpg
+  title: Plane Trees and Terrace
+  alt: A tree-lined street of white and red-brick Victorian mansion flats with traffic cones in the foreground.
+  sub: Colourful Terraces
   country: England
   city: London
-  tags: [cars]
-- file: architecture/london-108.jpg
-  title: Law Courts Turrets
-  alt: Gothic turrets and a clock tower of the Royal Courts of Justice under an overcast sky.
-  sub: Gothic
-  country: England
-  city: London
-  tags: [gothic, doors & windows]
-- file: nature/london-122.jpg
-  title: "Autumn at St James's Park"
-  alt: Yellow autumn leaves frame a park lake with ducks and the London Eye rising above the trees.
-  sub: "Lakes & Rivers"
-  country: England
-  city: London
-  tags: [rivers, birds]
-- file: architecture/london-119.jpg
-  title: Reclining Figures
-  alt: Two stone sculptures recline on pedestals before a massive colonnaded government building.
-  sub: Monuments
-  country: England
-  city: London
-  tags: [statues, monuments]
-- file: nature/london-078.jpg
-  title: Park Road to the City
-  alt: A winding path in Richmond Park leads toward the distant London skyline and the Shard.
-  sub: Countryside
-  country: England
-  city: London
-  tags: [skyline]
-- file: architecture/london-117.jpg
-  title: Winged Figure Silhouette
-  alt: A winged statue is silhouetted against a stone government building in black and white.
-  sub: Monuments
-  country: England
-  city: London
-  tags: [statues, monuments]
-- file: architecture/london-126.jpg
-  title: The Shard in Haze
-  alt: The Shard rises through grey haze above London rooftops and office blocks.
+  tags: [street life, doors & windows]
+- file: architecture/london-106.jpg
+  title: Colored Glass Facade
+  alt: "A curving glass facade of tall colored panels in yellow, purple and blue, with a bus below."
   sub: Modern
   country: England
   city: London
-  tags: [skyline]
-- file: places/london-020.jpg
-  title: Royal Docks Panorama
-  alt: "Blue water of the Royal Docks leads toward the Canary Wharf skyline, with old cranes and cable car lines."
+  tags: [street life]
+- file: animals/london-099.jpg
+  title: Young Deer Looking Aside
+  alt: A young deer with small antlers looks left while others graze behind.
+  sub: Wildlife
   country: England
   city: London
-  tags: [skyline, reflections, rivers]
-- file: places/london-024.jpg
-  title: Dockside Skyline
-  alt: "Cranes, cable car pylons and the Canary Wharf towers rise over a calm blue dock."
+  tags: [wildlife]
+- file: film/london-070.jpg
+  title: Oratory in Sepia
+  alt: "The Brompton Oratory dome and facade beyond a busy junction, in sepia tones."
+  filmSim: Sepia
   country: England
   city: London
-  tags: [skyline, reflections, rivers]
-- file: places/london-137.jpg
-  title: Dome Across the Thames
-  alt: "The dome of St Paul's rises over the river with moored barges in the foreground at dusk."
+  tags: [churches]
+- file: animals/london-094.jpg
+  title: Herd on the Green
+  alt: A large herd of fallow deer gathers on bright green grass around a fallen branch.
+  sub: Wildlife
   country: England
   city: London
-  tags: [skyline, rivers, boats, sunset, countryside]
-- file: places/london-029.jpg
-  title: Gondola Over the Branches
-  alt: A purple cable car hangs from its line above bare trees and curved apartment towers.
-  country: England
-  city: London
-  tags: []
-- file: architecture/london-100.jpg
-  title: Spires Against the Sky
-  alt: Gothic spires and turrets of the Palace of Westminster rise against a blue sky.
-  sub: Gothic
-  country: England
-  city: London
-  tags: [gothic, palaces, monuments]
-- file: architecture/london-138.jpg
-  title: Glass Giants
-  alt: The Shard appears between curved glass towers and the Oxo Tower in clear blue light.
-  sub: Modern
-  country: England
-  city: London
-  tags: [skyline]
-- file: places/london-021.jpg
-  title: Cranes and Cable Cars
-  alt: Dockside cranes and houses on the left with the cable car line and towers rising over still water.
-  country: England
-  city: London
-  tags: [skyline, reflections, rivers]
-- file: vehicles/london-023.jpg
-  title: Landing at City Airport
-  alt: A jet on final approach over the dock with the airport runway in the distance.
-  sub: Planes
-  country: England
-  city: London
-  tags: [planes, rivers]
-- file: animals/london-091.jpg
-  title: Coot on Rippled Water
-  alt: A coot with a white bill swims on blue rippling water.
+  tags: [wildlife]
+- file: animals/london-098.jpg
+  title: Egyptian Goose in Profile
+  alt: "An Egyptian goose stands on grass with its wing folded, showing brown, white and green feathers."
   sub: Birds
   country: England
   city: London
   tags: [birds]
-- file: film/london-148.jpg
-  title: Eye at the End of the Street
-  alt: The London Eye rises behind buildings and a parked car on a vivid blue-sky day.
-  filmSim: Velvia
-  country: England
-  city: London
-  tags: [street life, skyline, cars]
-- file: places/london-060.jpg
-  title: Cobbled Mews
-  alt: A dark vintage car is parked on a cobbled mews lined with brick and blue houses.
-  country: England
-  city: London
-  tags: [cars, street life, old towns]
-- file: architecture/london-068.jpg
-  title: Oratory Down the Street
-  alt: The domed Brompton Oratory rises at the end of a street beside red brick houses.
-  sub: "Baroque & Imperial"
-  country: England
-  city: London
-  tags: [churches, cars]
-- file: architecture/london-058.jpg
-  title: Pastel Terraces
-  alt: "Pastel pink, blue, and white townhouses line a Notting Hill street under a cloudy sky."
-  sub: Colourful Terraces
-  country: England
-  city: London
-  tags: [street life, cars]
-- file: architecture/london-074.jpg
-  title: "Museum at the Street's End"
-  alt: The Natural History Museum tower rises beyond trees at the end of a Kensington street.
-  sub: "Victorian & Glasshouses"
-  country: England
-  city: London
-  tags: [museums, street life]
-- file: places/london-155.jpg
-  title: Victoria Palace
-  alt: The white Victoria Palace Theatre stands at the foot of a tall modern office tower.
-  country: England
-  city: London
-  tags: [street life, skyline]
-- file: places/london-104.jpg
-  title: Parliament from the River
-  alt: The Victoria Tower and Big Ben rise over the Thames beneath dramatic clouds.
-  country: England
-  city: London
-  tags: [rivers, skyline, gothic, boats]
-- file: places/london-025.jpg
-  title: Cable Car Pylon
-  alt: A tall white cable car pylon rises above a DLR train on a viaduct under a streaked blue sky.
-  country: England
-  city: London
-  tags: [trains, skyline]
-- file: places/london-028.jpg
-  title: Gondolas and Viaduct
-  alt: Cable car cabins glide above a red DLR train on a viaduct beside a tall white pylon.
-  country: England
-  city: London
-  tags: [trains]
-- file: architecture/london-005.jpg
-  title: Tower Reflected in the Dock
-  alt: "A dark glass tower stands above a dock with a moored yacht, its reflection stretching across calm blue water."
-  sub: Modern
-  country: England
-  city: London
-  tags: [reflections, skyline, boats, countryside]
-- file: architecture/london-139.jpg
-  title: Shard Through the Spire
-  alt: A blurred weathervane frames the Shard in a soft purple evening sky.
-  sub: Modern
-  country: England
-  city: London
-  tags: [skyline, sunset]
-- file: architecture/london-156.jpg
-  title: St Pancras Tower
-  alt: The red-brick Gothic clock tower of St Pancras rises against a deep blue sky.
+- file: architecture/london-132.jpg
+  title: Hall of Statues
+  alt: Marble statues and chandeliers fill a vaulted Gothic hall in the Palace of Westminster.
   sub: Gothic
   country: England
   city: London
-  tags: [gothic, monuments]
-- file: places/london-145.jpg
-  title: Cyclist and City Towers
-  alt: "A cyclist crosses a bridge with City towers beyond, everything washed in deep blue."
+  tags: [gothic, interiors, statues, palaces]
+- file: animals/london-093.jpg
+  title: Fallow Deer Among Trees
+  alt: A pale fallow buck stands with other deer among trees in winter sun.
+  sub: Wildlife
   country: England
   city: London
-  tags: [skyline, rivers, street life]
-- file: vehicles/london-026.jpg
-  title: Jet Above the Gondola
-  alt: An airliner crosses a clear blue sky above a lone cable car hanging on its line.
-  sub: Planes
+  tags: [wildlife]
+- file: film/london-032.jpg
+  title: Lift This Way
+  alt: "A lit sign points to the lift on a crowded underground platform, rendered in sepia."
+  filmSim: Sepia
   country: England
   city: London
-  tags: [planes]
-- file: architecture/london-003.jpg
-  title: Balconies Against Blue
-  alt: Looking up at white-edged balconies on a tall apartment tower under a saturated blue sky.
-  sub: Modern
-  country: England
-  city: London
-  tags: [skyline]
-- file: architecture/london-048.jpg
-  title: Gherkin and Spire
-  alt: The glass Gherkin tower rises behind a small stone church tower under a blue sky.
-  sub: Modern
-  country: England
-  city: London
-  tags: [skyline]
-- file: architecture/london-006.jpg
-  title: Striped Towers
-  alt: Two tall apartment towers with horizontal balcony bands rise against a clear blue sky.
-  sub: Modern
-  country: England
-  city: London
-  tags: [skyline]
+  tags: [street life, interiors]
 - file: film/london-041.jpg
   title: Blur at the Platform
   alt: "A blurred train rushes past a lone figure standing on a dim station platform, in black and white."
@@ -3550,30 +3385,41 @@
   country: England
   city: London
   tags: [street life, trains]
-- file: architecture/london-047.jpg
-  title: Pipes and Leaves
-  alt: "Exposed pipes and stair towers climb the Lloyd's building, with fresh spring leaves at the right."
+- file: places/london-072.jpg
+  title: Evening Street Corner
+  alt: Sunlit white townhouses and parked cars line a Kensington street under a blue sky.
+  country: England
+  city: London
+  tags: [street life, cars]
+- file: places/london-069.jpg
+  title: Corner Pub and Taxi
+  alt: A red brick pub with flower boxes and a taxi on a sunny corner.
+  country: England
+  city: London
+  tags: [street life, cars, flowers]
+- file: architecture/london-101.jpg
+  title: Curving Balconies
+  alt: "Tall residential towers with rounded balconies stand beside glass buildings, with red buses below."
   sub: Modern
   country: England
   city: London
-  tags: []
-- file: architecture/london-063.jpg
-  title: Avenue to the Memorial
-  alt: A grassy avenue between tall trees leads to the Albert Memorial in the distance.
-  sub: Monuments
+  tags: [skyline, rooftops]
+- file: places/london-056.jpg
+  title: Towers at Dusk
+  alt: Glass office towers glow in the dusk beyond dark Barbican concrete and trees.
   country: England
   city: London
-  tags: [monuments]
-- file: architecture/london-049.jpg
-  title: Concrete Tower and Autumn
-  alt: A Barbican tower rises above terraced concrete blocks and autumn trees.
-  sub: Modern
+  tags: [skyline, night]
+- file: architecture/london-151.jpg
+  title: Curving Mansion Block
+  alt: A curving Victorian terracotta block with turrets and bay windows rises beside a palm.
+  sub: "Victorian & Glasshouses"
   country: England
   city: London
-  tags: []
-- file: vehicles/london-089.jpg
-  title: Waiting at the Platform
-  alt: A South Western Railway train stands alongside a platform at dusk.
+  tags: [doors & windows]
+- file: vehicles/london-125.jpg
+  title: Rails at Waterloo
+  alt: "Passenger trains stand at platforms beneath a steel and glass canopy, seen from high above."
   sub: Trains
   country: England
   city: London
@@ -3585,66 +3431,6 @@
   country: England
   city: London
   tags: [gardens]
-- file: vehicles/london-125.jpg
-  title: Rails at Waterloo
-  alt: "Passenger trains stand at platforms beneath a steel and glass canopy, seen from high above."
-  sub: Trains
-  country: England
-  city: London
-  tags: [trains]
-- file: architecture/london-151.jpg
-  title: Curving Mansion Block
-  alt: A curving Victorian terracotta block with turrets and bay windows rises beside a palm.
-  sub: "Victorian & Glasshouses"
-  country: England
-  city: London
-  tags: [doors & windows]
-- file: architecture/london-124.jpg
-  title: Riverside Tower Block
-  alt: "A tiled mid-century tower block stands on columns beside the Thames, seen from above."
-  sub: Modern
-  country: England
-  city: London
-  tags: [rooftops]
-- file: places/london-013.jpg
-  title: Platform Signs
-  alt: "Directional signs for the Jubilee line, buses and platforms hang over a station concourse with red apartment blocks beyond."
-  country: England
-  city: London
-  tags: [street life]
-- file: places/london-056.jpg
-  title: Towers at Dusk
-  alt: Glass office towers glow in the dusk beyond dark Barbican concrete and trees.
-  country: England
-  city: London
-  tags: [skyline, night]
-- file: architecture/london-004.jpg
-  title: Spiral Tower and Autumn Leaves
-  alt: "A rounded tower of staggered balconies seen from below, framed by golden autumn leaves."
-  sub: Modern
-  country: England
-  city: London
-  tags: [skyline]
-- file: nature/london-079.jpg
-  title: Avenue of Oaks
-  alt: A grassy path runs between rows of autumn oak trees under a blue sky.
-  sub: Forest
-  country: England
-  city: London
-  tags: []
-- file: architecture/london-050.jpg
-  title: Barbican Balconies
-  alt: Rows of planted balconies and barrel-vaulted roofs on the Barbican estate above brick arcades.
-  sub: Modern
-  country: England
-  city: London
-  tags: []
-- file: places/london-150.jpg
-  title: Underground Sign Above
-  alt: A red roundel Underground sign hangs from a building beneath trees and a cloudy sky.
-  country: England
-  city: London
-  tags: [street life]
 - file: architecture/london-055.jpg
   title: Balcony Silhouettes
   alt: Dark concrete balconies of a Barbican tower form a jagged silhouette against stormy clouds.
@@ -3652,16 +3438,146 @@
   country: England
   city: London
   tags: [storms]
-- file: places/london-061.jpg
-  title: Mews Corner
-  alt: "A narrow brick mews with a red scooter, climbing wisteria, and a blue door."
+- file: vehicles/london-089.jpg
+  title: Waiting at the Platform
+  alt: A South Western Railway train stands alongside a platform at dusk.
+  sub: Trains
   country: England
   city: London
-  tags: [street life, doors & windows]
-- file: nature/london-011.jpg
-  title: Pink Sky Through the Branches
-  alt: Bare tree branches silhouetted against a pastel pink and blue dusk sky.
-  sub: "Skies & Weather"
+  tags: [trains]
+- file: places/london-013.jpg
+  title: Platform Signs
+  alt: "Directional signs for the Jubilee line, buses and platforms hang over a station concourse with red apartment blocks beyond."
+  country: England
+  city: London
+  tags: [street life]
+- file: architecture/london-049.jpg
+  title: Concrete Tower and Autumn
+  alt: A Barbican tower rises above terraced concrete blocks and autumn trees.
+  sub: Modern
+  country: England
+  city: London
+  tags: []
+- file: architecture/london-063.jpg
+  title: Avenue to the Memorial
+  alt: A grassy avenue between tall trees leads to the Albert Memorial in the distance.
+  sub: Monuments
+  country: England
+  city: London
+  tags: [monuments]
+- file: nature/london-079.jpg
+  title: Avenue of Oaks
+  alt: A grassy path runs between rows of autumn oak trees under a blue sky.
+  sub: Forest
+  country: England
+  city: London
+  tags: []
+- file: film/london-143.jpg
+  title: Victoria Tower Crowd
+  alt: Crowds pass beneath the Victoria Tower of Parliament in a warm brown-toned image with traffic signs.
+  filmSim: Sepia
+  country: England
+  city: London
+  tags: [street life, gothic]
+- file: architecture/london-112.jpg
+  title: Clock Beyond the Branches
+  alt: "A Gothic stone building with a clock tower, framed by bare tree branches."
+  sub: Gothic
+  country: England
+  city: London
+  tags: [gothic]
+- file: film/london-144.jpg
+  title: Taxi Toward the Theatre
+  alt: A black taxi and vans head down a busy street toward the domed London Coliseum tower.
+  filmSim: Classic Chrome
+  country: England
+  city: London
+  tags: [street life, cars]
+- file: places/london-014.jpg
+  title: Window Seat View
+  alt: "Through a train window, tower blocks and an electricity pylon appear behind a priority seating sign."
+  country: England
+  city: London
+  tags: [trains, interiors]
+- file: animals/london-097.jpg
+  title: White Buck Standing Tall
+  alt: A pale fallow buck with antlers stands beside a young deer and a fallen log.
+  sub: Wildlife
+  country: England
+  city: London
+  tags: [wildlife]
+- file: places/london-015.jpg
+  title: Inside the Carriage
+  alt: Green handrails and sliding doors inside a Docklands Light Railway carriage under bright strip lights.
+  country: England
+  city: London
+  tags: [trains, interiors]
+- file: animals/london-096.jpg
+  title: Antlered Buck at Rest
+  alt: A fallow buck with broad antlers lies on the grass among the herd.
+  sub: Wildlife
+  cover: true
+  country: England
+  city: London
+  tags: [wildlife]
+- file: architecture/london-047.jpg
+  title: Pipes and Leaves
+  alt: "Exposed pipes and stair towers climb the Lloyd's building, with fresh spring leaves at the right."
+  sub: Modern
+  country: England
+  city: London
+  tags: []
+- file: architecture/london-006.jpg
+  title: Striped Towers
+  alt: Two tall apartment towers with horizontal balcony bands rise against a clear blue sky.
+  sub: Modern
+  country: England
+  city: London
+  tags: [skyline]
+- file: architecture/london-156.jpg
+  title: St Pancras Tower
+  alt: The red-brick Gothic clock tower of St Pancras rises against a deep blue sky.
+  sub: Gothic
+  country: England
+  city: London
+  tags: [gothic, monuments]
+- file: places/london-145.jpg
+  title: Cyclist and City Towers
+  alt: "A cyclist crosses a bridge with City towers beyond, everything washed in deep blue."
+  country: England
+  city: London
+  tags: [skyline, rivers, street life]
+- file: architecture/london-005.jpg
+  title: Tower Reflected in the Dock
+  alt: "A dark glass tower stands above a dock with a moored yacht, its reflection stretching across calm blue water."
+  sub: Modern
+  country: England
+  city: London
+  tags: [reflections, skyline, boats, countryside]
+- file: places/london-028.jpg
+  title: Gondolas and Viaduct
+  alt: Cable car cabins glide above a red DLR train on a viaduct beside a tall white pylon.
+  country: England
+  city: London
+  tags: [trains]
+- file: architecture/london-058.jpg
+  title: Pastel Terraces
+  alt: "Pastel pink, blue, and white townhouses line a Notting Hill street under a cloudy sky."
+  sub: Colourful Terraces
+  country: England
+  city: London
+  tags: [street life, cars]
+- file: architecture/london-068.jpg
+  title: Oratory Down the Street
+  alt: The domed Brompton Oratory rises at the end of a street beside red brick houses.
+  sub: "Baroque & Imperial"
+  country: England
+  city: London
+  tags: [churches, cars]
+- file: architecture/london-012.jpg
+  title: Observatory at Dusk
+  alt: The silhouetted turrets and time ball of the Royal Observatory stand against a pastel evening sky.
+  sub: Monuments
   country: England
   city: London
   tags: [sunset]
@@ -3672,47 +3588,41 @@
   country: England
   city: London
   tags: [birds, skyline]
-- file: architecture/london-012.jpg
-  title: Observatory at Dusk
-  alt: The silhouetted turrets and time ball of the Royal Observatory stand against a pastel evening sky.
-  sub: Monuments
-  country: England
-  city: London
-  tags: [sunset]
-- file: nature/london-083.jpg
-  title: Cluster of Toadstools
-  alt: A dense cluster of small brown mushrooms grows from grass beside a mossy trunk.
-  sub: Forest
-  country: England
-  city: London
-  tags: []
-- file: nature/london-080.jpg
-  title: Reeds by the Pond
-  alt: Golden reeds in the foreground with a pond and distant autumn trees beyond.
+- file: nature/london-122.jpg
+  title: "Autumn at St James's Park"
+  alt: Yellow autumn leaves frame a park lake with ducks and the London Eye rising above the trees.
   sub: "Lakes & Rivers"
   country: England
   city: London
-  tags: []
-- file: places/london-088.jpg
-  title: Victorian Street in Sunlight
-  alt: Parked cars line a street of gabled brick houses under a blue sky with clouds.
+  tags: [rivers, birds]
+- file: architecture/london-119.jpg
+  title: Reclining Figures
+  alt: Two stone sculptures recline on pedestals before a massive colonnaded government building.
+  sub: Monuments
   country: England
   city: London
-  tags: [street life, cars, doors & windows]
-- file: architecture/london-152.jpg
-  title: Courtyard Colonnade
-  alt: People sit on benches in a garden in front of a grand stone building with a sculpted pediment.
-  sub: "Georgian & Classical"
+  tags: [statues, monuments]
+- file: nature/london-078.jpg
+  title: Park Road to the City
+  alt: A winding path in Richmond Park leads toward the distant London skyline and the Shard.
+  sub: Countryside
   country: England
   city: London
-  tags: [street life]
-- file: architecture/london-115.jpg
-  title: Westminster Facade
-  alt: The long Gothic facade of the Palace of Westminster under an overcast sky.
-  sub: Gothic
+  tags: [skyline]
+- file: architecture/london-126.jpg
+  title: The Shard in Haze
+  alt: The Shard rises through grey haze above London rooftops and office blocks.
+  sub: Modern
   country: England
   city: London
-  tags: [gothic, palaces]
+  tags: [skyline]
+- file: architecture/london-117.jpg
+  title: Winged Figure Silhouette
+  alt: A winged statue is silhouetted against a stone government building in black and white.
+  sub: Monuments
+  country: England
+  city: London
+  tags: [statues, monuments]
 - file: places/london-123.jpg
   title: Down The Mall
   alt: "Black taxis drive toward the Victoria Memorial and Buckingham Palace along a wet, leaf-strewn road."
@@ -3740,10 +3650,84 @@
   country: England
   city: London
   tags: []
+- file: architecture/london-115.jpg
+  title: Westminster Facade
+  alt: The long Gothic facade of the Palace of Westminster under an overcast sky.
+  sub: Gothic
+  country: England
+  city: London
+  tags: [gothic, palaces]
+- file: architecture/london-152.jpg
+  title: Courtyard Colonnade
+  alt: People sit on benches in a garden in front of a grand stone building with a sculpted pediment.
+  sub: "Georgian & Classical"
+  country: England
+  city: London
+  tags: [street life]
+- file: nature/london-083.jpg
+  title: Cluster of Toadstools
+  alt: A dense cluster of small brown mushrooms grows from grass beside a mossy trunk.
+  sub: Forest
+  country: England
+  city: London
+  tags: []
+- file: nature/london-080.jpg
+  title: Reeds by the Pond
+  alt: Golden reeds in the foreground with a pond and distant autumn trees beyond.
+  sub: "Lakes & Rivers"
+  country: England
+  city: London
+  tags: []
+- file: places/london-088.jpg
+  title: Victorian Street in Sunlight
+  alt: Parked cars line a street of gabled brick houses under a blue sky with clouds.
+  country: England
+  city: London
+  tags: [street life, cars, doors & windows]
+- file: architecture/london-121.jpg
+  title: Big Ben Behind Bars
+  alt: The Elizabeth Tower rises above iron railings under heavy grey clouds.
+  sub: Gothic
+  country: England
+  city: London
+  tags: [gothic, monuments]
+- file: architecture/london-074.jpg
+  title: "Museum at the Street's End"
+  alt: The Natural History Museum tower rises beyond trees at the end of a Kensington street.
+  sub: "Victorian & Glasshouses"
+  country: England
+  city: London
+  tags: [museums, street life]
 - file: nature/london-084.jpg
   title: Open Parkland Sky
   alt: Rough parkland grass under towering white clouds with trees on the horizon.
   sub: Countryside
+  country: England
+  city: London
+  tags: []
+- file: nature/london-011.jpg
+  title: Pink Sky Through the Branches
+  alt: Bare tree branches silhouetted against a pastel pink and blue dusk sky.
+  sub: "Skies & Weather"
+  country: England
+  city: London
+  tags: [sunset]
+- file: places/london-061.jpg
+  title: Mews Corner
+  alt: "A narrow brick mews with a red scooter, climbing wisteria, and a blue door."
+  country: England
+  city: London
+  tags: [street life, doors & windows]
+- file: places/london-150.jpg
+  title: Underground Sign Above
+  alt: A red roundel Underground sign hangs from a building beneath trees and a cloudy sky.
+  country: England
+  city: London
+  tags: [street life]
+- file: architecture/london-054.jpg
+  title: Tower Through Glass
+  alt: "A Barbican tower with jagged balconies stands against a gray sky, seen from a window."
+  sub: Modern
   country: England
   city: London
   tags: []
@@ -3754,6 +3738,41 @@
   country: England
   city: London
   tags: [wildlife]
+- file: architecture/london-124.jpg
+  title: Riverside Tower Block
+  alt: "A tiled mid-century tower block stands on columns beside the Thames, seen from above."
+  sub: Modern
+  country: England
+  city: London
+  tags: [rooftops]
+- file: architecture/london-004.jpg
+  title: Spiral Tower and Autumn Leaves
+  alt: "A rounded tower of staggered balconies seen from below, framed by golden autumn leaves."
+  sub: Modern
+  country: England
+  city: London
+  tags: [skyline]
+- file: architecture/london-048.jpg
+  title: Gherkin and Spire
+  alt: The glass Gherkin tower rises behind a small stone church tower under a blue sky.
+  sub: Modern
+  country: England
+  city: London
+  tags: [skyline]
+- file: architecture/london-003.jpg
+  title: Balconies Against Blue
+  alt: Looking up at white-edged balconies on a tall apartment tower under a saturated blue sky.
+  sub: Modern
+  country: England
+  city: London
+  tags: [skyline]
+- file: vehicles/london-026.jpg
+  title: Jet Above the Gondola
+  alt: An airliner crosses a clear blue sky above a lone cable car hanging on its line.
+  sub: Planes
+  country: England
+  city: London
+  tags: [planes]
 - file: animals/london-085.jpg
   title: Deer Resting in the Grass
   alt: Several red deer lie in tall grass beneath a large tree.
@@ -3761,43 +3780,10 @@
   country: England
   city: London
   tags: [wildlife]
-- file: places/london-014.jpg
-  title: Window Seat View
-  alt: "Through a train window, tower blocks and an electricity pylon appear behind a priority seating sign."
-  country: England
-  city: London
-  tags: [trains, interiors]
-- file: places/london-015.jpg
-  title: Inside the Carriage
-  alt: Green handrails and sliding doors inside a Docklands Light Railway carriage under bright strip lights.
-  country: England
-  city: London
-  tags: [trains, interiors]
-- file: architecture/london-054.jpg
-  title: Tower Through Glass
-  alt: "A Barbican tower with jagged balconies stands against a gray sky, seen from a window."
-  sub: Modern
-  country: England
-  city: London
-  tags: []
 # Oxford, England
 - file: architecture/oxford-09.jpg
   title: Tom Tower at Dusk
   alt: Tom Tower rises over the arched cloisters and green lawn of Tom Quad in soft evening light.
-  sub: Gothic
-  country: England
-  city: Oxford
-  tags: [gothic, gardens]
-- file: architecture/oxford-05.jpg
-  title: Christ Church from the Meadow
-  alt: "Christ Church's pinnacled hall and towers rise behind old stone cottages under a blue sky."
-  sub: Gothic
-  country: England
-  city: Oxford
-  tags: [gothic, countryside]
-- file: architecture/oxford-08.jpg
-  title: Tom Quad Afternoon
-  alt: Tom Tower and the cloisters of Tom Quad glow in low sun beside a green lawn under a deep blue sky.
   sub: Gothic
   country: England
   city: Oxford
@@ -3809,20 +3795,6 @@
   country: England
   city: Oxford
   tags: [museums]
-- file: architecture/oxford-04.jpg
-  title: College Rooftops
-  alt: "Gothic pinnacles, timbered gables and a carved window cluster above trees under a pale cloudy sky."
-  sub: Gothic
-  country: England
-  city: Oxford
-  tags: [gothic, rooftops]
-- file: architecture/oxford-02.jpg
-  title: Tower of the Five Orders
-  alt: A tall ornate stone gatehouse tower with pinnacles and carved statues rises against a cloudy sky.
-  sub: Gothic
-  country: England
-  city: Oxford
-  tags: [gothic, statues]
 - file: architecture/oxford-01.jpg
   title: Under the Bridge of Sighs
   alt: The covered Bridge of Sighs arches over a street in Oxford with pedestrians and a van below.
@@ -3830,13 +3802,13 @@
   country: England
   city: Oxford
   tags: [bridges, street life]
-- file: architecture/oxford-06.jpg
-  title: Lantern and Fan Vault
-  alt: An ornate lantern stands before a staircase and a ribbed fan-vaulted ceiling inside Christ Church.
+- file: architecture/oxford-02.jpg
+  title: Tower of the Five Orders
+  alt: A tall ornate stone gatehouse tower with pinnacles and carved statues rises against a cloudy sky.
   sub: Gothic
   country: England
   city: Oxford
-  tags: [gothic, interiors]
+  tags: [gothic, statues]
 - file: architecture/oxford-10.jpg
   title: Christ Church Cathedral Nave
   alt: The Norman nave and vaulted ceiling of Christ Church Cathedral frame a rose window and candle lamps.
@@ -3850,6 +3822,34 @@
   country: England
   city: Oxford
   tags: [interiors, street life]
+- file: architecture/oxford-06.jpg
+  title: Lantern and Fan Vault
+  alt: An ornate lantern stands before a staircase and a ribbed fan-vaulted ceiling inside Christ Church.
+  sub: Gothic
+  country: England
+  city: Oxford
+  tags: [gothic, interiors]
+- file: architecture/oxford-04.jpg
+  title: College Rooftops
+  alt: "Gothic pinnacles, timbered gables and a carved window cluster above trees under a pale cloudy sky."
+  sub: Gothic
+  country: England
+  city: Oxford
+  tags: [gothic, rooftops]
+- file: architecture/oxford-08.jpg
+  title: Tom Quad Afternoon
+  alt: Tom Tower and the cloisters of Tom Quad glow in low sun beside a green lawn under a deep blue sky.
+  sub: Gothic
+  country: England
+  city: Oxford
+  tags: [gothic, gardens]
+- file: architecture/oxford-05.jpg
+  title: Christ Church from the Meadow
+  alt: "Christ Church's pinnacled hall and towers rise behind old stone cottages under a blue sky."
+  sub: Gothic
+  country: England
+  city: Oxford
+  tags: [gothic, countryside]
 # Surrey Hills, England
 - file: architecture/surrey-hills-10.jpg
   title: Timbers Beside the Moat
@@ -3872,13 +3872,6 @@
   country: England
   city: Surrey Hills
   tags: []
-- file: nature/surrey-hills-05.jpg
-  title: Oast Houses in the Haze
-  alt: "Oast houses and farm buildings sit among trees in a hazy green valley, seen from a hillside pasture."
-  sub: Countryside
-  country: England
-  city: Surrey Hills
-  tags: [rooftops, countryside, old towns]
 - file: animals/surrey-hills-03.jpg
   title: White Deer on the Path
   alt: "A pale fallow deer bounds across a dirt path through bare winter trees, with a darker deer nearby."
@@ -3886,6 +3879,13 @@
   country: England
   city: Surrey Hills
   tags: [wildlife]
+- file: architecture/surrey-hills-11.jpg
+  title: Chimney and Copper Beech
+  alt: A tall brick chimney and scalloped tile gable rise behind a copper beech hedge and bare branches.
+  sub: "Castles & Country Houses"
+  country: England
+  city: Surrey Hills
+  tags: [rooftops]
 - file: animals/surrey-hills-08.jpg
   title: Goats in the Brambles
   alt: "A group of long-haired golden goats browse among brambles on a green hillside, two in sharp focus in front."
@@ -3893,6 +3893,20 @@
   country: England
   city: Surrey Hills
   tags: [wildlife, countryside]
+- file: nature/surrey-hills-06.jpg
+  title: Grazing Above the Weald
+  alt: "Cattle and sheep graze on green hillside pastures stretching to a distant haze, with cut logs in the foreground."
+  sub: Countryside
+  country: England
+  city: Surrey Hills
+  tags: [countryside]
+- file: nature/surrey-hills-05.jpg
+  title: Oast Houses in the Haze
+  alt: "Oast houses and farm buildings sit among trees in a hazy green valley, seen from a hillside pasture."
+  sub: Countryside
+  country: England
+  city: Surrey Hills
+  tags: [rooftops, countryside, old towns]
 - file: animals/surrey-hills-07.jpg
   title: Shaggy Goat Strolling
   alt: A shaggy golden-brown goat walks across a bright green field with bare trees behind.
@@ -3907,20 +3921,6 @@
   country: England
   city: Surrey Hills
   tags: [rooftops, street life, old towns]
-- file: architecture/surrey-hills-11.jpg
-  title: Chimney and Copper Beech
-  alt: A tall brick chimney and scalloped tile gable rise behind a copper beech hedge and bare branches.
-  sub: "Castles & Country Houses"
-  country: England
-  city: Surrey Hills
-  tags: [rooftops]
-- file: nature/surrey-hills-06.jpg
-  title: Grazing Above the Weald
-  alt: "Cattle and sheep graze on green hillside pastures stretching to a distant haze, with cut logs in the foreground."
-  sub: Countryside
-  country: England
-  city: Surrey Hills
-  tags: [countryside]
 - file: nature/surrey-hills-01.jpg
   title: Pasture Beneath the Woods
   alt: "Green pasture dotted with molehills below a dark wooded hillside, with dry brown bracken in the foreground and a pale overcast sky."
@@ -3936,13 +3936,6 @@
   country: England
   city: Windsor
   tags: [castles, street life]
-- file: architecture/windsor-11.jpg
-  title: Castle Corner Tower
-  alt: Crenellated towers and tall Gothic windows on a corner of Windsor Castle above a lawn.
-  sub: "Castles & Country Houses"
-  country: England
-  city: Windsor
-  tags: [castles]
 - file: vehicles/windsor-13.jpg
   title: Jumbo at Dusk
   alt: "A four-engine British Airways jet climbing through a purple evening sky, with leaves in the corner."
@@ -3950,6 +3943,13 @@
   country: England
   city: Windsor
   tags: [planes]
+- file: architecture/windsor-11.jpg
+  title: Castle Corner Tower
+  alt: Crenellated towers and tall Gothic windows on a corner of Windsor Castle above a lawn.
+  sub: "Castles & Country Houses"
+  country: England
+  city: Windsor
+  tags: [castles]
 - file: architecture/windsor-02.jpg
   title: Round Tower Wall
   alt: A massive curved flint tower and castle wall rising above a grassy bank under a grey sky.
@@ -3957,13 +3957,6 @@
   country: England
   city: Windsor
   tags: [castles]
-- file: architecture/windsor-03.jpg
-  title: Norman Gate Garden
-  alt: The towers of the Norman Gate above a garden with a brick path and a bench.
-  sub: "Castles & Country Houses"
-  country: England
-  city: Windsor
-  tags: [castles, gardens]
 - file: vehicles/windsor-12.jpg
   title: Plane in the Gloom
   alt: A dark silhouette of an airliner banking through a heavy grey sky.
@@ -3978,6 +3971,13 @@
   country: England
   city: Windsor
   tags: [trains, castles, night]
+- file: architecture/windsor-03.jpg
+  title: Norman Gate Garden
+  alt: The towers of the Norman Gate above a garden with a brick path and a bench.
+  sub: "Castles & Country Houses"
+  country: England
+  city: Windsor
+  tags: [castles, gardens]
 - file: architecture/windsor-10.jpg
   title: Guard at the Archway
   alt: A guardsman in a red tunic and bearskin stepping beside a stone gateway.
@@ -3985,20 +3985,6 @@
   country: England
   city: Windsor
   tags: [castles, street life, doors & windows]
-- file: architecture/windsor-04.jpg
-  title: Hammerbeam and Heraldry
-  alt: "A carved timber roof of St George's Hall painted with rows of heraldic shields."
-  sub: "Castles & Country Houses"
-  country: England
-  city: Windsor
-  tags: [castles, interiors]
-- file: architecture/windsor-05.jpg
-  title: Chandeliers and Portraits
-  alt: Gilded coffered ceiling with crystal chandeliers and portraits on a patterned wall inside Windsor Castle.
-  sub: "Castles & Country Houses"
-  country: England
-  city: Windsor
-  tags: [castles, interiors]
 - file: architecture/windsor-06.jpg
   title: Armory Vault
   alt: "Fan-vaulted ceiling above a salmon wall of swords and pikes arranged in patterns, with a marble statue below."
@@ -4006,16 +3992,30 @@
   country: England
   city: Windsor
   tags: [interiors, castles, statues]
-- file: architecture/windsor-08.jpg
-  title: Knight in the Dark
-  alt: An armored rider on a balcony in a dimly lit hall with flags and crossed halberds.
+- file: architecture/windsor-05.jpg
+  title: Chandeliers and Portraits
+  alt: Gilded coffered ceiling with crystal chandeliers and portraits on a patterned wall inside Windsor Castle.
+  sub: "Castles & Country Houses"
+  country: England
+  city: Windsor
+  tags: [castles, interiors]
+- file: architecture/windsor-07.jpg
+  title: Knight in the Arch
+  alt: "A suit of armor on horseback beneath a Gothic arch, with weapons displayed on the walls."
   sub: "Castles & Country Houses"
   country: England
   city: Windsor
   tags: [interiors, castles]
-- file: architecture/windsor-07.jpg
-  title: Knight in the Arch
-  alt: "A suit of armor on horseback beneath a Gothic arch, with weapons displayed on the walls."
+- file: architecture/windsor-04.jpg
+  title: Hammerbeam and Heraldry
+  alt: "A carved timber roof of St George's Hall painted with rows of heraldic shields."
+  sub: "Castles & Country Houses"
+  country: England
+  city: Windsor
+  tags: [castles, interiors]
+- file: architecture/windsor-08.jpg
+  title: Knight in the Dark
+  alt: An armored rider on a balcony in a dimly lit hall with flags and crossed halberds.
   sub: "Castles & Country Houses"
   country: England
   city: Windsor
@@ -4192,6 +4192,13 @@
   country: Germany
   city: Berlin
   tags: [skyline, rooftops]
+- file: architecture/berlin-08.jpg
+  title: Bundesrat Facade
+  alt: "The neoclassical Bundesrat building with a pediment, columns, flags, and an iron fence in front."
+  sub: "Georgian & Classical"
+  country: Germany
+  city: Berlin
+  tags: [street life, doors & windows]
 - file: architecture/berlin-21.jpg
   title: Brandenburg Gate at Dusk
   alt: The Brandenburg Gate and its bronze chariot glow against heavy storm clouds.
@@ -4213,13 +4220,6 @@
   country: Germany
   city: Berlin
   tags: [monuments, skyline]
-- file: architecture/berlin-08.jpg
-  title: Bundesrat Facade
-  alt: "The neoclassical Bundesrat building with a pediment, columns, flags, and an iron fence in front."
-  sub: "Georgian & Classical"
-  country: Germany
-  city: Berlin
-  tags: [street life, doors & windows]
 - file: architecture/berlin-10.jpg
   title: Tempelhof Stonework
   alt: The stone wall of the Tempelhof building with long rows of windows and a faceted dome on the roof.
@@ -4266,13 +4266,6 @@
   country: Germany
   city: Berlin
   tags: [interiors, churches]
-- file: architecture/berlin-14.jpg
-  title: Cathedral Altar Glow
-  alt: Stained glass windows and gilded details glow in the dim apse of Berlin Cathedral.
-  sub: "Churches & Cathedrals"
-  country: Germany
-  city: Berlin
-  tags: [interiors, churches]
 - file: architecture/berlin-22.jpg
   title: Gate Under Storm Clouds
   alt: The Brandenburg Gate stands against dark storm clouds as a crowd gathers at its base.
@@ -4280,6 +4273,13 @@
   country: Germany
   city: Berlin
   tags: [monuments, night, street life, storms]
+- file: architecture/berlin-14.jpg
+  title: Cathedral Altar Glow
+  alt: Stained glass windows and gilded details glow in the dim apse of Berlin Cathedral.
+  sub: "Churches & Cathedrals"
+  country: Germany
+  city: Berlin
+  tags: [interiors, churches]
 - file: architecture/berlin-03.jpg
   title: Reichstag Entrance
   alt: "The columned entrance of the Reichstag with flags in front, seen at an angle under a hazy blue sky."
@@ -4301,42 +4301,6 @@
   country: Germany
   city: Dresden
   tags: [monuments, statues]
-- file: architecture/dresden-09.jpg
-  title: Balloon Over the Hofkirche
-  alt: A yellow hot air balloon floats in a clear sky beside the dark statue-lined tower of the Hofkirche.
-  sub: "Baroque & Imperial"
-  cover: true
-  country: Germany
-  city: Dresden
-  tags: [churches, sunset, statues]
-- file: architecture/dresden-06.jpg
-  title: Frauenkirche from the Square
-  alt: "Visitors fill the cobbled square in front of the Frauenkirche, with a lamp post and statues in the foreground."
-  sub: "Baroque & Imperial"
-  country: Germany
-  city: Dresden
-  tags: [churches, monuments, statues, street life, old towns]
-- file: architecture/dresden-07.jpg
-  title: Tower in Evening Light
-  alt: The Residenzschloss tower and clock catch low golden light beside a church roofline lined with statues.
-  sub: "Baroque & Imperial"
-  country: Germany
-  city: Dresden
-  tags: [palaces, statues]
-- file: architecture/dresden-11.jpg
-  title: Hofkirche Aglow
-  alt: Warm evening light lights up the ornate Hofkirche tower and statue-topped balustrades against a blue sky.
-  sub: "Baroque & Imperial"
-  country: Germany
-  city: Dresden
-  tags: [churches, statues]
-- file: architecture/dresden-01.jpg
-  title: Frauenkirche Dome
-  alt: The sandstone dome and lantern of the Frauenkirche rise against a blue sky with white clouds.
-  sub: "Baroque & Imperial"
-  country: Germany
-  city: Dresden
-  tags: [churches, palaces]
 - file: nature/dresden-08.jpg
   title: Elbe Meadows at Dusk
   alt: "Sunbathers dot the grassy riverbank of the Elbe, with a distant bridge and soft pastel sky."
@@ -4351,27 +4315,13 @@
   country: Germany
   city: Dresden
   tags: [museums]
-- file: architecture/dresden-14.jpg
-  title: Semperoper Square
-  alt: "Pedestrians cross the plaza in front of the Semperoper opera house, with an equestrian statue at left."
+- file: architecture/dresden-01.jpg
+  title: Frauenkirche Dome
+  alt: The sandstone dome and lantern of the Frauenkirche rise against a blue sky with white clouds.
   sub: "Baroque & Imperial"
   country: Germany
   city: Dresden
-  tags: [monuments, statues, street life]
-- file: architecture/dresden-02.jpg
-  title: Museum Beyond the Steps
-  alt: "A stone staircase leads up to the classical facade of the military history museum, with an angular metal wedge rising behind it under heavy clouds."
-  sub: Modern
-  country: Germany
-  city: Dresden
-  tags: [museums]
-- file: vehicles/dresden-03.jpg
-  title: Armor on Display
-  alt: "Three military vehicles, including a self-propelled howitzer, sit on a paved courtyard in front of historic buildings."
-  sub: Cars
-  country: Germany
-  city: Dresden
-  tags: [museums]
+  tags: [churches, palaces]
 - file: vehicles/dresden-13.jpg
   title: Tram and Tobacco Mosque
   alt: "A yellow and blue tram passes under overhead wires, with the domed, minaret-like Yenidze building behind."
@@ -4386,12 +4336,48 @@
   country: Germany
   city: Dresden
   tags: [skyline, rivers]
+- file: architecture/dresden-09.jpg
+  title: Balloon Over the Hofkirche
+  alt: A yellow hot air balloon floats in a clear sky beside the dark statue-lined tower of the Hofkirche.
+  sub: "Baroque & Imperial"
+  cover: true
+  country: Germany
+  city: Dresden
+  tags: [churches, sunset, statues]
 - file: places/dresden-18.jpg
   title: Tram Tracks Crossing
   alt: "A street with tram tracks and overhead wires leads toward a green-domed church, with pedestrians and bicycles nearby."
   country: Germany
   city: Dresden
   tags: [street life, trams]
+- file: architecture/dresden-06.jpg
+  title: Frauenkirche from the Square
+  alt: "Visitors fill the cobbled square in front of the Frauenkirche, with a lamp post and statues in the foreground."
+  sub: "Baroque & Imperial"
+  country: Germany
+  city: Dresden
+  tags: [churches, monuments, statues, street life, old towns]
+- file: vehicles/dresden-03.jpg
+  title: Armor on Display
+  alt: "Three military vehicles, including a self-propelled howitzer, sit on a paved courtyard in front of historic buildings."
+  sub: Cars
+  country: Germany
+  city: Dresden
+  tags: [museums]
+- file: architecture/dresden-02.jpg
+  title: Museum Beyond the Steps
+  alt: "A stone staircase leads up to the classical facade of the military history museum, with an angular metal wedge rising behind it under heavy clouds."
+  sub: Modern
+  country: Germany
+  city: Dresden
+  tags: [museums]
+- file: architecture/dresden-14.jpg
+  title: Semperoper Square
+  alt: "Pedestrians cross the plaza in front of the Semperoper opera house, with an equestrian statue at left."
+  sub: "Baroque & Imperial"
+  country: Germany
+  city: Dresden
+  tags: [monuments, statues, street life]
 - file: architecture/dresden-05.jpg
   title: Glass Wedge and Linden Trees
   alt: A sharp metallic wedge rises behind cream classical buildings and round-clipped trees under cloudy skies.
@@ -4399,6 +4385,20 @@
   country: Germany
   city: Dresden
   tags: [museums]
+- file: architecture/dresden-07.jpg
+  title: Tower in Evening Light
+  alt: The Residenzschloss tower and clock catch low golden light beside a church roofline lined with statues.
+  sub: "Baroque & Imperial"
+  country: Germany
+  city: Dresden
+  tags: [palaces, statues]
+- file: architecture/dresden-11.jpg
+  title: Hofkirche Aglow
+  alt: Warm evening light lights up the ornate Hofkirche tower and statue-topped balustrades against a blue sky.
+  sub: "Baroque & Imperial"
+  country: Germany
+  city: Dresden
+  tags: [churches, statues]
 - file: architecture/dresden-16.jpg
   title: Bridge at Blue Hour
   alt: Lights glow along the Augustus Bridge as a riverboat sits below under a deep blue and orange dusk sky.
@@ -4421,20 +4421,6 @@
   country: Germany
   city: Frankfurt
   tags: [statues, monuments, churches]
-- file: architecture/frankfurt-06.jpg
-  title: Lady Justice
-  alt: A bronze statue of Lady Justice holding scales and a sword stands atop a fountain against blue sky and clouds.
-  sub: Monuments
-  country: Germany
-  city: Frankfurt
-  tags: [statues, monuments]
-- file: architecture/frankfurt-05.jpg
-  title: Old Town Square
-  alt: "Half-timbered red and white houses, orange umbrellas and a green-spired church tower stand under a bright blue sky."
-  sub: Colourful Terraces
-  country: Germany
-  city: Frankfurt
-  tags: [street life, churches, old towns]
 - file: architecture/frankfurt-18.jpg
   title: Market Square Towers
   alt: Twin-towered church rises behind pastel gabled houses and a canopied statue on a market square.
@@ -4442,6 +4428,20 @@
   country: Germany
   city: Frankfurt
   tags: [churches, monuments, statues]
+- file: architecture/frankfurt-05.jpg
+  title: Old Town Square
+  alt: "Half-timbered red and white houses, orange umbrellas and a green-spired church tower stand under a bright blue sky."
+  sub: Colourful Terraces
+  country: Germany
+  city: Frankfurt
+  tags: [street life, churches, old towns]
+- file: architecture/frankfurt-06.jpg
+  title: Lady Justice
+  alt: A bronze statue of Lady Justice holding scales and a sword stands atop a fountain against blue sky and clouds.
+  sub: Monuments
+  country: Germany
+  city: Frankfurt
+  tags: [statues, monuments]
 - file: architecture/frankfurt-10.jpg
   title: Towers Rising
   alt: "Glass and brick office towers climb into a clear blue sky, with a red-and-white antenna on one."
@@ -4449,13 +4449,6 @@
   country: Germany
   city: Frankfurt
   tags: [skyline]
-- file: architecture/frankfurt-09.jpg
-  title: Euro Sign
-  alt: The giant blue Euro sculpture ringed with yellow stars stands in front of glass skyscrapers.
-  sub: Monuments
-  country: Germany
-  city: Frankfurt
-  tags: [monuments, skyline]
 - file: vehicles/frankfurt-11.jpg
   title: Tram Stop
   alt: A teal tram waits at a platform while passengers stand beside a departure board.
@@ -4463,6 +4456,13 @@
   country: Germany
   city: Frankfurt
   tags: [trams, street life]
+- file: architecture/frankfurt-09.jpg
+  title: Euro Sign
+  alt: The giant blue Euro sculpture ringed with yellow stars stands in front of glass skyscrapers.
+  sub: Monuments
+  country: Germany
+  city: Frankfurt
+  tags: [monuments, skyline]
 - file: places/frankfurt-17.jpg
   title: Red Roof Rooftops
   alt: "Terracotta rooftops, half-timbered gables and a green tree spread toward a distant clock tower."
@@ -4472,13 +4472,6 @@
 - file: vehicles/frankfurt-03.jpg
   title: Tail on the Apron
   alt: A jet seen from directly behind sits on the apron as ground crew work beneath dark storm clouds.
-  sub: Planes
-  country: Germany
-  city: Frankfurt
-  tags: [planes, storms]
-- file: vehicles/frankfurt-02.jpg
-  title: Crane Tail
-  alt: The tail fin of a Lufthansa jet with its yellow crane logo rises against stormy clouds.
   sub: Planes
   country: Germany
   city: Frankfurt
@@ -4544,6 +4537,13 @@
   country: Germany
   city: Frankfurt
   tags: [street life, doors & windows, flowers, old towns]
+- file: vehicles/frankfurt-02.jpg
+  title: Crane Tail
+  alt: The tail fin of a Lufthansa jet with its yellow crane logo rises against stormy clouds.
+  sub: Planes
+  country: Germany
+  city: Frankfurt
+  tags: [planes, storms]
 # Casablanca, Morocco
 - file: architecture/casablanca-04.jpg
   title: Mosque by the Sea
@@ -4635,6 +4635,136 @@
   country: Morocco
   city: Fez
   tags: [mountains, mosques, old towns]
+- file: animals/fez-07.jpg
+  title: Two Cats on the Curb
+  alt: "Two cats sit on a stone curb in a patch of sunlight, one tabby looking back at the camera."
+  sub: Wildlife
+  country: Morocco
+  city: Fez
+  tags: [wildlife]
+- file: places/fez-39.jpg
+  title: Hooded Figure in the Lane
+  alt: A hooded figure with a cane walks a narrow lane between tall plaster walls.
+  country: Morocco
+  city: Fez
+  tags: [street life, doors & windows, old towns]
+- file: places/fez-35.jpg
+  title: Dust and Banners
+  alt: "Shoppers walk down a hazy, dusty street under a red banner of stars."
+  country: Morocco
+  city: Fez
+  tags: [street life, markets]
+- file: architecture/fez-40.jpg
+  title: Wet Courtyard Through an Arch
+  alt: "A tiled courtyard with fountains glistens with rain beneath a spreading tree, seen through a white arch."
+  sub: "Islamic & Moorish"
+  country: Morocco
+  city: Fez
+  tags: [gardens, reflections, storms]
+- file: places/fez-09.jpg
+  title: Painted Ceramic Plates
+  alt: Colorful hand-painted ceramic plates with geometric and calligraphic patterns hang together on a wall.
+  country: Morocco
+  city: Fez
+  tags: [markets]
+- file: places/fez-18.jpg
+  title: Medina Street Corner
+  alt: Shoppers crowd a medina street lined with balconied buildings and parked cars.
+  country: Morocco
+  city: Fez
+  tags: [street life, old towns]
+- file: architecture/fez-42.jpg
+  title: Rain on the Patio
+  alt: Rain-wet tiles reflect arcades and a tree-shaded courtyard with fountains.
+  sub: "Islamic & Moorish"
+  country: Morocco
+  city: Fez
+  tags: [gardens, reflections, storms]
+- file: architecture/fez-13.jpg
+  title: Through the Gate Arch
+  alt: A dark arch frames sunlit city walls where pigeons perch along the battlements.
+  sub: "Castles & Country Houses"
+  country: Morocco
+  city: Fez
+  tags: [castles, birds]
+- file: places/fez-41.jpg
+  title: Bamboo and Red Pillars
+  alt: Bamboo stalks frame a covered walkway with red pillars and small lanterns.
+  country: Morocco
+  city: Fez
+  tags: [gardens]
+- file: architecture/fez-05.jpg
+  title: Lantern in the Riad
+  alt: A carved metal lantern hangs below a glass skylight in a wooden riad stairwell with wrought-iron railings.
+  sub: "Islamic & Moorish"
+  country: Morocco
+  city: Fez
+  tags: [interiors, doors & windows]
+- file: places/fez-38.jpg
+  title: Lanterns Down the Alley
+  alt: Lanterns hang one after another in a narrow arched alley with a strip of light above.
+  country: Morocco
+  city: Fez
+  tags: [doors & windows, old towns]
+- file: places/fez-21.jpg
+  title: Synagogue Lamps
+  alt: Ornate hanging lamps and framed pictures decorate a golden-walled synagogue interior with teal trim.
+  country: Morocco
+  city: Fez
+  tags: [interiors]
+- file: architecture/fez-36.jpg
+  title: Chandelier and Mosaic
+  alt: "A dark chandelier hangs in a hall of carved plaster, mosaic tile and a painted ceiling."
+  sub: "Islamic & Moorish"
+  country: Morocco
+  city: Fez
+  tags: [interiors, mosques]
+- file: animals/fez-24.jpg
+  title: Tabby with a Stare
+  alt: A tabby cat looks up at the camera beside a red and white patterned textile.
+  sub: Wildlife
+  country: Morocco
+  city: Fez
+  tags: [wildlife]
+- file: architecture/fez-37.jpg
+  title: Carved Gateway
+  alt: A studded wooden door sits within a horseshoe arch of intricately carved stone and a green tile roof.
+  sub: "Islamic & Moorish"
+  country: Morocco
+  city: Fez
+  tags: [doors & windows]
+- file: animals/fez-15.jpg
+  title: Long-Haired Cat in Sun
+  alt: A fluffy dark-and-ginger cat sits in a patch of sunlight on rough plaster.
+  sub: Wildlife
+  country: Morocco
+  city: Fez
+  tags: [wildlife]
+- file: architecture/fez-34.jpg
+  title: Carved Stucco and Cedar
+  alt: "Intricately carved plaster, painted wood and tilework cover a wall and ceiling."
+  sub: "Islamic & Moorish"
+  country: Morocco
+  city: Fez
+  tags: [interiors, doors & windows]
+- file: places/fez-23.jpg
+  title: Dishes on the Rooftops
+  alt: Satellite dishes and laundry crowd the sunlit rooftops of the medina.
+  country: Morocco
+  city: Fez
+  tags: [rooftops, old towns]
+- file: places/fez-12.jpg
+  title: White Hillside Cemetery
+  alt: A hillside of whitewashed tombs rises behind trees and a black lamppost.
+  country: Morocco
+  city: Fez
+  tags: [countryside]
+- file: places/fez-17.jpg
+  title: Secondhand Market Crowd
+  alt: Shoppers browse piles of clothing in a crowded street market below a tiled minaret.
+  country: Morocco
+  city: Fez
+  tags: [markets, street life]
 - file: architecture/fez-29.jpg
   title: Triumphal Arch Ruin
   alt: A Roman triumphal arch stands among dry grass and fallen stones under a clear sky.
@@ -4649,137 +4779,6 @@
   country: Morocco
   city: Fez
   tags: [castles, birds]
-- file: architecture/fez-32.jpg
-  title: Crenellated Corner
-  alt: Crenellated clay towers rise above palms and a street corner under a blue sky.
-  sub: "Castles & Country Houses"
-  country: Morocco
-  city: Fez
-  tags: [castles]
-- file: places/fez-12.jpg
-  title: White Hillside Cemetery
-  alt: A hillside of whitewashed tombs rises behind trees and a black lamppost.
-  country: Morocco
-  city: Fez
-  tags: [countryside]
-- file: places/fez-17.jpg
-  title: Secondhand Market Crowd
-  alt: Shoppers browse piles of clothing in a crowded street market below a tiled minaret.
-  country: Morocco
-  city: Fez
-  tags: [markets, street life]
-- file: places/fez-23.jpg
-  title: Dishes on the Rooftops
-  alt: Satellite dishes and laundry crowd the sunlit rooftops of the medina.
-  country: Morocco
-  city: Fez
-  tags: [rooftops, old towns]
-- file: places/fez-09.jpg
-  title: Painted Ceramic Plates
-  alt: Colorful hand-painted ceramic plates with geometric and calligraphic patterns hang together on a wall.
-  country: Morocco
-  city: Fez
-  tags: [markets]
-- file: architecture/fez-42.jpg
-  title: Rain on the Patio
-  alt: Rain-wet tiles reflect arcades and a tree-shaded courtyard with fountains.
-  sub: "Islamic & Moorish"
-  country: Morocco
-  city: Fez
-  tags: [gardens, reflections, storms]
-- file: architecture/fez-34.jpg
-  title: Carved Stucco and Cedar
-  alt: "Intricately carved plaster, painted wood and tilework cover a wall and ceiling."
-  sub: "Islamic & Moorish"
-  country: Morocco
-  city: Fez
-  tags: [interiors, doors & windows]
-- file: animals/fez-15.jpg
-  title: Long-Haired Cat in Sun
-  alt: A fluffy dark-and-ginger cat sits in a patch of sunlight on rough plaster.
-  sub: Wildlife
-  country: Morocco
-  city: Fez
-  tags: [wildlife]
-- file: architecture/fez-37.jpg
-  title: Carved Gateway
-  alt: A studded wooden door sits within a horseshoe arch of intricately carved stone and a green tile roof.
-  sub: "Islamic & Moorish"
-  country: Morocco
-  city: Fez
-  tags: [doors & windows]
-- file: animals/fez-24.jpg
-  title: Tabby with a Stare
-  alt: A tabby cat looks up at the camera beside a red and white patterned textile.
-  sub: Wildlife
-  country: Morocco
-  city: Fez
-  tags: [wildlife]
-- file: architecture/fez-36.jpg
-  title: Chandelier and Mosaic
-  alt: "A dark chandelier hangs in a hall of carved plaster, mosaic tile and a painted ceiling."
-  sub: "Islamic & Moorish"
-  country: Morocco
-  city: Fez
-  tags: [interiors, mosques]
-- file: places/fez-21.jpg
-  title: Synagogue Lamps
-  alt: Ornate hanging lamps and framed pictures decorate a golden-walled synagogue interior with teal trim.
-  country: Morocco
-  city: Fez
-  tags: [interiors]
-- file: places/fez-38.jpg
-  title: Lanterns Down the Alley
-  alt: Lanterns hang one after another in a narrow arched alley with a strip of light above.
-  country: Morocco
-  city: Fez
-  tags: [doors & windows, old towns]
-- file: architecture/fez-05.jpg
-  title: Lantern in the Riad
-  alt: A carved metal lantern hangs below a glass skylight in a wooden riad stairwell with wrought-iron railings.
-  sub: "Islamic & Moorish"
-  country: Morocco
-  city: Fez
-  tags: [interiors, doors & windows]
-- file: architecture/fez-13.jpg
-  title: Through the Gate Arch
-  alt: A dark arch frames sunlit city walls where pigeons perch along the battlements.
-  sub: "Castles & Country Houses"
-  country: Morocco
-  city: Fez
-  tags: [castles, birds]
-- file: places/fez-41.jpg
-  title: Bamboo and Red Pillars
-  alt: Bamboo stalks frame a covered walkway with red pillars and small lanterns.
-  country: Morocco
-  city: Fez
-  tags: [gardens]
-- file: architecture/fez-40.jpg
-  title: Wet Courtyard Through an Arch
-  alt: "A tiled courtyard with fountains glistens with rain beneath a spreading tree, seen through a white arch."
-  sub: "Islamic & Moorish"
-  country: Morocco
-  city: Fez
-  tags: [gardens, reflections, storms]
-- file: places/fez-35.jpg
-  title: Dust and Banners
-  alt: "Shoppers walk down a hazy, dusty street under a red banner of stars."
-  country: Morocco
-  city: Fez
-  tags: [street life, markets]
-- file: animals/fez-07.jpg
-  title: Two Cats on the Curb
-  alt: "Two cats sit on a stone curb in a patch of sunlight, one tabby looking back at the camera."
-  sub: Wildlife
-  country: Morocco
-  city: Fez
-  tags: [wildlife]
-- file: places/fez-39.jpg
-  title: Hooded Figure in the Lane
-  alt: A hooded figure with a cane walks a narrow lane between tall plaster walls.
-  country: Morocco
-  city: Fez
-  tags: [street life, doors & windows, old towns]
 - file: vehicles/fez-01.jpg
   title: Train at Platform 10
   alt: An orange and white train approaches along a sunlit station platform beneath overhead wires.
@@ -4793,13 +4792,13 @@
   country: Morocco
   city: Fez
   tags: [skyline, mosques, countryside]
-- file: nature/fez-04.jpg
-  title: Flock on Ploughed Earth
-  alt: A distant flock of sheep grazes beyond a field of rust-red plowed soil under a hazy hill.
-  sub: Countryside
+- file: architecture/fez-32.jpg
+  title: Crenellated Corner
+  alt: Crenellated clay towers rise above palms and a street corner under a blue sky.
+  sub: "Castles & Country Houses"
   country: Morocco
   city: Fez
-  tags: [red rocks, countryside]
+  tags: [castles]
 - file: animals/fez-03.jpg
   title: Grazing in the Green
   alt: Sheep graze in a green field beside a red dirt track with hills in the distance.
@@ -4807,6 +4806,13 @@
   country: Morocco
   city: Fez
   tags: [wildlife, countryside]
+- file: nature/fez-04.jpg
+  title: Flock on Ploughed Earth
+  alt: A distant flock of sheep grazes beyond a field of rust-red plowed soil under a hazy hill.
+  sub: Countryside
+  country: Morocco
+  city: Fez
+  tags: [red rocks, countryside]
 - file: animals/fez-26.jpg
   title: Donkey Above the Reservoir
   alt: A pack donkey stands on dry ground with a lake and pale hills behind it.
@@ -4814,12 +4820,6 @@
   country: Morocco
   city: Fez
   tags: [wildlife, rivers]
-- file: places/fez-18.jpg
-  title: Medina Street Corner
-  alt: Shoppers crowd a medina street lined with balconied buildings and parked cars.
-  country: Morocco
-  city: Fez
-  tags: [street life, old towns]
 - file: architecture/fez-25.jpg
   title: Moon in the Merlons
   alt: A half moon sits in the gap between two blurred crenellations against a blue dusk sky.
@@ -4972,13 +4972,13 @@
   country: Morocco
   city: Rabat
   tags: [coast]
-- file: animals/rabat-05.jpg
-  title: Flock in a Brooding Sky
-  alt: "Dozens of birds in flight scattered across dark, heavy storm clouds."
-  sub: Birds
+- file: architecture/rabat-01.jpg
+  title: Carved Walls of Chellah
+  alt: "Carved red sandstone wall beside a tiled minaret topped with a stork nest, with a stone wall in the foreground under cloudy skies."
+  sub: "Islamic & Moorish"
   country: Morocco
   city: Rabat
-  tags: [birds, storms]
+  tags: [mosques, birds, doors & windows]
 - file: architecture/rabat-04.jpg
   title: Storm Over the Ramparts
   alt: "A crenellated ochre rampart rises above green ruins and olive trees beneath dark storm clouds, with a lone visitor in front."
@@ -4986,16 +4986,16 @@
   country: Morocco
   city: Rabat
   tags: [castles, street life, storms]
+- file: animals/rabat-05.jpg
+  title: Flock in a Brooding Sky
+  alt: "Dozens of birds in flight scattered across dark, heavy storm clouds."
+  sub: Birds
+  country: Morocco
+  city: Rabat
+  tags: [birds, storms]
 - file: architecture/rabat-09.jpg
   title: Dome of Stars
   alt: An ornate gilded dome ceiling with star patterns and stained glass windows seen from below.
-  sub: "Islamic & Moorish"
-  country: Morocco
-  city: Rabat
-  tags: [interiors, mosques]
-- file: architecture/rabat-12.jpg
-  title: Stained Glass Cupola
-  alt: A richly decorated golden cupola lit by blue and violet stained glass windows.
   sub: "Islamic & Moorish"
   country: Morocco
   city: Rabat
@@ -5007,6 +5007,13 @@
   country: Morocco
   city: Rabat
   tags: [gardens, flowers]
+- file: architecture/rabat-12.jpg
+  title: Stained Glass Cupola
+  alt: A richly decorated golden cupola lit by blue and violet stained glass windows.
+  sub: "Islamic & Moorish"
+  country: Morocco
+  city: Rabat
+  tags: [interiors, mosques]
 - file: nature/rabat-07.jpg
   title: Blooms Among the Leaves
   alt: Several pink and coral pom-pom flower clusters hanging among large green leaves.
@@ -5021,13 +5028,6 @@
   country: Morocco
   city: Rabat
   tags: [birds]
-- file: architecture/rabat-01.jpg
-  title: Carved Walls of Chellah
-  alt: "Carved red sandstone wall beside a tiled minaret topped with a stork nest, with a stone wall in the foreground under cloudy skies."
-  sub: "Islamic & Moorish"
-  country: Morocco
-  city: Rabat
-  tags: [mosques, birds, doors & windows]
 - file: architecture/rabat-11.jpg
   title: Hall of Flags
   alt: "A dim ornate hall with carved walls, a bright arched window, a chandelier, and a row of red flags."
@@ -5109,26 +5109,12 @@
   country: Portugal
   city: Porto
   tags: [rooftops, skyline]
-- file: vehicles/porto-07.jpg
-  title: Metro on the Bridge
-  alt: A metro train crosses the upper deck of the iron bridge as pedestrians walk beside it above Porto.
-  sub: "Trams & Buses"
+- file: places/porto-02.jpg
+  title: Stairway Between Roofs
+  alt: A narrow stairway runs between red corrugated walls and mossy terracotta roofs.
   country: Portugal
   city: Porto
-  tags: [trams, bridges, street life]
-- file: places/porto-03.jpg
-  title: Ribeira from Above
-  alt: Colorful riverfront buildings climb the hillside above the Douro with moored boats and market tents.
-  country: Portugal
-  city: Porto
-  tags: [skyline, rivers, boats, countryside]
-- file: architecture/porto-08.jpg
-  title: Dom Luis Bridge
-  alt: The tall iron arch of the Dom Luis I Bridge spans the Douro with the Porto skyline beyond.
-  sub: Bridges
-  country: Portugal
-  city: Porto
-  tags: [bridges, skyline, rivers]
+  tags: [rooftops]
 - file: places/porto-10.jpg
   title: Across the Douro
   alt: The tiered houses of Ribeira rise from the Douro with a church tower on the skyline and boats on the river.
@@ -5147,6 +5133,32 @@
   country: Portugal
   city: Porto
   tags: [rooftops, old towns]
+- file: architecture/porto-08.jpg
+  title: Dom Luis Bridge
+  alt: The tall iron arch of the Dom Luis I Bridge spans the Douro with the Porto skyline beyond.
+  sub: Bridges
+  country: Portugal
+  city: Porto
+  tags: [bridges, skyline, rivers]
+- file: places/porto-03.jpg
+  title: Ribeira from Above
+  alt: Colorful riverfront buildings climb the hillside above the Douro with moored boats and market tents.
+  country: Portugal
+  city: Porto
+  tags: [skyline, rivers, boats, countryside]
+- file: vehicles/porto-07.jpg
+  title: Metro on the Bridge
+  alt: A metro train crosses the upper deck of the iron bridge as pedestrians walk beside it above Porto.
+  sub: "Trams & Buses"
+  country: Portugal
+  city: Porto
+  tags: [trams, bridges, street life]
+- file: places/porto-05.jpg
+  title: Douro and Ribeira
+  alt: Colorful houses stack up the hill above the Douro River with traditional rabelo boats in the foreground.
+  country: Portugal
+  city: Porto
+  tags: [skyline, rivers, boats]
 - file: vehicles/porto-12.jpg
   title: Rabelo Boats and Iron Arch
   alt: Traditional rabelo boats rest on the Douro beneath the iron arch of the Dom Luis Bridge.
@@ -5154,18 +5166,6 @@
   country: Portugal
   city: Porto
   tags: [boats, bridges, rivers]
-- file: places/porto-05.jpg
-  title: Douro and Ribeira
-  alt: Colorful houses stack up the hill above the Douro River with traditional rabelo boats in the foreground.
-  country: Portugal
-  city: Porto
-  tags: [skyline, rivers, boats]
-- file: places/porto-02.jpg
-  title: Stairway Between Roofs
-  alt: A narrow stairway runs between red corrugated walls and mossy terracotta roofs.
-  country: Portugal
-  city: Porto
-  tags: [rooftops]
 # Sintra, Portugal
 - file: nature/sintra-02.jpg
   title: Cliffs at Cabo da Roca
@@ -5195,6 +5195,12 @@
   country: Portugal
   city: Sintra
   tags: [palaces, castles, doors & windows]
+- file: places/sintra-09.jpg
+  title: Valley View to the City
+  alt: Bare branches frame a view over terracotta rooftops and apartment blocks toward the sea.
+  country: Portugal
+  city: Sintra
+  tags: [skyline, rooftops, old towns]
 - file: vehicles/sintra-13.jpg
   title: Yachts at Dusk
   alt: A motor yacht and a sailboat sit on pastel water beside a palm silhouette.
@@ -5209,19 +5215,6 @@
   country: Portugal
   city: Sintra
   tags: [palaces, old towns]
-- file: places/sintra-09.jpg
-  title: Valley View to the City
-  alt: Bare branches frame a view over terracotta rooftops and apartment blocks toward the sea.
-  country: Portugal
-  city: Sintra
-  tags: [skyline, rooftops, old towns]
-- file: architecture/sintra-06.jpg
-  title: Castle on the Rocks
-  alt: A hilltop castle with battlements crowns a granite outcrop above dense forest.
-  sub: "Castles & Country Houses"
-  country: Portugal
-  city: Sintra
-  tags: [castles]
 - file: architecture/sintra-01.jpg
   title: Lighthouse on the Hill
   alt: A red-topped lighthouse with terracotta roofs sits on a scrubby hillside under a bright sky.
@@ -5236,13 +5229,13 @@
   country: Portugal
   city: Sintra
   tags: [coast]
-- file: architecture/sintra-08.jpg
-  title: Pena Palace Towers
-  alt: The yellow and red towers of Pena Palace rise above palms and a stone bastion.
+- file: architecture/sintra-06.jpg
+  title: Castle on the Rocks
+  alt: A hilltop castle with battlements crowns a granite outcrop above dense forest.
   sub: "Castles & Country Houses"
   country: Portugal
   city: Sintra
-  tags: [palaces, castles]
+  tags: [castles]
 - file: vehicles/sintra-04.jpg
   title: Pair in the Clouds
   alt: Two small planes fly across a blue sky streaked with thin cloud.
@@ -5250,13 +5243,13 @@
   country: Portugal
   city: Sintra
   tags: [planes]
-- file: vehicles/sintra-05.jpg
-  title: Planes in Formation
-  alt: Two small planes pass overhead against a deep blue sky with soft clouds.
-  sub: Planes
+- file: architecture/sintra-08.jpg
+  title: Pena Palace Towers
+  alt: The yellow and red towers of Pena Palace rise above palms and a stone bastion.
+  sub: "Castles & Country Houses"
   country: Portugal
   city: Sintra
-  tags: [planes]
+  tags: [palaces, castles]
 - file: nature/sintra-11.jpg
   title: Moon in Streaked Sky
   alt: A pale moon hangs in a deep blue sky of wispy clouds.
@@ -5264,6 +5257,13 @@
   country: Portugal
   city: Sintra
   tags: []
+- file: vehicles/sintra-05.jpg
+  title: Planes in Formation
+  alt: Two small planes pass overhead against a deep blue sky with soft clouds.
+  sub: Planes
+  country: Portugal
+  city: Sintra
+  tags: [planes]
 # Barcelona, Spain
 - file: architecture/barcelona-17.jpg
   title: Forest of Columns
@@ -5298,13 +5298,6 @@
   country: Spain
   city: Barcelona
   tags: [street life, rooftops]
-- file: architecture/barcelona-19.jpg
-  title: Stone Passion Figures
-  alt: Angular carved stone figures fill the facade of a cathedral beside slim spires.
-  sub: "Churches & Cathedrals"
-  country: Spain
-  city: Barcelona
-  tags: [churches, statues]
 - file: architecture/barcelona-16.jpg
   title: Viaduct Under the Palms
   alt: Rough stone columns curve beneath a hillside of palms while a couple walks the path below.
@@ -5312,6 +5305,13 @@
   country: Spain
   city: Barcelona
   tags: [gardens, street life, countryside]
+- file: architecture/barcelona-19.jpg
+  title: Stone Passion Figures
+  alt: Angular carved stone figures fill the facade of a cathedral beside slim spires.
+  sub: "Churches & Cathedrals"
+  country: Spain
+  city: Barcelona
+  tags: [churches, statues]
 - file: places/barcelona-13.jpg
   title: Quiet Barcelona Street
   alt: A narrow street lined with balconied buildings and parked scooters runs toward a pale sky.
@@ -5387,17 +5387,17 @@
   country: Spain
   city: Barcelona
   tags: [coast, countryside]
-- file: vehicles/barcelona-01.jpg
-  title: Wing Above the Clouds
-  alt: A yellow-tipped airplane wing extends over a sea of clouds under deep blue sky.
-  sub: Planes
-  country: Spain
-  city: Barcelona
-  tags: [planes]
 - file: nature/barcelona-03.jpg
   title: Cloud Texture
   alt: "Fluffy cloud tops stretch across the frame, seen from above."
   sub: "Skies & Weather"
+  country: Spain
+  city: Barcelona
+  tags: [planes]
+- file: vehicles/barcelona-01.jpg
+  title: Wing Above the Clouds
+  alt: A yellow-tipped airplane wing extends over a sea of clouds under deep blue sky.
+  sub: Planes
   country: Spain
   city: Barcelona
   tags: [planes]
@@ -5410,13 +5410,6 @@
   country: United States
   city: Joshua Tree
   tags: [desert, mountains]
-- file: nature/joshua-tree-20.jpg
-  title: Joshua Tree Corner
-  alt: A tall Joshua tree stands on the left with scrubland and pink rocky hills under deep blue sky.
-  sub: Deserts
-  country: United States
-  city: Joshua Tree
-  tags: [desert]
 - file: nature/joshua-tree-22.jpg
   title: Moon Over Granite
   alt: A pale daytime moon hangs in deep blue sky above a smooth granite dome.
@@ -5424,20 +5417,6 @@
   country: United States
   city: Joshua Tree
   tags: [desert]
-- file: nature/joshua-tree-17.jpg
-  title: Joshua Tree Lookout
-  alt: A single Joshua tree rises against clear blue sky with snowy peaks beyond the ridges.
-  sub: Deserts
-  country: United States
-  city: Joshua Tree
-  tags: [desert, mountains]
-- file: nature/joshua-tree-03.jpg
-  title: Pale Boulders
-  alt: Smooth pale granite boulders rise on a hillside dotted with Joshua trees under deep blue sky.
-  sub: Deserts
-  country: United States
-  city: Joshua Tree
-  tags: [desert, mountains, countryside]
 - file: nature/joshua-tree-12.jpg
   title: Wind and Snow
   alt: Wind turbines line a green hillside beneath a snow-dusted mountain peak.
@@ -5452,6 +5431,33 @@
   country: United States
   city: Joshua Tree
   tags: [desert, cars]
+- file: places/joshua-tree-24.jpg
+  title: Desert Pose
+  alt: A man in a brown hat and denim shirt stands before boulder piles in warm evening light.
+  country: United States
+  city: Joshua Tree
+  tags: [street life, desert]
+- file: nature/joshua-tree-18.jpg
+  title: Valley Below
+  alt: A juniper clings to a slope overlooking layered desert ridges and a hazy valley.
+  sub: Mountains
+  country: United States
+  city: Joshua Tree
+  tags: [mountains, desert, old towns]
+- file: nature/joshua-tree-21.jpg
+  title: Jumbo Rocks
+  alt: A mound of rounded golden boulders sits behind desert shrubs under wispy clouds.
+  sub: Deserts
+  country: United States
+  city: Joshua Tree
+  tags: [desert, red rocks]
+- file: nature/joshua-tree-07.jpg
+  title: Dried Daisies
+  alt: Dried white daisy-like flowers on thin stems stand out against a soft gray background.
+  sub: Flowers
+  country: United States
+  city: Joshua Tree
+  tags: [gardens, flowers]
 - file: nature/joshua-tree-15.jpg
   title: Snowy Range View
   alt: A snow-capped mountain range rises above a wide desert valley and brown ridges.
@@ -5466,50 +5472,22 @@
   country: United States
   city: Joshua Tree
   tags: [desert, street life]
-- file: nature/joshua-tree-07.jpg
-  title: Dried Daisies
-  alt: Dried white daisy-like flowers on thin stems stand out against a soft gray background.
-  sub: Flowers
+- file: nature/joshua-tree-25.jpg
+  title: Last Light
+  alt: Dark boulders in the foreground and a glowing orange horizon at sunset over the desert.
+  sub: "Skies & Weather"
   country: United States
   city: Joshua Tree
-  tags: [gardens, flowers]
-- file: nature/joshua-tree-21.jpg
-  title: Jumbo Rocks
-  alt: A mound of rounded golden boulders sits behind desert shrubs under wispy clouds.
-  sub: Deserts
+  tags: [sunset, desert]
+- file: places/joshua-tree-13.jpg
+  title: Desert Drive
+  alt: "View from the back seat of a car shows a driver, a hat on the dash and mountains ahead."
   country: United States
   city: Joshua Tree
-  tags: [desert, red rocks]
-- file: nature/joshua-tree-18.jpg
-  title: Valley Below
-  alt: A juniper clings to a slope overlooking layered desert ridges and a hazy valley.
-  sub: Mountains
-  country: United States
-  city: Joshua Tree
-  tags: [mountains, desert, old towns]
-- file: places/joshua-tree-24.jpg
-  title: Desert Pose
-  alt: A man in a brown hat and denim shirt stands before boulder piles in warm evening light.
-  country: United States
-  city: Joshua Tree
-  tags: [street life, desert]
-- file: nature/joshua-tree-09.jpg
-  title: Rock Conversation
-  alt: Two silhouetted figures stand on a ridge of rounded boulders against a dusky blue sky.
-  sub: Deserts
-  country: United States
-  city: Joshua Tree
-  tags: [desert, street life]
-- file: nature/joshua-tree-26.jpg
-  title: Pink Dusk Rocks
-  alt: A bare tree and cacti sit among boulders under a soft blue and pink twilight sky.
-  sub: Deserts
-  country: United States
-  city: Joshua Tree
-  tags: [desert, sunset]
-- file: nature/joshua-tree-11.jpg
-  title: Gap in the Granite
-  alt: A narrow gap between two big golden boulders opens onto more boulders and distant hills.
+  tags: [cars, street life]
+- file: nature/joshua-tree-02.jpg
+  title: Boulder Wall
+  alt: A Joshua tree branch frames a cliff of stacked golden granite boulders.
   sub: Deserts
   country: United States
   city: Joshua Tree
@@ -5521,23 +5499,9 @@
   country: United States
   city: Joshua Tree
   tags: [wildlife]
-- file: nature/joshua-tree-10.jpg
-  title: Cars on the Curve
-  alt: Cars line a curving desert road below a sweeping brown mountain at dusk.
-  sub: Deserts
-  country: United States
-  city: Joshua Tree
-  tags: [desert, cars, mountains]
-- file: nature/joshua-tree-25.jpg
-  title: Last Light
-  alt: Dark boulders in the foreground and a glowing orange horizon at sunset over the desert.
-  sub: "Skies & Weather"
-  country: United States
-  city: Joshua Tree
-  tags: [sunset, desert]
-- file: nature/joshua-tree-02.jpg
-  title: Boulder Wall
-  alt: A Joshua tree branch frames a cliff of stacked golden granite boulders.
+- file: nature/joshua-tree-11.jpg
+  title: Gap in the Granite
+  alt: A narrow gap between two big golden boulders opens onto more boulders and distant hills.
   sub: Deserts
   country: United States
   city: Joshua Tree
@@ -5548,6 +5512,48 @@
   country: United States
   city: Joshua Tree
   tags: [street life]
+- file: nature/joshua-tree-10.jpg
+  title: Cars on the Curve
+  alt: Cars line a curving desert road below a sweeping brown mountain at dusk.
+  sub: Deserts
+  country: United States
+  city: Joshua Tree
+  tags: [desert, cars, mountains]
+- file: nature/joshua-tree-26.jpg
+  title: Pink Dusk Rocks
+  alt: A bare tree and cacti sit among boulders under a soft blue and pink twilight sky.
+  sub: Deserts
+  country: United States
+  city: Joshua Tree
+  tags: [desert, sunset]
+- file: nature/joshua-tree-09.jpg
+  title: Rock Conversation
+  alt: Two silhouetted figures stand on a ridge of rounded boulders against a dusky blue sky.
+  sub: Deserts
+  country: United States
+  city: Joshua Tree
+  tags: [desert, street life]
+- file: nature/joshua-tree-03.jpg
+  title: Pale Boulders
+  alt: Smooth pale granite boulders rise on a hillside dotted with Joshua trees under deep blue sky.
+  sub: Deserts
+  country: United States
+  city: Joshua Tree
+  tags: [desert, mountains, countryside]
+- file: nature/joshua-tree-17.jpg
+  title: Joshua Tree Lookout
+  alt: A single Joshua tree rises against clear blue sky with snowy peaks beyond the ridges.
+  sub: Deserts
+  country: United States
+  city: Joshua Tree
+  tags: [desert, mountains]
+- file: nature/joshua-tree-20.jpg
+  title: Joshua Tree Corner
+  alt: A tall Joshua tree stands on the left with scrubland and pink rocky hills under deep blue sky.
+  sub: Deserts
+  country: United States
+  city: Joshua Tree
+  tags: [desert]
 - file: nature/joshua-tree-05.jpg
   title: Frosted Yucca
   alt: Frost-dusted fallen Joshua tree trunks and dry grasses lie in early light.
@@ -5555,22 +5561,16 @@
   country: United States
   city: Joshua Tree
   tags: [desert]
-- file: places/joshua-tree-13.jpg
-  title: Desert Drive
-  alt: "View from the back seat of a car shows a driver, a hat on the dash and mountains ahead."
-  country: United States
-  city: Joshua Tree
-  tags: [cars, street life]
-- file: nature/joshua-tree-08.jpg
-  title: Sunlit Gravel
-  alt: Coarse desert gravel is crossed by long shadows in low sun.
+- file: nature/joshua-tree-19.jpg
+  title: Boulder Country
+  alt: Joshua trees and scrub stand in front of a distant ridge of pale boulders under a hazy sky.
   sub: Deserts
   country: United States
   city: Joshua Tree
   tags: [desert]
-- file: nature/joshua-tree-19.jpg
-  title: Boulder Country
-  alt: Joshua trees and scrub stand in front of a distant ridge of pale boulders under a hazy sky.
+- file: nature/joshua-tree-08.jpg
+  title: Sunlit Gravel
+  alt: Coarse desert gravel is crossed by long shadows in low sun.
   sub: Deserts
   country: United States
   city: Joshua Tree
@@ -5742,6 +5742,12 @@
   country: United States
   city: Mojave Desert
   tags: [street life]
+- file: places/mojave-desert-03.jpg
+  title: Graffiti Billboard
+  alt: A weathered billboard covered in graffiti stands on sandy desert ground with distant mountains behind.
+  country: United States
+  city: Mojave Desert
+  tags: [desert, street life]
 - file: architecture/mojave-desert-08.jpg
   title: Pillars on the Dune
   alt: Graffiti-covered concrete pillars with curved roof beams stand on a sand hill under a wispy sky.
@@ -5749,26 +5755,6 @@
   country: United States
   city: Mojave Desert
   tags: [desert]
-- file: places/mojave-desert-03.jpg
-  title: Graffiti Billboard
-  alt: A weathered billboard covered in graffiti stands on sandy desert ground with distant mountains behind.
-  country: United States
-  city: Mojave Desert
-  tags: [desert, street life]
-- file: nature/mojave-desert-09.jpg
-  title: Empty Desert Flat
-  alt: A fence post stands in the foreground of an open desert plain with power lines and distant mountains.
-  sub: Deserts
-  country: United States
-  city: Mojave Desert
-  tags: [desert, mountains]
-- file: architecture/mojave-desert-01.jpg
-  title: Solar Tower in the Desert
-  alt: A bright solar power tower stands on a desert plain in front of hazy brown mountains.
-  sub: Modern
-  country: United States
-  city: Mojave Desert
-  tags: [desert, mountains]
 - file: nature/mojave-desert-02.jpg
   title: Highway Through Red Cliffs
   alt: A highway curves through a desert canyon beneath banded red and tan cliffs with cars ahead.
@@ -5776,6 +5762,13 @@
   country: United States
   city: Mojave Desert
   tags: [desert, red rocks, cars]
+- file: architecture/mojave-desert-01.jpg
+  title: Solar Tower in the Desert
+  alt: A bright solar power tower stands on a desert plain in front of hazy brown mountains.
+  sub: Modern
+  country: United States
+  city: Mojave Desert
+  tags: [desert, mountains]
 - file: places/mojave-desert-11.jpg
   title: Rocks on Concrete
   alt: "Reddish rocks scattered on a sloping concrete surface, with dry brush and a round ledge behind."
@@ -5801,6 +5794,13 @@
   country: United States
   city: Mojave Desert
   tags: [desert, countryside]
+- file: nature/mojave-desert-25.jpg
+  title: Gray Sky Over the Road
+  alt: "Heavy grey clouds hang above a striped ridge, with a long straight road crossing the distant desert."
+  sub: "Skies & Weather"
+  country: United States
+  city: Mojave Desert
+  tags: [desert, mountains]
 - file: nature/mojave-desert-18.jpg
   title: Rust-Red Slopes
   alt: Red and orange rock and scrubby hillsides fill the frame in warm light.
@@ -5808,10 +5808,10 @@
   country: United States
   city: Mojave Desert
   tags: [desert, red rocks, countryside]
-- file: nature/mojave-desert-25.jpg
-  title: Gray Sky Over the Road
-  alt: "Heavy grey clouds hang above a striped ridge, with a long straight road crossing the distant desert."
-  sub: "Skies & Weather"
+- file: nature/mojave-desert-09.jpg
+  title: Empty Desert Flat
+  alt: A fence post stands in the foreground of an open desert plain with power lines and distant mountains.
+  sub: Deserts
   country: United States
   city: Mojave Desert
   tags: [desert, mountains]
@@ -5862,6 +5862,18 @@
   country: United States
   city: New York
   tags: [bridges, rivers, skyline]
+- file: places/new-york-32.jpg
+  title: Water Towers at Dusk
+  alt: One World Trade Center and wooden water tanks sit above brick housing blocks in soft evening light.
+  country: United States
+  city: New York
+  tags: [skyline, rooftops, sunset]
+- file: places/new-york-30.jpg
+  title: Piers on the Hudson
+  alt: "The Empire State Building rises beyond waterfront piers, docked boats and brick towers under an overcast sky."
+  country: United States
+  city: New York
+  tags: [rivers, skyline, boats]
 - file: architecture/new-york-07.jpg
   title: Under the Bridge Cables
   alt: Pedestrians walk toward a granite tower of the Brooklyn Bridge through a web of suspension cables.
@@ -5882,13 +5894,6 @@
   country: United States
   city: New York
   tags: [skyline, cars, street life]
-- file: architecture/new-york-19.jpg
-  title: Slim Towers Over Leaves
-  alt: "Supertall glass towers appear above the treeline of Central Park, framed by dark foliage."
-  sub: Modern
-  country: United States
-  city: New York
-  tags: [skyline]
 - file: nature/new-york-22.jpg
   title: Geese and the Twin Towers
   alt: A goose walks the shore of a green lake with rowboats and the twin towers of the San Remo above the trees.
@@ -5896,18 +5901,33 @@
   country: United States
   city: New York
   tags: [birds, boats]
-- file: places/new-york-30.jpg
-  title: Piers on the Hudson
-  alt: "The Empire State Building rises beyond waterfront piers, docked boats and brick towers under an overcast sky."
+- file: architecture/new-york-19.jpg
+  title: Slim Towers Over Leaves
+  alt: "Supertall glass towers appear above the treeline of Central Park, framed by dark foliage."
+  sub: Modern
   country: United States
   city: New York
-  tags: [rivers, skyline, boats]
-- file: places/new-york-32.jpg
-  title: Water Towers at Dusk
-  alt: One World Trade Center and wooden water tanks sit above brick housing blocks in soft evening light.
+  tags: [skyline]
+- file: architecture/new-york-08.jpg
+  title: Girders and Skyline
+  alt: "Steel girders of the Brooklyn Bridge frame Brooklyn rooftops, traffic and a distant Ferris wheel."
+  sub: Bridges
   country: United States
   city: New York
-  tags: [skyline, rooftops, sunset]
+  tags: [bridges, skyline]
+- file: architecture/new-york-12.jpg
+  title: Civic Towers at the Ramp
+  alt: The Municipal Building and a pyramid-topped tower rise above highway signs near the bridge ramps.
+  sub: "Baroque & Imperial"
+  country: United States
+  city: New York
+  tags: [skyline, monuments]
+- file: places/new-york-09.jpg
+  title: Midtown from the Bridge
+  alt: The Empire State Building and Midtown towers rise in the haze beyond brick apartment blocks.
+  country: United States
+  city: New York
+  tags: [skyline, rooftops]
 - file: architecture/new-york-10.jpg
   title: Granite Tower Skyward
   alt: "Looking up the stone tower of the Brooklyn Bridge, its pointed arches and cables against a deep blue sky."
@@ -5915,12 +5935,12 @@
   country: United States
   city: New York
   tags: [bridges]
-- file: places/new-york-09.jpg
-  title: Midtown from the Bridge
-  alt: The Empire State Building and Midtown towers rise in the haze beyond brick apartment blocks.
+- file: places/new-york-27.jpg
+  title: East River Bend
+  alt: "The East River widens beneath billowing clouds, with a steel arch bridge and construction cranes on the far shore."
   country: United States
   city: New York
-  tags: [skyline, rooftops]
+  tags: [rivers, bridges, boats]
 - file: animals/new-york-26.jpg
   title: Pigeons on the Railing
   alt: "Two pigeons perch on a railing above the East River, with a bridge and apartment towers in the distance."
@@ -5935,31 +5955,6 @@
   country: United States
   city: New York
   tags: [boats, bridges, rivers]
-- file: places/new-york-27.jpg
-  title: East River Bend
-  alt: "The East River widens beneath billowing clouds, with a steel arch bridge and construction cranes on the far shore."
-  country: United States
-  city: New York
-  tags: [rivers, bridges, boats]
-- file: places/new-york-14.jpg
-  title: Surveillance Lamp Post
-  alt: An ornate black lamp post carrying security cameras stands before the Municipal Building and its golden statue.
-  country: United States
-  city: New York
-  tags: [street life, monuments]
-- file: architecture/new-york-16.jpg
-  title: Fifth Avenue Heights
-  alt: Art Deco and modern towers climb above a cream stone building on a bright afternoon.
-  sub: Modern
-  country: United States
-  city: New York
-  tags: [skyline, doors & windows]
-- file: places/new-york-11.jpg
-  title: Brick Blocks and Glass Tower
-  alt: "Brick apartment blocks seen through bridge girders, with a blue glass tower at right."
-  country: United States
-  city: New York
-  tags: [bridges, skyline]
 - file: architecture/washington-dc-17.jpg
   title: "Cleopatra's Needle"
   alt: An ancient Egyptian obelisk covered in hieroglyphs standing among park trees under a bright sky.
@@ -5986,20 +5981,25 @@
   country: United States
   city: New York
   tags: [rivers, street life]
-- file: architecture/new-york-08.jpg
-  title: Girders and Skyline
-  alt: "Steel girders of the Brooklyn Bridge frame Brooklyn rooftops, traffic and a distant Ferris wheel."
-  sub: Bridges
+- file: architecture/new-york-16.jpg
+  title: Fifth Avenue Heights
+  alt: Art Deco and modern towers climb above a cream stone building on a bright afternoon.
+  sub: Modern
+  country: United States
+  city: New York
+  tags: [skyline, doors & windows]
+- file: places/new-york-14.jpg
+  title: Surveillance Lamp Post
+  alt: An ornate black lamp post carrying security cameras stands before the Municipal Building and its golden statue.
+  country: United States
+  city: New York
+  tags: [street life, monuments]
+- file: places/new-york-11.jpg
+  title: Brick Blocks and Glass Tower
+  alt: "Brick apartment blocks seen through bridge girders, with a blue glass tower at right."
   country: United States
   city: New York
   tags: [bridges, skyline]
-- file: architecture/new-york-12.jpg
-  title: Civic Towers at the Ramp
-  alt: The Municipal Building and a pyramid-topped tower rise above highway signs near the bridge ramps.
-  sub: "Baroque & Imperial"
-  country: United States
-  city: New York
-  tags: [skyline, monuments]
 - file: places/new-york-03.jpg
   title: Brick Towers by the Expressway
   alt: Brick apartment blocks and smokestacks rise beyond an expressway ramp with a Brooklyn-Queens Expressway sign.
@@ -6025,6 +6025,18 @@
   country: United States
   city: New York
   tags: [skyline]
+- file: places/new-york-02.jpg
+  title: Gold and Sands Streets
+  alt: Green street signs and yellow traffic lights stand before a brick apartment tower against a deep blue sky.
+  country: United States
+  city: New York
+  tags: [street life, doors & windows]
+- file: places/washington-dc-16.jpg
+  title: "Elevated Station, No Exit"
+  alt: "An elevated subway platform with tracks, lamp posts, a brick church spire and apartment towers behind."
+  country: United States
+  city: New York
+  tags: [trains, skyline, rooftops]
 - file: architecture/new-york-04.jpg
   title: Skybridges Between Warehouses
   alt: "Two elevated glass walkways span a narrow street between tall brick buildings, with distant towers beyond."
@@ -6032,12 +6044,6 @@
   country: United States
   city: New York
   tags: [rooftops, skyline]
-- file: places/washington-dc-16.jpg
-  title: "Elevated Station, No Exit"
-  alt: "An elevated subway platform with tracks, lamp posts, a brick church spire and apartment towers behind."
-  country: United States
-  city: New York
-  tags: [trains, skyline, rooftops]
 - file: architecture/new-york-01.jpg
   title: Tower Above the Treetops
   alt: Dark glass skyscraper rises above low brick buildings and trees under a clear blue sky.
@@ -6045,12 +6051,6 @@
   country: United States
   city: New York
   tags: [skyline]
-- file: places/new-york-02.jpg
-  title: Gold and Sands Streets
-  alt: Green street signs and yellow traffic lights stand before a brick apartment tower against a deep blue sky.
-  country: United States
-  city: New York
-  tags: [street life, doors & windows]
 # Orange County, United States
 - file: vehicles/orange-county-23.jpg
   title: Classic Mercedes Grille
@@ -6081,20 +6081,6 @@
   country: United States
   city: Orange County
   tags: [coast, old towns]
-- file: animals/orange-county-12.jpg
-  title: Five Gulls Aloft
-  alt: Five gulls fly in loose formation as dark silhouettes against a deep gray sky.
-  sub: Birds
-  country: United States
-  city: Orange County
-  tags: [birds]
-- file: architecture/orange-county-24.jpg
-  title: Hangar in the Haze
-  alt: A huge airship hangar rises above a hazy suburban sprawl and distant hills.
-  sub: Modern
-  country: United States
-  city: Orange County
-  tags: [skyline]
 - file: animals/orange-county-20.jpg
   title: Cormorant Rock
   alt: Dark cormorants perch on a white-streaked rock off a shore lined with hillside homes.
@@ -6102,16 +6088,57 @@
   country: United States
   city: Orange County
   tags: [birds, coast, countryside]
-- file: architecture/orange-county-01.jpg
-  title: Fluted Concrete Facade
-  alt: Tall narrow windows set between cream concrete ribs on a modernist building seen from below.
+- file: architecture/orange-county-24.jpg
+  title: Hangar in the Haze
+  alt: A huge airship hangar rises above a hazy suburban sprawl and distant hills.
   sub: Modern
   country: United States
   city: Orange County
-  tags: [doors & windows]
+  tags: [skyline]
 - file: nature/orange-county-10.jpg
   title: Spray Among the Rocks
   alt: White surf and flying droplets churn around dark rocks on the shore.
+  sub: Coast
+  country: United States
+  city: Orange County
+  tags: [coast]
+- file: animals/orange-county-12.jpg
+  title: Five Gulls Aloft
+  alt: Five gulls fly in loose formation as dark silhouettes against a deep gray sky.
+  sub: Birds
+  country: United States
+  city: Orange County
+  tags: [birds]
+- file: nature/orange-county-04.jpg
+  title: Purple Statice
+  alt: A dense cluster of vivid purple statice blooms with a soft green background.
+  sub: Flowers
+  country: United States
+  city: Orange County
+  tags: [gardens, flowers]
+- file: nature/orange-county-16.jpg
+  title: Barnacle Rock
+  alt: A weathered sandstone ledge pitted with barnacle-filled hollows sits at the edge of the tide.
+  sub: Coast
+  country: United States
+  city: Orange County
+  tags: [coast]
+- file: animals/orange-county-05.jpg
+  title: Gull on Grey
+  alt: A seagull glides head-on with wings spread wide against an overcast grey sky.
+  sub: Birds
+  country: United States
+  city: Orange County
+  tags: [birds]
+- file: places/orange-county-30.jpg
+  title: Evening on the Ridge
+  alt: Two hikers stand on a rocky outcrop above hillside homes under a pastel pink dusk sky.
+  country: United States
+  city: Orange County
+  tags: [street life, sunset, countryside]
+- file: nature/orange-county-11.jpg
+  title: Surf at the Rocks
+  alt: A white wave crashes against a large brown rock formation under a heavy gray sky.
   sub: Coast
   country: United States
   city: Orange County
@@ -6123,37 +6150,10 @@
   country: United States
   city: Orange County
   tags: [birds]
-- file: animals/orange-county-05.jpg
-  title: Gull on Grey
-  alt: A seagull glides head-on with wings spread wide against an overcast grey sky.
-  sub: Birds
-  country: United States
-  city: Orange County
-  tags: [birds]
-- file: nature/orange-county-11.jpg
-  title: Surf at the Rocks
-  alt: A white wave crashes against a large brown rock formation under a heavy gray sky.
-  sub: Coast
-  country: United States
-  city: Orange County
-  tags: [coast]
-- file: places/orange-county-30.jpg
-  title: Evening on the Ridge
-  alt: Two hikers stand on a rocky outcrop above hillside homes under a pastel pink dusk sky.
-  country: United States
-  city: Orange County
-  tags: [street life, sunset, countryside]
 - file: architecture/orange-county-35.jpg
   title: Beneath the Pier
   alt: Weathered wooden pilings and cross-beams recede under a pier above foamy green water.
   sub: Bridges
-  country: United States
-  city: Orange County
-  tags: [coast]
-- file: nature/orange-county-09.jpg
-  title: Wave Over the Rock
-  alt: A green-tinged wave curls in front of a dark rock offshore under a gray sky.
-  sub: Coast
   country: United States
   city: Orange County
   tags: [coast]
@@ -6177,13 +6177,6 @@
   country: United States
   city: Orange County
   tags: [cars]
-- file: nature/orange-county-31.jpg
-  title: Wave on the Sand
-  alt: A small wave bursts into white spray on a sandy beach.
-  sub: Coast
-  country: United States
-  city: Orange County
-  tags: [coast]
 - file: animals/orange-county-07.jpg
   title: Leaping Dolphin
   alt: A dolphin leaps from the gray sea beyond drifting strands of kelp.
@@ -6205,34 +6198,13 @@
   country: United States
   city: Orange County
   tags: [planes, mountains]
-- file: nature/orange-county-06.jpg
-  title: Palms at Dusk
-  alt: Silhouetted palm trees crown a dark headland above rolling gray-blue water under a glowing band of evening light.
-  sub: Coast
-  country: United States
-  city: Orange County
-  tags: [coast, sunset]
-- file: vehicles/orange-county-08.jpg
-  title: Fishing Boat on the Horizon
-  alt: A small white sportfishing boat sits on the distant horizon beyond kelp-strewn gray water.
-  sub: Boats
-  country: United States
-  city: Orange County
-  tags: [boats, coast]
-- file: nature/orange-county-14.jpg
-  title: Wall of Spray
-  alt: Foaming white spray fills the frame above a blurred dark rock in the foreground.
+- file: nature/orange-county-31.jpg
+  title: Wave on the Sand
+  alt: A small wave bursts into white spray on a sandy beach.
   sub: Coast
   country: United States
   city: Orange County
   tags: [coast]
-- file: vehicles/orange-county-19.jpg
-  title: Helicopters and Sailboat
-  alt: Two helicopters fly low over the ocean while a sailboat sits near the horizon.
-  sub: Planes
-  country: United States
-  city: Orange County
-  tags: [planes, boats, coast]
 - file: animals/orange-county-13.jpg
   title: Fin in the Kelp
   alt: "A dolphin's dorsal fin breaks the calm gray surface of the sea beside patches of kelp."
@@ -6240,6 +6212,41 @@
   country: United States
   city: Orange County
   tags: [wildlife, coast]
+- file: vehicles/orange-county-19.jpg
+  title: Helicopters and Sailboat
+  alt: Two helicopters fly low over the ocean while a sailboat sits near the horizon.
+  sub: Planes
+  country: United States
+  city: Orange County
+  tags: [planes, boats, coast]
+- file: nature/orange-county-09.jpg
+  title: Wave Over the Rock
+  alt: A green-tinged wave curls in front of a dark rock offshore under a gray sky.
+  sub: Coast
+  country: United States
+  city: Orange County
+  tags: [coast]
+- file: vehicles/orange-county-08.jpg
+  title: Fishing Boat on the Horizon
+  alt: A small white sportfishing boat sits on the distant horizon beyond kelp-strewn gray water.
+  sub: Boats
+  country: United States
+  city: Orange County
+  tags: [boats, coast]
+- file: architecture/orange-county-01.jpg
+  title: Fluted Concrete Facade
+  alt: Tall narrow windows set between cream concrete ribs on a modernist building seen from below.
+  sub: Modern
+  country: United States
+  city: Orange County
+  tags: [doors & windows]
+- file: nature/orange-county-06.jpg
+  title: Palms at Dusk
+  alt: Silhouetted palm trees crown a dark headland above rolling gray-blue water under a glowing band of evening light.
+  sub: Coast
+  country: United States
+  city: Orange County
+  tags: [coast, sunset]
 - file: nature/orange-county-28.jpg
   title: Golden Sea Glow
   alt: A bright sun and a long golden reflection fill the sky and sea above a dark shoreline.
@@ -6254,20 +6261,13 @@
   country: United States
   city: Orange County
   tags: [gardens]
-- file: nature/orange-county-16.jpg
-  title: Barnacle Rock
-  alt: A weathered sandstone ledge pitted with barnacle-filled hollows sits at the edge of the tide.
+- file: nature/orange-county-14.jpg
+  title: Wall of Spray
+  alt: Foaming white spray fills the frame above a blurred dark rock in the foreground.
   sub: Coast
   country: United States
   city: Orange County
   tags: [coast]
-- file: nature/orange-county-04.jpg
-  title: Purple Statice
-  alt: A dense cluster of vivid purple statice blooms with a soft green background.
-  sub: Flowers
-  country: United States
-  city: Orange County
-  tags: [gardens, flowers]
 - file: places/orange-county-26.jpg
   title: Hillside Street
   alt: A quiet street climbs toward terraced hillside homes under a clear blue sky.
@@ -6311,27 +6311,6 @@
   country: United States
   city: Palomar Mountain
   tags: [sunset, mountains]
-- file: nature/palomar-mountain-06.jpg
-  title: Sun Over the Clouds
-  alt: A glowing yellow sun breaks through bands of cloud above a sea of clouds and dark ridges.
-  sub: "Skies & Weather"
-  country: United States
-  city: Palomar Mountain
-  tags: [sunset, mountains]
-- file: nature/palomar-mountain-08.jpg
-  title: Setting Sun Glow
-  alt: The bright setting sun burns through orange haze above distant dark ridges.
-  sub: "Skies & Weather"
-  country: United States
-  city: Palomar Mountain
-  tags: [sunset]
-- file: animals/palomar-mountain-04.jpg
-  title: Ants on Old Wood
-  alt: "Small ants swarm around holes in a weathered, cracked tree trunk."
-  sub: Wildlife
-  country: United States
-  city: Palomar Mountain
-  tags: [wildlife]
 - file: animals/palomar-mountain-03.jpg
   title: Ducks on the Pond
   alt: Small dark ducks float on a calm pond with reeds and green trees mirrored in the water.
@@ -6339,6 +6318,13 @@
   country: United States
   city: Palomar Mountain
   tags: [birds, reflections]
+- file: animals/palomar-mountain-04.jpg
+  title: Ants on Old Wood
+  alt: "Small ants swarm around holes in a weathered, cracked tree trunk."
+  sub: Wildlife
+  country: United States
+  city: Palomar Mountain
+  tags: [wildlife]
 - file: nature/palomar-mountain-09.jpg
   title: Twig in Purple Haze
   alt: A leafy twig stands in sharp focus against a soft purple and pink dusk haze.
@@ -6353,20 +6339,6 @@
   country: United States
   city: Palomar Mountain
   tags: [mountains]
-- file: nature/palomar-mountain-05.jpg
-  title: Looking Up the Trunk
-  alt: A rough-barked tree trunk and bare branches seen from below against a pale sky.
-  sub: Forest
-  country: United States
-  city: Palomar Mountain
-  tags: []
-- file: nature/palomar-mountain-12.jpg
-  title: Valley of Power Poles
-  alt: A line of utility poles crosses a wide dry golden valley toward distant hills.
-  sub: Countryside
-  country: United States
-  city: Palomar Mountain
-  tags: [mountains, desert, old towns]
 - file: nature/palomar-mountain-11.jpg
   title: Dead Trees Above the Clouds
   alt: Bare dead branches frame a bank of low cloud rolling over forested slopes and a winding road.
@@ -6374,6 +6346,20 @@
   country: United States
   city: Palomar Mountain
   tags: [mountains]
+- file: nature/palomar-mountain-12.jpg
+  title: Valley of Power Poles
+  alt: A line of utility poles crosses a wide dry golden valley toward distant hills.
+  sub: Countryside
+  country: United States
+  city: Palomar Mountain
+  tags: [mountains, desert, old towns]
+- file: nature/palomar-mountain-05.jpg
+  title: Looking Up the Trunk
+  alt: A rough-barked tree trunk and bare branches seen from below against a pale sky.
+  sub: Forest
+  country: United States
+  city: Palomar Mountain
+  tags: []
 - file: nature/palomar-mountain-02.jpg
   title: Meadow and Pole
   alt: A lone utility pole stands in a dry golden meadow beneath a wooded hillside.
@@ -6381,6 +6367,20 @@
   country: United States
   city: Palomar Mountain
   tags: [countryside]
+- file: nature/palomar-mountain-06.jpg
+  title: Sun Over the Clouds
+  alt: A glowing yellow sun breaks through bands of cloud above a sea of clouds and dark ridges.
+  sub: "Skies & Weather"
+  country: United States
+  city: Palomar Mountain
+  tags: [sunset, mountains]
+- file: nature/palomar-mountain-08.jpg
+  title: Setting Sun Glow
+  alt: The bright setting sun burns through orange haze above distant dark ridges.
+  sub: "Skies & Weather"
+  country: United States
+  city: Palomar Mountain
+  tags: [sunset]
 # Red Rock Canyon, United States
 - file: nature/red-rock-canyon-07.jpg
   title: Hikers on the Ledge
@@ -6417,13 +6417,6 @@
   country: United States
   city: Red Rock Canyon
   tags: [desert, red rocks, mountains, old towns]
-- file: nature/red-rock-canyon-08.jpg
-  title: Rock Face in Profile
-  alt: A layered sandstone outcrop juts against a clear blue sky.
-  sub: Deserts
-  country: United States
-  city: Red Rock Canyon
-  tags: [red rocks, desert]
 - file: nature/red-rock-canyon-04.jpg
   title: Red and Cream Peak
   alt: A rust-red rock face topped with pale cream sandstone against a deep blue sky.
@@ -6438,6 +6431,13 @@
   country: United States
   city: Red Rock Canyon
   tags: [red rocks, desert]
+- file: nature/red-rock-canyon-13.jpg
+  title: Pale Cliffs and Boulders
+  alt: Pale sandstone boulders in the foreground below a large grey cliff face under a muted sky.
+  sub: Mountains
+  country: United States
+  city: Red Rock Canyon
+  tags: [mountains, red rocks]
 - file: nature/red-rock-canyon-05.jpg
   title: Swirled Sandstone
   alt: A rounded sandstone formation with swirling bands of red and cream.
@@ -6466,13 +6466,13 @@
   country: United States
   city: Red Rock Canyon
   tags: [desert, red rocks, mountains]
-- file: nature/red-rock-canyon-13.jpg
-  title: Pale Cliffs and Boulders
-  alt: Pale sandstone boulders in the foreground below a large grey cliff face under a muted sky.
-  sub: Mountains
+- file: nature/red-rock-canyon-08.jpg
+  title: Rock Face in Profile
+  alt: A layered sandstone outcrop juts against a clear blue sky.
+  sub: Deserts
   country: United States
   city: Red Rock Canyon
-  tags: [mountains, red rocks]
+  tags: [red rocks, desert]
 # San Luis Obispo, United States
 - file: vehicles/san-luis-obispo-05.jpg
   title: Wreck in the Shallows
@@ -6495,13 +6495,6 @@
   country: United States
   city: San Luis Obispo
   tags: [birds]
-- file: animals/san-luis-obispo-03.jpg
-  title: Gull Against the Blue
-  alt: A gull soars alone against a clear blue sky.
-  sub: Birds
-  country: United States
-  city: San Luis Obispo
-  tags: [birds]
 - file: places/san-luis-obispo-02.jpg
   title: Riding the Whitewater
   alt: A surfer in a wetsuit stands on a board in churning white surf.
@@ -6515,6 +6508,13 @@
   country: United States
   city: San Luis Obispo
   tags: [sunset, old towns]
+- file: animals/san-luis-obispo-03.jpg
+  title: Gull Against the Blue
+  alt: A gull soars alone against a clear blue sky.
+  sub: Birds
+  country: United States
+  city: San Luis Obispo
+  tags: [birds]
 # Seattle, United States
 - file: architecture/seattle-05.jpg
   title: Under the Canopy
@@ -6550,13 +6550,6 @@
   country: United States
   city: Seattle
   tags: [monuments]
-- file: architecture/seattle-04.jpg
-  title: Ribbed Stone Facade
-  alt: "Sunlight flares along the vertical ribs of a tall stone-clad tower, with leaves framing the corner."
-  sub: Modern
-  country: United States
-  city: Seattle
-  tags: []
 - file: vehicles/seattle-07.jpg
   title: Schooner and Cruise Ship
   alt: A tall-masted sailing boat glides past a large cruise ship on hazy Puget Sound.
@@ -6567,20 +6560,6 @@
 - file: vehicles/seattle-12.jpg
   title: Gear and Wing Detail
   alt: "The landing gear, wing root and fuselage of an unfinished jet in protective green primer."
-  sub: Planes
-  country: United States
-  city: Seattle
-  tags: [planes]
-- file: vehicles/seattle-13.jpg
-  title: Noses in a Row
-  alt: Green primer-coated jet fuselages crowd together on a wet ramp in front of a tree line.
-  sub: Planes
-  country: United States
-  city: Seattle
-  tags: [planes]
-- file: vehicles/seattle-14.jpg
-  title: Takeoff Beside the Dreamlifter
-  alt: A small propeller plane lifts off a wet runway as a Dreamlifter sits in the distance.
   sub: Planes
   country: United States
   city: Seattle
@@ -6631,13 +6610,6 @@
   country: United States
   city: Seattle
   tags: [planes, storms]
-- file: vehicles/seattle-10.jpg
-  title: Dreamlifter at Rest
-  alt: A Dreamlifter cargo jet parked on the apron with forested hills beyond.
-  sub: Planes
-  country: United States
-  city: Seattle
-  tags: [planes]
 - file: architecture/seattle-16.jpg
   title: Quad Path in Summer
   alt: A brick path runs through green lawns and tall trees toward collegiate Gothic buildings.
@@ -6645,6 +6617,20 @@
   country: United States
   city: Seattle
   tags: [gardens, street life]
+- file: architecture/seattle-04.jpg
+  title: Ribbed Stone Facade
+  alt: "Sunlight flares along the vertical ribs of a tall stone-clad tower, with leaves framing the corner."
+  sub: Modern
+  country: United States
+  city: Seattle
+  tags: []
+- file: vehicles/seattle-14.jpg
+  title: Takeoff Beside the Dreamlifter
+  alt: A small propeller plane lifts off a wet runway as a Dreamlifter sits in the distance.
+  sub: Planes
+  country: United States
+  city: Seattle
+  tags: [planes]
 - file: places/seattle-02.jpg
   title: Market Place Parking
   alt: A vintage Public Parking sign stands in front of blue glass towers as pedestrians walk past.
@@ -6665,6 +6651,20 @@
   country: United States
   city: Seattle
   tags: [planes]
+- file: vehicles/seattle-13.jpg
+  title: Noses in a Row
+  alt: Green primer-coated jet fuselages crowd together on a wet ramp in front of a tree line.
+  sub: Planes
+  country: United States
+  city: Seattle
+  tags: [planes]
+- file: vehicles/seattle-10.jpg
+  title: Dreamlifter at Rest
+  alt: A Dreamlifter cargo jet parked on the apron with forested hills beyond.
+  sub: Planes
+  country: United States
+  city: Seattle
+  tags: [planes]
 # Southern Utah, United States
 - file: nature/utah-04.jpg
   title: Road to the Red Hills
@@ -6673,13 +6673,6 @@
   country: United States
   city: Southern Utah
   tags: [desert, mountains, cars, old towns]
-- file: nature/utah-02.jpg
-  title: Highway Through the Cliffs
-  alt: "An interstate winds below layered desert cliffs, with cars and a truck under a clear blue sky."
-  sub: Deserts
-  country: United States
-  city: Southern Utah
-  tags: [desert, cars, red rocks]
 - file: nature/utah-06.jpg
   title: Mountain Above the Scrub
   alt: "A rugged grey mountain rises above sunlit green scrub and bare dead trees, with a large white cloud in the blue sky."
@@ -6707,13 +6700,13 @@
   country: United States
   city: Southern Utah
   tags: [boats, red rocks, desert]
-- file: nature/utah-01.jpg
-  title: Banded Mesa
-  alt: A banded mesa of grey and rose-colored rock rises above a scrubby hillside under a deep blue sky with white clouds.
+- file: nature/utah-02.jpg
+  title: Highway Through the Cliffs
+  alt: "An interstate winds below layered desert cliffs, with cars and a truck under a clear blue sky."
   sub: Deserts
   country: United States
   city: Southern Utah
-  tags: [desert, mountains, red rocks, countryside, flowers]
+  tags: [desert, cars, red rocks]
 - file: vehicles/utah-08.jpg
   title: Helicopter in Blue
   alt: A dark military helicopter flies alone across a deep blue sky.
@@ -6721,6 +6714,13 @@
   country: United States
   city: Southern Utah
   tags: [planes]
+- file: nature/utah-01.jpg
+  title: Banded Mesa
+  alt: A banded mesa of grey and rose-colored rock rises above a scrubby hillside under a deep blue sky with white clouds.
+  sub: Deserts
+  country: United States
+  city: Southern Utah
+  tags: [desert, mountains, red rocks, countryside, flowers]
 - file: places/utah-09.jpg
   title: Into the Sun
   alt: "The low sun glows gold behind a dark frame of posts and power lines, with distant hills and a transmission tower in silhouette."
@@ -6742,41 +6742,6 @@
   country: United States
   city: Washington DC
   tags: [birds, wildlife, flowers]
-- file: architecture/washington-dc-11.jpg
-  title: Jet over the Cornice
-  alt: A passenger jet crossing the grey sky above the carved state names on the Lincoln Memorial frieze.
-  sub: Monuments
-  country: United States
-  city: Washington DC
-  tags: [planes, monuments]
-- file: architecture/washington-dc-09.jpg
-  title: Lincoln Memorial Storm
-  alt: "The Lincoln Memorial's columned facade with visitors on the steps under dark clouds."
-  sub: "Georgian & Classical"
-  country: United States
-  city: Washington DC
-  tags: [monuments, street life, storms]
-- file: architecture/washington-dc-01.jpg
-  title: Treasury Under Scaffolding
-  alt: Ionic columns of the Treasury Department building with a bronze statue and scaffolding at its base.
-  sub: "Georgian & Classical"
-  country: United States
-  city: Washington DC
-  tags: [monuments, statues]
-- file: architecture/washington-dc-10.jpg
-  title: Gettysburg Address
-  alt: "The Gettysburg Address carved into the wall inside the Lincoln Memorial, with eagles and a mural above."
-  sub: Monuments
-  country: United States
-  city: Washington DC
-  tags: [monuments, interiors]
-- file: architecture/washington-dc-02.jpg
-  title: Flags Along the Colonnade
-  alt: A long neoclassical government building with tall columns and American flags above a tree-lined street.
-  sub: "Georgian & Classical"
-  country: United States
-  city: Washington DC
-  tags: [street life]
 - file: places/washington-dc-14.jpg
   title: Capitol South Platform
   alt: "Passengers on a Metro platform beneath a coffered vault, with a train waiting at the right."
@@ -6790,6 +6755,27 @@
   country: United States
   city: Washington DC
   tags: [wildlife]
+- file: architecture/washington-dc-09.jpg
+  title: Lincoln Memorial Storm
+  alt: "The Lincoln Memorial's columned facade with visitors on the steps under dark clouds."
+  sub: "Georgian & Classical"
+  country: United States
+  city: Washington DC
+  tags: [monuments, street life, storms]
+- file: architecture/washington-dc-10.jpg
+  title: Gettysburg Address
+  alt: "The Gettysburg Address carved into the wall inside the Lincoln Memorial, with eagles and a mural above."
+  sub: Monuments
+  country: United States
+  city: Washington DC
+  tags: [monuments, interiors]
+- file: architecture/washington-dc-01.jpg
+  title: Treasury Under Scaffolding
+  alt: Ionic columns of the Treasury Department building with a bronze statue and scaffolding at its base.
+  sub: "Georgian & Classical"
+  country: United States
+  city: Washington DC
+  tags: [monuments, statues]
 - file: architecture/washington-dc-07.jpg
   title: Monument Beyond the Fountains
   alt: The Washington Monument seen across fountains and a crowded lawn under stormy skies.
@@ -6797,13 +6783,6 @@
   country: United States
   city: Washington DC
   tags: [monuments, street life, reflections, storms]
-- file: architecture/washington-dc-06.jpg
-  title: Atlantic Pavilion
-  alt: The Atlantic arch of the World War II Memorial with wreath-topped pillars and visitors at the rail.
-  sub: Monuments
-  country: United States
-  city: Washington DC
-  tags: [monuments, street life]
 - file: places/washington-dc-05.jpg
   title: Across the National Mall
   alt: "Federal buildings and a dark modern museum beyond a sloping, dry lawn with walkers on a path."
@@ -6824,6 +6803,27 @@
   country: United States
   city: Washington DC
   tags: [monuments]
+- file: architecture/washington-dc-06.jpg
+  title: Atlantic Pavilion
+  alt: The Atlantic arch of the World War II Memorial with wreath-topped pillars and visitors at the rail.
+  sub: Monuments
+  country: United States
+  city: Washington DC
+  tags: [monuments, street life]
+- file: architecture/washington-dc-02.jpg
+  title: Flags Along the Colonnade
+  alt: A long neoclassical government building with tall columns and American flags above a tree-lined street.
+  sub: "Georgian & Classical"
+  country: United States
+  city: Washington DC
+  tags: [street life]
+- file: architecture/washington-dc-11.jpg
+  title: Jet over the Cornice
+  alt: A passenger jet crossing the grey sky above the carved state names on the Lincoln Memorial frieze.
+  sub: Monuments
+  country: United States
+  city: Washington DC
+  tags: [planes, monuments]
 - file: architecture/washington-dc-03.jpg
   title: Obelisk Under Cloud
   alt: The Washington Monument rising from a grassy hill beneath a heavy grey sky.
