@@ -1,10 +1,13 @@
 ---
 // The Favorites shelf in the home page's About section: tabs, one row of pictures per tab.
 // The lists are in src/data/favorites.ts. Tabs change only on a click (or arrow keys).
-import { favorites } from '../data/favorites';
+import { favorites, TRAIN_STYLE, PHONE_LAYOUT } from '../data/favorites';
+
+const drawings = import.meta.glob<string>('../assets/trains/*.svg', { query: '?raw', import: 'default', eager: true });
+const train = (name: string) => drawings[`../assets/trains/${TRAIN_STYLE}-${name}.svg`] ?? '';
 ---
 
-<section class="shelf" aria-labelledby="fav-label">
+<section class="shelf" aria-labelledby="fav-label" data-phone={PHONE_LAYOUT}>
   <p class="label" id="fav-label">Favorites</p>
   <div class="tabs" role="tablist" aria-labelledby="fav-label">
     {
@@ -34,9 +37,13 @@ import { favorites } from '../data/favorites';
       >
         {g.items.map((f) => (
           <li>
-            <span class="pic">
-              <img src={f.image} alt="" loading="lazy" decoding="async" />
-            </span>
+            {g.kind === 'train' ? (
+              <span class="pic" set:html={train(f.image)} />
+            ) : (
+              <span class="pic">
+                <img src={f.image} alt="" loading="lazy" decoding="async" />
+              </span>
+            )}
             <span class="t">{f.title}</span>
             <span class="s">{f.sub}</span>
           </li>
@@ -198,8 +205,17 @@ import { favorites } from '../data/favorites';
     object-fit: contain;
     padding: 10%;
   }
-  .train .pic img {
-    padding: 8% 6%;
+  .train .pic :global(svg) {
+    display: block;
+    width: 100%;
+    height: auto;
+    padding: 0 6%;
+    box-sizing: border-box;
+    color: var(--text);
+    transition: transform 0.4s cubic-bezier(0.3, 0.7, 0.2, 1);
+  }
+  .train li:hover .pic :global(svg) {
+    transform: scale(1.04);
   }
   .hike .pic {
     aspect-ratio: 4 / 3;
@@ -218,27 +234,37 @@ import { favorites } from '../data/favorites';
       border-radius: 18px;
     }
     .tabs {
-      margin: 0 -16px 14px;
-      padding: 0 16px;
+      margin: 0 0 14px;
+      padding: 0;
     }
-    /* iPhone: three across, swipe for the rest. */
+    /* iPhone: no swiping. 'grid' = two by two, 'row' = all of them small, side by side. */
+    .tabs {
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .tabs button {
+      padding: 5px 11px;
+      font-size: 12.5px;
+    }
     .row {
-      grid-template-columns: none;
-      grid-auto-flow: column;
-      grid-auto-columns: calc((100% - 20px) / 3);
-      gap: 10px;
-      margin: 0 -16px;
-      padding: 0 16px;
-      overflow-x: auto;
-      scroll-snap-type: x mandatory;
-      scroll-padding: 0 16px;
-      scrollbar-width: none;
+      gap: 14px 12px;
     }
-    .row::-webkit-scrollbar {
-      display: none;
+    [data-phone='grid'] .row {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
-    li {
-      scroll-snap-align: start;
+    [data-phone='row'] .row {
+      grid-template-columns: repeat(var(--n), minmax(0, 1fr));
+      gap: 8px;
+    }
+    [data-phone='row'] .pic {
+      border-radius: 8px;
+      margin-bottom: 6px;
+    }
+    [data-phone='row'] .t {
+      font-size: 11.5px !important;
+    }
+    [data-phone='row'] .s {
+      font-size: 10.5px !important;
     }
     .t {
       font-size: 13px;

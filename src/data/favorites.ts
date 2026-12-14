@@ -2,19 +2,25 @@
 // opens by default. Pictures live in public/about/favorites/ (and the song covers in
 // public/about/covers/, shared with the record). `kind` sets the picture's shape:
 //   cover  square album cover          lego   cut-out set on a tile
-//   poster 2:3 movie poster            train  cut-out first car, nose to the left
+//   poster 2:3 movie poster            train  drawn first car, nose to the left
 //   hike   landscape that fades into the card
-// Picture sources (Wikimedia Commons): ICE 4 by DeffiSK (CC BY-SA 4.0); Shinkansen N700 head car,
-// see the Commons file used; NS ICMm 4223 by Alex Noble (CC0); Stockholm A25G tram no. 71 by AleWi
-// (CC BY-SA 4.0); Seven Sisters, 20200905_Seven_Sisters-5.jpg. Cairngorms, Yosemite and Joshua Tree
-// are my own photos. LEGO set pictures from BrickLink; posters and covers from their publishers.
+// Picture sources: Seven Sisters photo from Wikimedia Commons (20200905_Seven_Sisters-5.jpg);
+// Cairngorms, Yosemite and Joshua Tree are my own photos; the trains are drawn for this site.
+// LEGO set pictures from BrickLink; posters and covers from their publishers.
 export type FavoriteKind = 'cover' | 'lego' | 'poster' | 'train' | 'hike';
 
 export interface Favorite {
   title: string;
   sub: string;
+  /** A picture in public/, or for trains the name of a drawing in src/assets/trains/. */
   image: string;
 }
+
+/** How the trains are drawn: 'flat' (colour, no outlines), 'ink' (colour with outlines) or 'line'. */
+export const TRAIN_STYLE: 'flat' | 'ink' | 'line' = 'ink';
+
+/** On iPhone: 'grid' (two by two) or 'row' (all four small, side by side). */
+export const PHONE_LAYOUT: 'grid' | 'row' = 'grid';
 
 export interface FavoriteGroup {
   id: string;
@@ -43,7 +49,6 @@ export const favorites: FavoriteGroup[] = [
     label: 'LEGO sets',
     kind: 'lego',
     items: [
-      { title: 'Imperial Star Destroyer', sub: '6211 · 2006', image: '/about/imperial-star-destroyer.webp' },
       { title: 'Death Star', sub: '10188 · 2008', image: fav('death-star.webp') },
       { title: 'The SHIELD Helicarrier', sub: '76042 · 2015', image: fav('helicarrier.webp') },
       { title: 'MB-01 Eagle Command Base', sub: '7690 · 2007', image: fav('eagle-command-base.webp') },
@@ -66,10 +71,10 @@ export const favorites: FavoriteGroup[] = [
     label: 'Trains',
     kind: 'train',
     items: [
-      { title: 'ICE', sub: 'Germany', image: fav('ice.webp') },
-      { title: 'Shinkansen', sub: 'Japan', image: fav('shinkansen.webp') },
-      { title: 'NS Intercity', sub: 'Netherlands', image: fav('ns-intercity.webp') },
-      { title: 'Heritage tram, line 7N', sub: 'Stockholm', image: fav('stockholm-7n.webp') },
+      { title: 'ICE', sub: 'Germany', image: 'ice' },
+      { title: 'Shinkansen', sub: 'Japan', image: 'shinkansen' },
+      { title: 'NS Intercity double-decker', sub: 'Netherlands', image: 'ns' },
+      { title: 'Heritage tram, line 7N', sub: 'Stockholm', image: 'tram' },
     ],
   },
   {
