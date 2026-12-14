@@ -77,7 +77,7 @@ export const favorites: FavoriteGroup[] = [
       { title: 'ICE', sub: 'Germany', image: 'ice' },
       { title: 'Shinkansen', sub: 'Japan', image: 'shinkansen' },
       { title: 'NS Intercity', sub: 'Netherlands', image: 'ns' },
-      { title: 'Tram 7N', sub: 'Stockholm', image: 'tram' },
+      { title: 'Tram 7N', sub: 'Sweden', image: 'tram' },
     ],
   },
   {
