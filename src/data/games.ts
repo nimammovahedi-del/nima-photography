@@ -36,13 +36,13 @@ export const games: Game[] = [
     slug: 'neon-nightrunner',
     name: 'Neon Nightrunner',
     home:
-      'Arcade night racing through a neon city under curfew. See the trailer, the six cars from first sketch to now, and how a shelved game turned into a racing one.',
+      'Arcade night racing through a neon city under curfew. Free for Windows and Mac: see the trailer, the six cars from first sketch to now, and how a shelved game turned into a racing one.',
     summary:
-      'Arcade night racing through a neon city under curfew: pick a car, drift the wet streets and reach the transmitter before the clock runs out. Made in Godot. Watch the trailer and see how I made it.',
-    tags: ['In development', 'Godot', 'Desktop', 'Trailer'],
+      'Arcade night racing through a neon city under curfew: pick a car, drift the wet streets and reach the transmitter before the clock runs out. Free for Windows and Mac, made in Godot. Watch the trailer and see how I made it.',
+    tags: ['Free', 'Windows and Mac', 'Godot', 'Trailer'],
+    url: 'https://neonnightrun.pages.dev/downloads.html#game',
     thumb: '/games/neon-nightrunner/banner.webp',
     read: 'Trailer and how I made it',
-    soon: 'In development',
   },
   {
     slug: 'oc-lockdown',

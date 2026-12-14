@@ -13,6 +13,7 @@ import { games } from '../../data/games';
 const game = games.find((g) => g.slug === 'neon-nightrunner')!;
 const site = 'https://neonnightrun.pages.dev/';
 const host = 'neonnightrun.pages.dev';
+const download = 'https://neonnightrun.pages.dev/downloads.html#game';
 const f = (n: string) => `/games/neon-nightrunner/${n}`;
 const still = (src: string, alt: string, ratio = '16 / 9'): Media => ({ kind: 'image', src: f(src), alt, ratio });
 const clip = (name: string, alt: string): Media => ({
@@ -139,9 +140,11 @@ const steps = [
       <h1>{game.name}</h1>
       <p class="tagline">Arcade night racing through a neon city under curfew.</p>
       <div class="actions">
-        <a class="btn" href={site} target="_blank" rel="noopener">Visit the game’s site <span aria-hidden="true">↗</span></a>
-        <ul class="tags">{['In development', 'Godot', 'Desktop', 'Six cars', 'Eleven routes'].map((x) => <li>{x}</li>)}</ul>
+        <a class="btn" href={download} target="_blank" rel="noopener">Download the game <span aria-hidden="true">↗</span></a>
+        <a class="link" href={site} target="_blank" rel="noopener">Visit the game’s site <span aria-hidden="true">↗</span></a>
       </div>
+      <ul class="tags">{['Free', 'Windows and Mac', 'Version 0.1.0', 'Godot', 'Six cars'].map((x) => <li>{x}</li>)}</ul>
+      <p class="mac">The Mac version hasn’t been tested on a Mac yet.</p>
     </header>
 
     <div class="wide hero">
@@ -150,7 +153,7 @@ const steps = [
 
     <section class="block premise">
       <p>You carry a list of the people the authorities will take tonight. Get it across the city and on the air before curfew, and they can get out in time. That’s the whole story. The rest is driving: pick a car, race a route through the rain, slide round the square corners and reach the last mast before the clock runs out.</p>
-      <p>It didn’t start as a racing game. The city was built for a different game, which I shelved after ten days, and the racing game grew out of what was left. It is a prototype for now, playable but not public, and non-commercial.</p>
+      <p>It didn’t start as a racing game. The city was built for a different game, which I shelved after ten days, and the racing game grew out of what was left. Version 0.1.0 came out on 10 December: free for Windows and Mac, with eleven routes across six districts and six cars.</p>
     </section>
 
     <section class="block" id="trailer">
@@ -187,6 +190,7 @@ const steps = [
       </ol>
       <p>You drive with W, A, S and D. Space is the handbrake, Shift spends the boost, F slows time for two seconds and R puts you back at the last mast. Each route has its own curfew on Easy, Medium and Hard, and a car that stops for too long ends the run.</p>
     </section>
+
 
     <section class="block" id="city">
       <h2>The city</h2>
@@ -284,7 +288,7 @@ const steps = [
         <li>
           <p class="when">From 29 November</p>
           <h3>The drift, three times</h3>
-          <p>The first slides looked good and were useless: the car glided, kept its speed and couldn’t make the city’s square corners. The second version turned the car’s path, not just its nose, but I found it too strong. A third is being tuned now.</p>
+          <p>The first slides looked good and were useless: the car glided, kept its speed and couldn’t make the city’s square corners. The second version turned the car’s path, not just its nose, but I found it too strong, and a third version followed.</p>
         </li>
       </ol>
       <div class="wide pair">
@@ -390,8 +394,8 @@ const steps = [
     </section>
 
     <footer class="end">
-      <a class="btn big" href={site} target="_blank" rel="noopener">Visit the game’s site <span aria-hidden="true">↗</span></a>
-      <p class="note">In development. A playable prototype exists, but it isn’t public yet.</p>
+      <a class="btn big" href={download} target="_blank" rel="noopener">Download Neon Nightrunner <span aria-hidden="true">↗</span></a>
+      <p class="note">Free for Windows and Mac. Version 0.1.0.</p>
       <nav class="pager" aria-label="Games">
         <a href="/#games"><span aria-hidden="true">←</span> All games</a>
         <a href="/#projects">Projects <span aria-hidden="true">→</span></a>
@@ -1092,5 +1096,22 @@ const steps = [
     .cars {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+  }
+
+  .actions .link {
+    color: var(--text);
+    font-size: 15px;
+    text-decoration: none;
+  }
+  .actions .link:hover {
+    color: var(--tan);
+  }
+  .intro .mac {
+    margin: -4px 0 0;
+    font-size: 14px;
+    color: var(--muted);
+  }
+  .block p a {
+    color: var(--text);
   }
 </style>
