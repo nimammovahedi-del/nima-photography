@@ -1,9 +1,10 @@
 ---
-// The four "now" cards in the home page's About section. Text and pictures: `aboutNow` in
+// The "now" cards and the Favorites shelf in the home page's About section. Text and pictures: `aboutNow` in
 // src/site.config.ts. The book turns over by itself (drag or tap it), the record spins (tap to pause)
 // and carries a new song every two hours (src/data/songs.ts).
 import { aboutNow } from '../site.config';
 import { songs } from '../data/songs';
+import FavoritesShelf from './FavoritesShelf.astro';
 
 const song = songs[0];
 const cover = `/about/covers/${song.cover}.webp`;
@@ -38,7 +39,7 @@ const cover = `/about/covers/${song.cover}.webp`;
     <p class="by">{song.by} · {song.album}</p>
   </figure>
 
-  <div class="now-card row-card rank-card">
+  <div class="now-card row-card rank-card wide">
     <img class="rank-icon" src={aboutNow.rank.icon} alt="" width="56" height="56" />
     <div>
       <p class="label">{aboutNow.rank.game} rank</p>
@@ -46,12 +47,7 @@ const cover = `/about/covers/${song.cover}.webp`;
     </div>
   </div>
 
-  <div class="now-card lego-card">
-    <p class="label">Favorite LEGO set</p>
-    <img class="lego-img" src={aboutNow.lego.image} alt={`LEGO set ${aboutNow.lego.set}, ${aboutNow.lego.name}`} width="268" height="92" />
-    <p class="title small">{aboutNow.lego.name}</p>
-    <p class="by">Set {aboutNow.lego.set}</p>
-  </div>
+  <FavoritesShelf />
 </aside>
 
 <script>
@@ -394,21 +390,13 @@ const cover = `/about/covers/${song.cover}.webp`;
     object-fit: contain;
     transition: transform 0.4s cubic-bezier(0.3, 0.7, 0.2, 1);
   }
+  .rank-card.wide {
+    grid-column: 1 / -1;
+  }
   .rank-card:hover .rank-icon {
     transform: scale(1.08) rotate(-4deg);
   }
 
-  .lego-img {
-    display: block;
-    width: 100%;
-    height: 110px;
-    margin: 4px 0 12px;
-    object-fit: contain;
-    transition: transform 0.5s cubic-bezier(0.3, 0.7, 0.2, 1);
-  }
-  .lego-card:hover .lego-img {
-    transform: scale(1.03);
-  }
 
   @media (prefers-reduced-motion: reduce) {
     .book3d,
@@ -470,12 +458,14 @@ const cover = `/about/covers/${song.cover}.webp`;
       align-items: flex-start;
       gap: 10px;
     }
+    .row-card.wide {
+      flex-direction: row;
+      align-items: center;
+      gap: 14px;
+    }
     .rank-icon {
       width: 46px;
       height: 46px;
-    }
-    .lego-img {
-      height: auto;
     }
   }
 </style>

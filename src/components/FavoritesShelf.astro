@@ -1,0 +1,280 @@
+---
+// The Favorites shelf in the home page's About section: tabs, one row of pictures per tab.
+// The lists are in src/data/favorites.ts. Tabs change only on a click (or arrow keys).
+import { favorites, TRAIN_STYLE, PHONE_LAYOUT, OPEN_TAB } from '../data/favorites';
+
+const drawings = import.meta.glob<string>('../assets/trains/*.svg', { query: '?raw', import: 'default', eager: true });
+const train = (name: string) => drawings[`../assets/trains/${TRAIN_STYLE}-${name}.svg`] ?? '';
+---
+
+<section class="shelf" aria-labelledby="fav-label" data-phone={PHONE_LAYOUT}>
+  <p class="label" id="fav-label">Favorites</p>
+  <div class="tabs" role="tablist" aria-labelledby="fav-label">
+    {
+      favorites.map((g, i) => (
+        <button
+          type="button"
+          role="tab"
+          id={`fav-tab-${g.id}`}
+          aria-controls={`fav-panel-${g.id}`}
+          aria-selected={g.id === OPEN_TAB ? 'true' : 'false'}
+          tabindex={g.id === OPEN_TAB ? 0 : -1}
+        >
+          {g.label}
+        </button>
+      ))
+    }
+  </div>
+  {
+    favorites.map((g, i) => (
+      <ul
+        class={`row ${g.kind}`}
+        role="tabpanel"
+        id={`fav-panel-${g.id}`}
+        aria-labelledby={`fav-tab-${g.id}`}
+        style={`--n: ${g.items.length}`}
+        hidden={g.id !== OPEN_TAB}
+      >
+        {g.items.map((f) => (
+          <li>
+            {g.kind === 'train' ? (
+              <span class="pic" set:html={train(f.image)} />
+            ) : (
+              <span class="pic">
+                <img src={f.image} alt="" loading="lazy" decoding="async" />
+              </span>
+            )}
+            <span class="t">{f.title}</span>
+            <span class="s">{f.sub}</span>
+          </li>
+        ))}
+      </ul>
+    ))
+  }
+</section>
+
+<script>
+  document.querySelectorAll<HTMLElement>('.shelf').forEach((shelf) => {
+    const tabs = [...shelf.querySelectorAll<HTMLButtonElement>('[role="tab"]')];
+    const select = (tab: HTMLButtonElement) => {
+      tabs.forEach((t) => {
+        const on = t === tab;
+        t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
+        shelf.querySelector<HTMLElement>(`#${t.getAttribute('aria-controls')}`)!.hidden = !on;
+      });
+    };
+    tabs.forEach((tab, i) => {
+      tab.addEventListener('click', () => { shelf.classList.add('picked'); select(tab); });
+      tab.addEventListener('keydown', (e) => {
+        const step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+        if (!step) return;
+        e.preventDefault();
+        const next = tabs[(i + step + tabs.length) % tabs.length];
+        shelf.classList.add('picked');
+        select(next);
+        next.focus();
+      });
+    });
+  });
+</script>
+
+<style>
+  .shelf {
+    grid-column: 1 / -1;
+    padding: 18px 20px 22px;
+    border: 1px solid var(--line);
+    border-radius: 30px;
+    background: var(--sheet);
+    transition: border-color 0.25s;
+  }
+  .shelf:hover {
+    border-color: var(--accent-deep);
+  }
+  .label {
+    margin: 0 0 10px;
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .tabs {
+    display: flex;
+    gap: 6px;
+    margin: 0 -20px 18px;
+    padding: 0 20px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .tabs::-webkit-scrollbar {
+    display: none;
+  }
+  .tabs button {
+    flex: none;
+    padding: 6px 14px;
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    background: transparent;
+    color: var(--muted);
+    font: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    transition: color 0.2s, border-color 0.2s, background-color 0.2s;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .tabs button:hover {
+    color: var(--text);
+    border-color: var(--accent-deep);
+  }
+  .tabs button[aria-selected='true'] {
+    background: var(--text);
+    border-color: var(--text);
+    color: var(--bg);
+  }
+  .tabs button:focus-visible {
+    outline: 1px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  .row {
+    display: grid;
+    grid-template-columns: repeat(var(--n), minmax(0, 1fr));
+    gap: 14px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .shelf.picked .row {
+    animation: show 0.25s ease-out;
+  }
+  .row[hidden] {
+    display: none;
+  }
+  @keyframes show {
+    from { opacity: 0; }
+  }
+  li {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+  .pic {
+    display: grid;
+    place-items: center;
+    margin-bottom: 8px;
+    overflow: hidden;
+    border-radius: 12px;
+  }
+  .pic img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s cubic-bezier(0.3, 0.7, 0.2, 1);
+  }
+  li:hover .pic img {
+    transform: scale(1.04);
+  }
+  .t {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.3;
+  }
+  .s {
+    margin-top: 2px;
+    color: var(--muted);
+    font-size: 12.5px;
+    line-height: 1.35;
+  }
+
+  /* Picture shapes per tab. */
+  .cover .pic {
+    aspect-ratio: 1;
+  }
+  .poster .pic {
+    aspect-ratio: 2 / 3;
+  }
+  .lego .pic,
+  .train .pic {
+    aspect-ratio: 4 / 3;
+    background: var(--bg);
+  }
+  .lego .pic img,
+  .train .pic img {
+    object-fit: contain;
+    padding: 10%;
+  }
+  .train .pic :global(svg) {
+    display: block;
+    width: 100%;
+    height: auto;
+    padding: 0 6%;
+    box-sizing: border-box;
+    color: var(--text);
+    transition: transform 0.4s cubic-bezier(0.3, 0.7, 0.2, 1);
+  }
+  .train li:hover .pic :global(svg) {
+    transform: scale(1.04);
+  }
+  .hike .pic {
+    aspect-ratio: 4 / 3;
+    border-radius: 0;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .row {
+      animation: none;
+    }
+  }
+
+  @media (max-width: 760px) {
+    .shelf {
+      padding: 14px 16px 18px;
+      border-radius: 18px;
+    }
+    .tabs {
+      margin: 0 0 14px;
+      padding: 0;
+    }
+    /* iPhone: no swiping. 'grid' = two by two, 'row' = all of them small, side by side. */
+    .tabs {
+      flex-wrap: nowrap;
+      justify-content: space-between;
+      gap: 4px;
+      overflow: visible;
+    }
+    .tabs button {
+      flex: 0 1 auto;
+      padding: 5px 9px;
+      font-size: 12px;
+      white-space: nowrap;
+    }
+    .row {
+      gap: 14px 12px;
+    }
+    [data-phone='grid'] .row {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    [data-phone='row'] .row {
+      grid-template-columns: repeat(var(--n), minmax(0, 1fr));
+      gap: 8px;
+    }
+    [data-phone='row'] .pic {
+      border-radius: 8px;
+      margin-bottom: 6px;
+    }
+    [data-phone='row'] .t {
+      font-size: 11.5px !important;
+    }
+    [data-phone='row'] .s {
+      font-size: 10.5px !important;
+    }
+    .t {
+      font-size: 13px;
+    }
+    .s {
+      font-size: 12px;
+    }
+  }
+</style>
