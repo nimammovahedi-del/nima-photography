@@ -1,7 +1,7 @@
 ---
 // The Favorites shelf in the home page's About section: tabs, one row of pictures per tab.
 // The lists are in src/data/favorites.ts. Tabs change only on a click (or arrow keys).
-import { favorites, TRAIN_STYLE, PHONE_LAYOUT } from '../data/favorites';
+import { favorites, TRAIN_STYLE, PHONE_LAYOUT, OPEN_TAB } from '../data/favorites';
 
 const drawings = import.meta.glob<string>('../assets/trains/*.svg', { query: '?raw', import: 'default', eager: true });
 const train = (name: string) => drawings[`../assets/trains/${TRAIN_STYLE}-${name}.svg`] ?? '';
@@ -17,8 +17,8 @@ const train = (name: string) => drawings[`../assets/trains/${TRAIN_STYLE}-${name
           role="tab"
           id={`fav-tab-${g.id}`}
           aria-controls={`fav-panel-${g.id}`}
-          aria-selected={i === 0 ? 'true' : 'false'}
-          tabindex={i === 0 ? 0 : -1}
+          aria-selected={g.id === OPEN_TAB ? 'true' : 'false'}
+          tabindex={g.id === OPEN_TAB ? 0 : -1}
         >
           {g.label}
         </button>
@@ -33,7 +33,7 @@ const train = (name: string) => drawings[`../assets/trains/${TRAIN_STYLE}-${name
         id={`fav-panel-${g.id}`}
         aria-labelledby={`fav-tab-${g.id}`}
         style={`--n: ${g.items.length}`}
-        hidden={i !== 0}
+        hidden={g.id !== OPEN_TAB}
       >
         {g.items.map((f) => (
           <li>

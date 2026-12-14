@@ -20,6 +20,9 @@ export interface Favorite {
 export const TRAIN_STYLE: 'flat' | 'ink' | 'line' = 'ink';
 
 /** On iPhone: 'grid' (two by two) or 'row' (all four small, side by side). */
+/** The tab that is open when the page loads. */
+export const OPEN_TAB = 'lego';
+
 export const PHONE_LAYOUT: 'grid' | 'row' = 'grid';
 
 export interface FavoriteGroup {
