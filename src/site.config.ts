@@ -221,9 +221,9 @@ export const aboutNow = {
   reading: { title: 'Dune', by: 'Frank Herbert', cover: '/about/dune.jpg' },
   rank: { game: 'Overwatch 2', rank: 'Diamond 2', icon: '/about/ow-diamond.png' },
   lego: {
-    name: 'UCS Venator-Class Republic Attack Cruiser',
-    set: '75367',
-    image: '/about/venator.png',
+    name: 'Imperial Star Destroyer',
+    set: '6211',
+    image: '/about/imperial-star-destroyer.webp',
   },
 };
 
