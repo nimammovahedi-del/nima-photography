@@ -239,12 +239,16 @@ const train = (name: string) => drawings[`../assets/trains/${TRAIN_STYLE}-${name
     }
     /* iPhone: no swiping. 'grid' = two by two, 'row' = all of them small, side by side. */
     .tabs {
-      flex-wrap: wrap;
-      gap: 6px;
+      flex-wrap: nowrap;
+      justify-content: space-between;
+      gap: 4px;
+      overflow: visible;
     }
     .tabs button {
-      padding: 5px 11px;
-      font-size: 12.5px;
+      flex: 0 1 auto;
+      padding: 5px 9px;
+      font-size: 12px;
+      white-space: nowrap;
     }
     .row {
       gap: 14px 12px;

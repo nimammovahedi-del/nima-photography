@@ -49,7 +49,7 @@ export const favorites: FavoriteGroup[] = [
   },
   {
     id: 'lego',
-    label: 'LEGO sets',
+    label: 'LEGOs',
     kind: 'lego',
     items: [
       { title: 'Death Star', sub: '10188 · 2008', image: fav('death-star.webp') },
@@ -76,8 +76,8 @@ export const favorites: FavoriteGroup[] = [
     items: [
       { title: 'ICE', sub: 'Germany', image: 'ice' },
       { title: 'Shinkansen', sub: 'Japan', image: 'shinkansen' },
-      { title: 'NS Intercity double-decker', sub: 'Netherlands', image: 'ns' },
-      { title: 'Heritage tram, line 7N', sub: 'Stockholm', image: 'tram' },
+      { title: 'NS Intercity', sub: 'Netherlands', image: 'ns' },
+      { title: 'Tram 7N', sub: 'Stockholm', image: 'tram' },
     ],
   },
   {
