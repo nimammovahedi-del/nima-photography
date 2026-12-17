@@ -224,6 +224,7 @@ export const aboutNow = {
 
 // Home page, About section: "Along the way" list (newest first).
 export const aboutPath = [
+  { year: '2030', place: 'University of California, Berkeley, School of Law', href: 'https://www.law.berkeley.edu/', what: 'Law' },
   { year: '2026', place: 'London School of Economics and Political Science', href: 'https://www.lse.ac.uk/', what: 'Political Science' },
   { year: '2025', place: 'University of California, Irvine', href: 'https://uci.edu/', what: 'Political Science and History' },
   { year: '2022', place: 'Freie Universität Berlin', href: 'https://www.fu-berlin.de/en/', what: 'History' },

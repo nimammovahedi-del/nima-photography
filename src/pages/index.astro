@@ -78,7 +78,7 @@ const [first, last] = site.name.split(' ');
         {
           games.map((g) => (
             <li>
-              <HomeCard wide href={`/games/${g.slug}`} name={g.name} text={g.home} soon={g.soon}>
+              <HomeCard wide href={g.noPage ? undefined : `/games/${g.slug}`} name={g.name} text={g.home} soon={g.soon}>
                 <img slot="image" src={g.thumb} alt={`${g.name}: title screen`} width="1800" height="663" loading="lazy" decoding="async" />
               </HomeCard>
             </li>

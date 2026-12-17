@@ -1,0 +1,618 @@
+---
+// Tinhawk, told in my own words: the idea, a sortie, the enemies, the airframes, the two maps,
+// then how I made it. Pictures are real captures of the game from its own site.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Shot from '../../components/projects/Shot.astro';
+import type { Media } from '../../data/projects';
+import { games } from '../../data/games';
+
+const game = games.find((g) => g.slug === 'tinhawk')!;
+const host = 'tinhawk.pages.dev';
+const f = (n: string) => `/games/tinhawk/${n}`;
+const still = (src: string, alt: string, ratio = '16 / 9'): Media => ({ kind: 'image', src: f(src), alt, ratio });
+
+const toc = [
+  { id: 'overview', title: 'Overview' },
+  { id: 'idea', title: 'The idea' },
+  { id: 'sortie', title: 'A sortie' },
+  { id: 'enemies', title: 'The raiders' },
+  { id: 'hangar', title: 'The hangar' },
+  { id: 'world', title: 'Where you fly' },
+  { id: 'built', title: 'How I made it' },
+];
+
+const sortie = [
+  { name: 'Launch', text: 'You start cold on a launch pad. Press E with the drone level to arm it, then hold Space to lift off.' },
+  { name: 'Hunt', text: 'Raiders show up on the radar and by their running lights. Each type blinks in its own color and rhythm, so you learn to read them from far away.' },
+  { name: 'Ram', text: 'Hit one above 72 km/h and it is a clean ram. Any slower and it is a bump that hurts you, not them.' },
+  { name: 'Pit stop', text: 'The battery drains faster when you boost or climb. Land on a pad and you get a fresh pack and repairs in about ten seconds.' },
+];
+
+const enemies = [
+  { src: 'enemy-scout.webp', name: 'Scout', text: 'Yellow and steady. Come in from behind.' },
+  { src: 'enemy-kamikaze.webp', name: 'Kamikaze', text: 'Deep red, fast strobe. Catch it before it dives.' },
+  { src: 'enemy-bomber.webp', name: 'Bomber', text: 'Slow orange blink. One boosted ram, past the escorts.' },
+  { src: 'enemy-splitter.webp', name: 'Splitter', text: 'Kill it before it bursts into a swarm.' },
+  { src: 'enemy-hunter.webp', name: 'Hunter', text: 'It locks on to you. Break late, then ram it from behind.' },
+  { src: 'enemy-heavy.webp', name: 'Armoured raider', text: 'Shrugs off slow hits. Dive on it, or boost past 151 km/h.' },
+  { src: 'enemy-jammer.webp', name: 'Jammer', text: 'Fills your video with static. Chase it: moving, it jams less.' },
+  { src: 'enemy-carrier.webp', name: 'Carrier', text: 'Shielded by four engine pods. Take the pods first, then the core.' },
+];
+
+const airframes = [
+  { src: 'airframe-warden.webp', name: 'Warden', text: 'The all-rounder you start with: 136 km/h, 5.5 minutes of battery, no weak spot.' },
+  { src: 'airframe-wisp.webp', name: 'Wisp', text: 'A light racer. Quick and sharp to steer, but fragile and short on battery.' },
+  { src: 'airframe-anvil.webp', name: 'Anvil', text: 'An armoured nose that cracks armour at lower speed and soaks up hits, but slow to turn.' },
+  { src: 'airframe-dart.webp', name: 'Dart', text: 'A sprint interceptor that boosts to 295 km/h, with only a minute and a half in the air.' },
+];
+
+const missions = [
+  { src: 'mission-1.webp', name: 'First Light', text: 'Fly the rings, ram four scouts and land. Easy.', alt: 'Dawn over the river by the bridge, with the two cooling towers of Kessler Power Station ahead' },
+  { src: 'mission-5.webp', name: 'Night Shift', text: 'Hold the power station until first light. Medium.', alt: 'Kessler Power Station lit up at night, with the pad and the fields in front of it' },
+  { src: 'mission-8.webp', name: 'Carrier Down', text: 'The campaign finale: bring down the carrier. Hard.', alt: 'Kessler Power Station in a night storm, rain streaking across the view' },
+  { src: 'mission-k3.webp', name: 'Unloading', text: 'Bombers come for the freighter and the terminal on the coast. Hard.', alt: 'The freighter alongside the terminal quay under the gantry cranes' },
+];
+
+const steps = [
+  { name: 'Brief', text: 'Each mission starts as one idea with a way to win, a way to lose and a target length.' },
+  { name: 'Data file', text: 'The mission is written as data: its phases, where enemies come from, the radio lines and the triggers.' },
+  { name: 'Unit tests', text: 'The rules and the mission’s small scripts are checked by tests that run outside the browser.' },
+  { name: 'Test pilots', text: 'Scripted pilots, weak, average and strong, fly it through the real controls on six different seeds.' },
+  { name: 'Medal lines', text: 'Silver sits above the weak pilot’s best run, and gold at the strong pilot’s good runs.' },
+  { name: 'Review', text: 'Last, it is scored against the brief, and whatever falls short gets fixed.' },
+];
+---
+
+<BaseLayout title={game.name} description="Tinhawk: a first-person interceptor drone game in the browser where you ram raiding drones out of the sky, and how I made it.">
+  <article class="page">
+    <nav class="back"><a href="/#games"><span aria-hidden="true">←</span> Games</a></nav>
+
+    <nav class="toc" aria-label="Sections of Tinhawk" data-toc>
+      <ol>{toc.map((t) => <li><a href={`#${t.id}`}>{t.title}</a></li>)}</ol>
+    </nav>
+
+    <header class="intro" id="overview">
+      <h1>{game.name}</h1>
+      <p class="tagline">Launch a first-person drone from a pad, hunt the drones raiding the valley and ram them out of the sky. No guns, only speed.</p>
+      <div class="actions">
+        <a class="btn" href={game.url} target="_blank" rel="noopener">Play Tinhawk <span aria-hidden="true">↗</span></a>
+        <ul class="tags">{['Free', 'Browser', 'Computer only', 'three.js'].map((t) => <li>{t}</li>)}</ul>
+      </div>
+    </header>
+
+    <div class="wide hero">
+      <Shot media={still('title.webp', 'The Tinhawk title screen: Play, Long Watch, Challenges, Hangar, Settings and Controls over a blurred view of the valley', '2 / 1')} address={host} eager />
+    </div>
+
+    <section class="block" id="idea">
+      <h2>The idea</h2>
+      <p>Hostile drones are raiding a quiet mountain valley, and you fly the only thing that can stop them: a small first-person interceptor with no weapons at all. The only way to bring a raider down is to fly into it, fast.</p>
+      <p>I wanted the flying itself to be the skill. The drone has momentum, the wind pushes it around, the battery sags when you push it hard, and you have to land cleanly on a pad to keep going. Getting good at Tinhawk means getting good at flying.</p>
+      <div class="wide"><Shot media={still('valley-wide.webp', 'The valley from above its south end: the river curves north past the village to the power station’s cooling towers, with hills and haze beyond')} address={host} /></div>
+      <p class="after">Everything is fictional: the valley, the coast, the towns and the raiders.</p>
+    </section>
+
+    <section class="block" id="sortie">
+      <h2>How a sortie works</h2>
+      <ol class="steps four">
+        {sortie.map((s) => (
+          <li>
+            <h3>{s.name}</h3>
+            <p>{s.text}</p>
+          </li>
+        ))}
+      </ol>
+      <p>There are 20 missions, 14 on the valley and 6 on the coast, and they open one at a time. Each ends in a debrief with a bronze, silver or gold medal. The medal comes from six scored parts, such as sites still standing, time and airframes kept, not from kills alone. If a mission beats you three times, the next one opens anyway and you can retry this one with fewer enemies.</p>
+      <div class="wide pair">
+        {missions.map((m) => (
+          <figure>
+            <Shot media={still(m.src, m.alt)} address={host} />
+            <figcaption>{m.name}. {m.text}</figcaption>
+          </figure>
+        ))}
+      </div>
+      <p class="after">Past the campaign there are 11 challenge cards, two-minute runs with one rule such as no boost or no landing, and Long Watch, an endless mode where the waves get harder every ten rounds.</p>
+    </section>
+
+    <section class="block" id="enemies">
+      <h2>The raiders</h2>
+      <p>There are 14 kinds of enemy drone, and each one is a different flying problem rather than a tougher copy of the last. Every one of them gives a tell before it attacks.</p>
+      <div class="wide pair">
+        {enemies.map((e) => (
+          <figure>
+            <Shot media={still(e.src, `The ${e.name.toLowerCase()} threat card`)} address={host} />
+            <figcaption>{e.name}. {e.text}</figcaption>
+          </figure>
+        ))}
+      </div>
+    </section>
+
+    <section class="block" id="hangar">
+      <h2>The hangar</h2>
+      <p>After the first mission the hangar opens, with eight airframes to choose from. Each one trades speed, hull and battery against the others, so the right drone depends on the mission.</p>
+      <div class="wide"><Shot media={still('hangar.webp', 'The hangar screen, with a card for each airframe showing its top speed, hull and flight time')} address={host} /></div>
+      <div class="wide pair">
+        {airframes.map((a) => (
+          <figure>
+            <Shot media={still(a.src, `The ${a.name} airframe`, '4 / 3')} address={host} />
+            <figcaption>{a.name}. {a.text}</figcaption>
+          </figure>
+        ))}
+      </div>
+    </section>
+
+    <section class="block" id="world">
+      <h2>Where you fly</h2>
+      <p>The valley has a village, a power station and a radio relay to defend, with a bridge you can fly under, a gorge, a lake and a river trench that is the fast, low way across. The coast has a harbour, a container terminal and a lighthouse that becomes your landmark when sea fog leaves you with only the radar.</p>
+      <div class="wide pair">
+        <figure>
+          <Shot media={still('map-valley.webp', 'The valley from straight above: the river running down to the lake', '1 / 1')} address={host} />
+          <figcaption>The valley.</figcaption>
+        </figure>
+        <figure>
+          <Shot media={still('map-coast.webp', 'The coast from straight above: the headland, the harbour and the sea', '1 / 1')} address={host} />
+          <figcaption>The coast.</figcaption>
+        </figure>
+      </div>
+      <div class="wide"><Shot media={still('gallery-terminal.webp', 'The coast: a freighter alongside the terminal quay under yellow gantry cranes, stacked containers behind and the moor beyond')} address={host} /></div>
+      <div class="wide pair">
+        <figure>
+          <Shot media={still('gallery-bridge.webp', 'The valley river under the road bridge, with wind turbines on the hills and farmhouses to the left')} address={host} />
+          <figcaption>The trench under the bridge.</figcaption>
+        </figure>
+        <figure>
+          <Shot media={still('gallery-lighthouse.webp', 'Corran Head in sea fog: a red and white lighthouse and a relay mast above a rock sea arch')} address={host} />
+          <figcaption>Corran Head in sea fog.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="block how" id="built">
+      <h2>How I made it</h2>
+      <p>Tinhawk is plain JavaScript with one library, three.js, and no build step. There are no model, texture or sound files: the map, the buildings, the drones, the engine noise, the wind and the radio are all made by the game’s own code. Even the static on your video feed is a shader that reacts to your signal and to every hit you take.</p>
+      <dl class="stats">
+        <div><dt>439</dt><dd>automated tests</dd></div>
+        <div><dt>20</dt><dd>missions on 2 maps</dd></div>
+        <div><dt>14</dt><dd>enemy types</dd></div>
+        <div><dt>0</dt><dd>model or sound files</dd></div>
+      </dl>
+      <p>The drone is simulated with real forces at 120 steps a second: thrust about five times its weight, drag, wind, ground effect and battery sag. Collisions are swept, so a fast drone can’t skip straight through a target between two frames. Missions are seeded, so attack routes change every time you play, and a director adjusts the pressure to how you are doing, but never in a mission’s final phase.</p>
+      <ol class="chain" aria-hidden="true">{steps.map((s) => <li>{s.name}</li>)}</ol>
+      <ol class="steps">
+        {steps.map((s) => (
+          <li>
+            <h3>{s.name}</h3>
+            <p>{s.text}</p>
+          </li>
+        ))}
+      </ol>
+      <div class="notes">
+        <div>
+          <h3>Test pilots</h3>
+          <p>Seven scripted pilots fly the missions through the real controls, with reaction delay and aim noise, on six seeds each. They are not people, so the balance numbers are estimates.</p>
+        </div>
+        <div>
+          <h3>Same code, two places</h3>
+          <p>The game’s rules never touch the browser, so the same code runs in the page and in the tests.</p>
+        </div>
+        <div>
+          <h3>Every number a slider</h3>
+          <p>Every number that changes how the game feels is a live slider in developer mode, so tuning is done while flying.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="end">
+      <a class="btn big" href={game.url} target="_blank" rel="noopener">Play Tinhawk <span aria-hidden="true">↗</span></a>
+      <p class="note">Free, in the browser, nothing to install. Needs a computer with a keyboard and mouse or a gamepad.</p>
+      <nav class="pager" aria-label="Games">
+        <a href="/#games"><span aria-hidden="true">←</span> All games</a>
+        <a href="/#projects">Projects <span aria-hidden="true">→</span></a>
+      </nav>
+    </footer>
+  </article>
+</BaseLayout>
+
+<script>
+  // Side menu: the section you're reading is highlighted as you scroll, and a click glides there.
+  const nav = document.querySelector<HTMLElement>('[data-toc]');
+  if (nav) {
+    const links = [...nav.querySelectorAll<HTMLAnchorElement>('a')];
+    const targets = links.map((a) => document.getElementById(a.hash.slice(1))!);
+    let current = -1;
+    const update = () => {
+      const line = window.innerHeight * 0.35;
+      let i = 0;
+      targets.forEach((t, k) => {
+        if (t && t.getBoundingClientRect().top <= line) i = k;
+      });
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) i = targets.length - 1;
+      if (i === current) return;
+      current = i;
+      links.forEach((a, k) => (k === i ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
+    };
+    let queued = false;
+    window.addEventListener(
+      'scroll',
+      () => {
+        if (queued) return;
+        queued = true;
+        requestAnimationFrame(() => {
+          queued = false;
+          update();
+        });
+      },
+      { passive: true },
+    );
+    window.addEventListener('resize', update);
+    update();
+    links.forEach((a, k) =>
+      a.addEventListener('click', (e) => {
+        e.preventDefault();
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+        targets[k].scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+        history.replaceState(null, '', a.hash);
+      }),
+    );
+  }
+</script>
+
+<style>
+  .page {
+    --col: 720px;
+    --wide: 1040px;
+    padding: 0 var(--gutter) 40px;
+  }
+  .page > *,
+  .block > * {
+    max-width: var(--col);
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .page > .wide,
+  .block > .wide,
+  .how > .stats,
+  .how > .steps,
+  .how > .chain,
+  .how > .notes {
+    max-width: var(--wide);
+  }
+  .page > .block {
+    max-width: none;
+  }
+  .back {
+    padding-top: 28px;
+  }
+  .back a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 15px;
+  }
+  .back a span {
+    color: var(--tan);
+  }
+  .page [id] {
+    scroll-margin-top: 96px;
+  }
+
+  .toc {
+    display: none;
+  }
+  @media (min-width: 1300px) {
+    .page {
+      --wide: min(1040px, calc(100vw - 480px));
+    }
+    .toc {
+      display: block;
+      position: fixed;
+      top: 128px;
+      left: max(36px, calc((100vw - var(--wide)) / 2 - 216px));
+      width: 176px;
+      max-width: none;
+      margin: 0;
+      z-index: 5;
+    }
+  }
+  .toc ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    border-left: 1px solid var(--line);
+  }
+  .toc a {
+    display: block;
+    margin-left: -1px;
+    padding: 7px 0 7px 16px;
+    border-left: 2px solid transparent;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.35;
+    text-decoration: none;
+    transition: color 0.15s ease;
+  }
+  .toc a:hover,
+  .toc a[aria-current] {
+    color: var(--text);
+  }
+  .toc a[aria-current] {
+    border-left-color: var(--tan);
+  }
+
+  .intro {
+    display: grid;
+    justify-items: start;
+    gap: 16px;
+    padding: clamp(32px, 6vw, 64px) 0 clamp(28px, 4vw, 44px);
+  }
+  h1 {
+    margin: 0;
+    font-weight: 400;
+    font-size: clamp(40px, 6vw, 60px);
+    line-height: 1.05;
+  }
+  .tagline {
+    margin: 0;
+    font-size: 21px;
+    line-height: 1.45;
+    color: var(--project-body);
+    font-weight: 300;
+  }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 18px;
+    margin-top: 6px;
+  }
+  .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .tags li {
+    font-size: 14px;
+    padding: 3px 12px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--project-body);
+  }
+  .btn {
+    display: inline-flex;
+    gap: 6px;
+    align-items: center;
+    padding: 11px 18px;
+    border-radius: 8px;
+    background: var(--cream);
+    color: var(--bg);
+    font-size: 15px;
+    text-decoration: none;
+    transition: background 0.2s var(--ease-out);
+  }
+  .btn:hover {
+    background: var(--text);
+  }
+  :global(:root[data-theme='light']) .btn {
+    background: var(--text);
+    color: var(--bg);
+  }
+  :global(:root[data-theme='light']) .btn:hover {
+    background: var(--nav);
+  }
+  .btn.big {
+    padding: 15px 26px;
+    font-size: 17px;
+  }
+  .hero {
+    padding-bottom: clamp(24px, 4vw, 40px);
+  }
+
+  .block {
+    padding: clamp(40px, 6vw, 72px) 0 0;
+  }
+  h2 {
+    margin-top: 0;
+    margin-bottom: 18px;
+    font-weight: 400;
+    font-size: clamp(28px, 3.6vw, 36px);
+    line-height: 1.15;
+    text-wrap: balance;
+  }
+  .block p {
+    margin-top: 0;
+    margin-bottom: 18px;
+    font-size: 18px;
+    line-height: 1.7;
+    color: var(--project-body);
+    font-weight: 300;
+  }
+  .block .wide {
+    margin-top: 30px;
+    margin-bottom: 30px;
+  }
+  .block p.after {
+    margin-top: 0;
+  }
+  .block p.caption,
+  figcaption {
+    margin: -16px auto 30px;
+    font-size: 14px;
+    line-height: 1.5;
+    color: var(--muted);
+  }
+  figcaption {
+    margin: 12px 0 0;
+  }
+  .gallery,
+  .pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .pair figure {
+    margin: 0;
+  }
+
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 30px;
+    margin-bottom: 40px;
+  }
+  .stats div {
+    padding: 20px 18px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: var(--bg-raised);
+  }
+  .stats dt {
+    font-size: 38px;
+    line-height: 1;
+    color: var(--text);
+    font-weight: 300;
+  }
+  .stats dd {
+    margin: 10px 0 0;
+    font-size: 15px;
+    line-height: 1.45;
+    color: var(--project-body);
+    font-weight: 300;
+  }
+  h3 {
+    margin: 0 0 6px;
+    font-weight: 400;
+    font-size: 19px;
+    color: var(--text);
+  }
+  .chain {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 0;
+    margin: 0 auto 26px;
+    padding: 0;
+    list-style: none;
+    counter-reset: c;
+  }
+  .chain li {
+    counter-increment: c;
+    display: flex;
+    align-items: center;
+    font-size: 15px;
+    color: var(--text);
+  }
+  .chain li::before {
+    content: counter(c);
+    display: grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    margin-right: 8px;
+    border: 1px solid var(--tan);
+    border-radius: 50%;
+    color: var(--tan);
+    font-size: 13px;
+  }
+  .chain li:not(:last-child)::after {
+    content: '';
+    width: 22px;
+    height: 1px;
+    margin: 0 10px;
+    background: var(--tan);
+    opacity: 0.6;
+  }
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 26px 40px;
+    padding: 0;
+    list-style: none;
+    counter-reset: s;
+  }
+  .steps li {
+    counter-increment: s;
+    display: grid;
+    grid-template-columns: 36px minmax(0, 1fr);
+    align-content: start;
+    column-gap: 14px;
+  }
+  .steps li::before {
+    content: counter(s);
+    grid-row: 1 / span 2;
+    font-size: 20px;
+    line-height: 1.3;
+    color: var(--tan);
+    font-weight: 300;
+  }
+  .steps p,
+  .notes p {
+    margin: 0;
+    font-size: 17px;
+  }
+  .notes {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 48px;
+  }
+  .notes div {
+    padding: 22px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+  }
+
+  .end {
+    display: grid;
+    justify-items: center;
+    gap: 14px;
+    padding: clamp(56px, 8vw, 96px) 0 24px;
+  }
+  .end .note {
+    margin: 0 0 26px;
+    font-size: 15px;
+    color: var(--muted);
+  }
+  .pager {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    gap: 16px;
+    padding-top: 24px;
+    border-top: 1px solid var(--line);
+  }
+  .pager a {
+    color: var(--text);
+    text-decoration: none;
+    font-size: 15px;
+  }
+  .pager a:hover {
+    color: var(--tan);
+  }
+
+  @media (max-width: 760px) {
+    .stats {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .notes,
+    .steps,
+    .pair {
+      grid-template-columns: 1fr;
+    }
+    .gallery {
+      gap: 10px;
+    }
+    .chain {
+      display: none;
+    }
+    .block p {
+      font-size: 17px;
+    }
+    .actions .btn,
+    .btn.big {
+      width: 100%;
+      justify-content: center;
+    }
+  }
+</style>
