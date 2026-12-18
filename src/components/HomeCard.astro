@@ -1,6 +1,7 @@
 ---
 // One framed card in the home page's Projects and Games grids: a picture flush to the top edge,
-// then the name and two sentences (phones show the first). Without a link it is an empty
+// then the name and two sentences (phones show the first). A named card without a link
+// (a game with no page yet) shows the same but opens nothing; with no name either it is an empty
 // "In development" slot.
 interface Props {
   href?: string;
@@ -12,14 +13,16 @@ interface Props {
   soon?: string;
 }
 const { href, name, text = '', wide = false, soon } = Astro.props;
+// A named card with no link (a game that has no page yet) shows the same picture and words but opens nothing.
+const Tag = href ? 'a' : 'div';
 // Split after the first sentence.
 const k = text.search(/[.?] /) + 1;
 const [first, rest] = k ? [text.slice(0, k), text.slice(k)] : [text, ''];
 ---
 
 {
-  href ? (
-    <a class:list={['card', { wide }]} href={href}>
+  href || name ? (
+    <Tag class:list={['card', { wide, still: !href }]} href={href}>
       <div class="ban">
         <slot name="image" />
         {soon && <span class="soon">{soon}</span>}
@@ -34,7 +37,7 @@ const [first, rest] = k ? [text.slice(0, k), text.slice(k)] : [text, ''];
           <span class="rest">{rest}</span>
         </p>
       </div>
-    </a>
+    </Tag>
   ) : (
     <div class:list={['card', 'dev', { wide }]}>
       <div class="ban" aria-hidden="true">

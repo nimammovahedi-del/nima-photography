@@ -17,6 +17,8 @@ export interface Game {
   read: string;
   /** Still being made: the tag on its home card, such as "In development". */
   soon?: string;
+  /** No page of its own yet: the card shows the banner and tag but opens nothing. */
+  noPage?: boolean;
 }
 
 export const games: Game[] = [
@@ -45,6 +47,18 @@ export const games: Game[] = [
     read: 'Trailer and how I made it',
   },
   {
+    slug: 'tinhawk',
+    name: 'Tinhawk',
+    home:
+      'A first-person drone game where you ram raiding drones out of the sky, with no guns, only speed. Twenty missions over a mountain valley and a foggy coast, free in the browser.',
+    summary:
+      'A first-person drone game where you launch from a pad, hunt the drones raiding a mountain valley and ram them out of the sky. No guns, only speed. 20 missions on 2 maps, free in the browser on a computer.',
+    tags: ['Free', 'Browser', 'Computer only', 'three.js'],
+    url: 'https://tinhawk.pages.dev/',
+    thumb: '/games/tinhawk/banner.webp',
+    read: 'How I made it',
+  },
+  {
     slug: 'oc-lockdown',
     name: 'OC Lockdown',
     home:
@@ -67,5 +81,18 @@ export const games: Game[] = [
     url: 'https://capytime.pages.dev/',
     thumb: '/games/capy-time/banner.webp',
     read: 'How I made it',
+  },
+  {
+    slug: 'deco-docket',
+    name: 'Deco Docket',
+    home:
+      'A first-person noir courtroom game: you are the public defender, handed each file a minute before the hearing. Coming soon.',
+    summary:
+      'A first-person noir courtroom game in a rain-lit art deco courthouse. You are the public defender, handed each file a minute before the hearing, and you have to object, press or let it go before the clock runs out.',
+    tags: ['Coming soon'],
+    thumb: '/games/deco-docket/banner.webp',
+    read: 'Coming soon',
+    soon: 'Coming soon',
+    noPage: true,
   },
 ];
