@@ -10,11 +10,13 @@ const game = games.find((g) => g.slug === 'tinhawk')!;
 const host = 'tinhawk.pages.dev';
 const f = (n: string) => `/games/tinhawk/${n}`;
 const still = (src: string, alt: string, ratio = '16 / 9'): Media => ({ kind: 'image', src: f(src), alt, ratio });
+const clip = (name: string, alt: string): Media => ({ kind: 'clip', src: f(`${name}.mp4`), poster: f(`${name}-poster.webp`), alt, loop: true, ratio: '16 / 9' });
 
 const toc = [
   { id: 'overview', title: 'Overview' },
   { id: 'idea', title: 'The idea' },
   { id: 'sortie', title: 'A sortie' },
+  { id: 'objectives', title: 'Objectives' },
   { id: 'enemies', title: 'The raiders' },
   { id: 'hangar', title: 'The hangar' },
   { id: 'world', title: 'Where you fly' },
@@ -22,10 +24,10 @@ const toc = [
 ];
 
 const sortie = [
-  { name: 'Launch', text: 'You start cold on a launch pad. Press E with the drone level to arm it, then hold Space to lift off.' },
-  { name: 'Hunt', text: 'Raiders show up on the radar and by their running lights. Each type blinks in its own color and rhythm, so you learn to read them from far away.' },
-  { name: 'Ram', text: 'Hit one above 72 km/h and it is a clean ram. Any slower and it is a bump that hurts you, not them.' },
-  { name: 'Pit stop', text: 'The battery drains faster when you boost or climb. Land on a pad and you get a fresh pack and repairs in about ten seconds.' },
+  { src: 'fly-launch.webp', alt: 'Lifting off from pad A beside the cooling towers: ARMED in the middle of the display, the mission checklist on the left', name: 'Launch', text: 'You start cold on a launch pad. Press E with the drone level to arm it, then hold Space to lift off.' },
+  { src: 'night-plant.webp', alt: 'Night Shift: flying in over Kessler Power Station with a scout marked 120 m ahead and PLANT UNDER ATTACK on the display', name: 'Hunt', text: 'Raiders show up on the radar and by their running lights. Each type blinks in its own color and rhythm, so you learn to read them from far away.' },
+  { src: 'fly-ram.webp', alt: 'A clean ram on a scout over a hill: CLEAN RAM, -2 HULL and HEAD-ON +150 on the display as the debris falls', name: 'Ram', text: 'Hit one above 72 km/h and it is a clean ram. Any slower and it is a bump that hurts you, not them.' },
+  { src: 'night-bump.webp', alt: 'Hitting a bomber at 21 km/h at night: TOO SLOW: BUMP, -5 HULL in red', name: 'Too slow', text: 'Touch a raider below 72 km/h and it is only a bump, and the damage is yours. Bombers are big and slow, so it is easy to drift into one without enough speed.' },
 ];
 
 const enemies = [
@@ -88,21 +90,32 @@ const steps = [
       <h2>The idea</h2>
       <p>Hostile drones are raiding a quiet mountain valley, and you fly the only thing that can stop them: a small first-person interceptor with no weapons at all. The only way to bring a raider down is to fly into it, fast.</p>
       <p>I wanted the flying itself to be the skill. The drone has momentum, the wind pushes it around, the battery sags when you push it hard, and you have to land cleanly on a pad to keep going. Getting good at Tinhawk means getting good at flying.</p>
-      <div class="wide"><Shot media={still('valley-wide.webp', 'The valley from above its south end: the river curves north past the village to the power station’s cooling towers, with hills and haze beyond')} address={host} /></div>
-      <p class="after">Everything is fictional: the valley, the coast, the towns and the raiders.</p>
+      <div class="wide"><Shot media={clip('ring', 'The opening ring course of First Light: the drone dives through a lit ring over the fields while the display counts speed, height and the next ring')} address={host} /></div>
+      <p class="after">The first mission opens with a ring course over the fields. The lit ring is the next one, and the second must be taken on boost above 140 km/h. Everything here is captured from the game itself, flown by its built-in autopilot.</p>
     </section>
 
     <section class="block" id="sortie">
       <h2>How a sortie works</h2>
-      <ol class="steps four">
-        {sortie.map((s) => (
-          <li>
-            <h3>{s.name}</h3>
-            <p>{s.text}</p>
-          </li>
+      <p>Every mission is the same loop: get off the pad, find the raiders, hit them hard enough, and get back down before the battery runs out.</p>
+      <div class="wide pair">
+        {sortie.map((x) => (
+          <figure>
+            <Shot media={still(x.src, x.alt)} address={host} />
+            <figcaption><strong>{x.name}.</strong> {x.text}</figcaption>
+          </figure>
         ))}
-      </ol>
-      <p>There are 20 missions, 14 on the valley and 6 on the coast, and they open one at a time. Each ends in a debrief with a bronze, silver or gold medal. The medal comes from six scored parts, such as sites still standing, time and airframes kept, not from kills alone. If a mission beats you three times, the next one opens anyway and you can retry this one with fewer enemies.</p>
+      </div>
+      <p class="after"><strong>Pit stop.</strong> The battery drains faster when you boost or climb. Land on a pad and you get a fresh pack and repairs in about ten seconds, then you go again.</p>
+      <div class="wide"><Shot media={clip('ram', 'Running down a scout over the hills of First Light and ramming it, with CLEAN RAM on the display')} address={host} /></div>
+      <p class="after">A real ram on a stray scout that crossed the ring course, from the chase to the hit. The box around the scout shows the lock, and the closing speed underneath tells you whether the hit will count.</p>
+    </section>
+
+    <section class="block" id="objectives">
+      <h2>Objectives</h2>
+      <p>Each mission has a checklist that stays on the left of the display. Main objectives, like flying the ring course or holding the power station until first light, are what you need to win. Bonus objectives, like boosting through a ring or flying under Brindle Bridge, are worth extra points, and a missed one turns red so you know it is gone. A radio voice called Hearth talks you through it as it happens.</p>
+      <div class="wide"><Shot media={still('fly-contact.webp', 'FIRST CONTACT on the display: the ring course is ticked off, +500 for the objective, and the radio calls two scouts from the north-west')} address={host} /></div>
+      <p class="after">The moment the ring course is done it is ticked off for 500 points, the next phase is called on screen, and Hearth reports two scouts coming in low from the north-west.</p>
+      <p>When a mission ends, the debrief gives you a bronze, silver or gold medal. The medal comes from six scored parts, such as sites still standing, time and airframes kept, not from kills alone. There are 20 missions, 14 on the valley and 6 on the coast, and they open one at a time. If a mission beats you three times, the next one opens anyway and you can retry this one with fewer enemies.</p>
       <div class="wide pair">
         {missions.map((m) => (
           <figure>
