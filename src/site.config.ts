@@ -233,8 +233,8 @@ export const aboutPath = [
 // Each paragraph has a full version (desktop) and a short one (iPhone, about 30% less text).
 export const about = [
   {
-    full: 'Hi, I&rsquo;m Nima. Right now I&rsquo;m finishing my master&rsquo;s in political science at the London School of Economics, a year after graduating from UC Irvine, and the next step I&rsquo;m hoping for is law school.',
-    short: 'Hi, I&rsquo;m Nima. I&rsquo;m finishing my political science master&rsquo;s at the LSE, a year after graduating from UC Irvine, and hoping for law school next.',
+    full: 'Hi, I&rsquo;m Nima. Right now I&rsquo;m finishing my master&rsquo;s in political science at the London School of Economics, a year after graduating from UC Irvine, and I&rsquo;m an incoming law student at UC Berkeley.',
+    short: 'Hi, I&rsquo;m Nima. I&rsquo;m finishing my political science master&rsquo;s at the LSE, a year after graduating from UC Irvine, and an incoming law student at UC Berkeley.',
   },
   {
     full: 'In my free time I design my own LEGO builds, go backpacking, follow architecture and new urban and transit developments, and play video games like Cyberpunk 2077 and Overwatch. I also take photos wherever I travel, and you can find that art, along with the <a href="/photography/cameras">cameras</a> I shoot on, under <a href="/photography">Photography</a>.',
