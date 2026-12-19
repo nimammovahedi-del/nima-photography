@@ -6,19 +6,19 @@ export const densable: Project = {
   slug: 'densable',
   name: 'Densable',
   home:
-    'See what California’s new transit housing law, SB 79, allows on every lot near a busy station. Each lot is compared with the homes that stand there today.',
+    'Type an address and see what California’s new transit housing law, SB 79, allows there. Every lot near a qualifying station, next to what stands today.',
   summary:
-    'California’s SB 79 sets a minimum height and density for lots near busy transit stations. Densable works out what that means for every one of those lots, and compares it with the homes that stand there today. It also tracks which cities have delayed the law, and which are in court over it.',
+    'Type an address and see what California’s SB 79 allows there. Densable works out the height and homes allowed on every lot near a qualifying station, next to what stands today. It adds city totals, tracks which cities have delayed the law or are in court over it, and lets you download every lot.',
   tags: ['Free', 'No sign-up', '100 cities'],
   url: 'https://densable.pages.dev/',
   urlLabel: 'Open Densable',
   more: { label: 'Where each city stands', url: 'https://densable.pages.dev/status/' },
-  tagline: 'What California’s transit housing law really allows, lot by lot.',
+  tagline: 'Type an address. See what SB 79 allows there.',
   thumbs: [f('home-sm.webp'), f('map-sm.webp'), f('street-3d-sm.webp')],
   hero: {
     kind: 'image',
     src: f('home.webp'),
-    alt: 'Densable’s home page: “California now requires taller homes near transit,” beside a 3D view of the lots around Wilshire / La Cienega in Los Angeles',
+    alt: 'Densable’s home page: “Type an address. See what SB 79 allows there,” with an address search beside a today-versus-SB 79 view of Wilshire / La Cienega in Los Angeles',
   },
   why: {
     title: 'A floor, not a forecast',
