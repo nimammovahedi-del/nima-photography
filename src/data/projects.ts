@@ -4,7 +4,7 @@
 
 import { courtfolio } from './projects/courtfolio';
 import { decretal } from './projects/decretal';
-import { diligently } from './projects/diligently';
+import { densable } from './projects/densable';
 import { mapCraft } from './projects/map-craft';
 import { seriescheck } from './projects/seriescheck';
 import { subsequence } from './projects/subsequence';
@@ -54,7 +54,7 @@ export interface Project {
     | 'courtfolio'
     | 'seriescheck'
     | 'decretal'
-    | 'diligently'
+    | 'densable'
     | 'subsequence'
     | 'unvault'
     | 'fairclaim'
@@ -1048,7 +1048,7 @@ const all: Project[] = [
   },
   courtfolio,
   decretal,
-  diligently,
+  densable,
   mapCraft,
   seriescheck,
   subsequence,
@@ -1058,7 +1058,7 @@ const all: Project[] = [
 const order: Project['slug'][] = [
   'ergo', 'map-craft', 'check-congress',
   'courtfolio', 'seriescheck', 'decretal',
-  'best-bricks', 'diligently', 'subsequence',
+  'best-bricks', 'densable', 'subsequence',
   'fed-money', 'unvault', 'fairclaim',
 ];
 
