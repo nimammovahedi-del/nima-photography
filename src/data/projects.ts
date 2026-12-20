@@ -244,7 +244,7 @@ const all: Project[] = [
     urlLabel: 'Open Unvault',
     tagline: 'Government, open to everyone: the steps, the deadlines and the facts, in plain words.',
     thumbs: [uv('home-sm.webp'), uv('finder-sm.webp'), uv('federal-money-map-sm.webp')],
-    hero: { kind: 'image', src: uv('home.webp'), alt: 'Unvault’s home page: “Government, open to everyone.” beside the five areas and a search box' },
+    hero: { kind: 'image', src: uv('home.webp'), alt: 'Unvault’s home page: “Government, open to everyone.” on a deep indigo band, with a search box and the five areas' },
     why: {
       title: 'Government shouldn’t be a locked door',
       paras: [
@@ -257,10 +257,10 @@ const all: Project[] = [
       {
         title: 'One front door, five areas',
         paras: [
-          'Everything on Unvault sits in one of five areas: Oversight, Records, Finances, Courts and Rights. Together they hold 116 services, and each is labeled as what it is: a Tool you fill in, a Guide you read, Data you can explore, or a Section with several tabs.',
-          'The home page opens with a dozen of the most common tasks, like answering a letter from the IRS, getting records from a federal agency or checking whether a rent increase is fair. Below that, a directory lists every service by area and topic, and you can filter it down to just the tools or just the data.',
+          'Everything on Unvault sits in one of five areas: Oversight, Records, Finances, Courts and Rights. Together they hold 124 services, and each is labeled as what it is: a Tool you fill in, a Guide you read, Data you can explore, or a Section with several tabs.',
+          'The home page opens with the twelve pages people open most, side by side, from answering a letter from the IRS to seeing how Congress voted. Each card says what you get before you open it. Below that, a directory lists every service by area and topic, and you can filter it down to just the tools, the guides or the data.',
         ],
-        media: { kind: 'image', src: uv('directory.webp'), alt: 'The “Every service” directory on the home page, with area tabs and Tools, Guides and Data filters' },
+        media: { kind: 'image', src: uv('directory.webp'), alt: 'The “Every service” directory on the home page, open on Oversight, with area tabs and Tools, Guides and Data filters' },
       },
       {
         title: 'Not sure where to start?',
@@ -273,15 +273,15 @@ const all: Project[] = [
       {
         title: 'Decode the letter in your hand',
         paras: [
-          'Official letters are written for the agency, not for you. Type the code from the corner of an IRS notice, such as CP14 or CP2000, and Unvault explains in one sentence what it means, what to do next and how long you have. It covers 40 common notices and letters, and quotes the IRS’s own wording underneath so you can check it.',
+          'Official letters are written for the agency, not for you. Type the code from the corner of an IRS notice, such as CP14 or CP2000, and a table of 40 common notices and letters narrows to yours. Unvault explains in one sentence what it means, what to do next and how long you have, and quotes the IRS’s own wording underneath so you can check it.',
           'Every tool page follows the same layout: an overview, the steps, the forms and letters, the deadlines, common questions and the sources. Once you’ve used one, you know your way around all of them.',
         ],
-        media: { kind: 'image', src: uv('irs-tool.webp'), alt: 'The “Which IRS letter is this?” tool explaining a CP2000 notice and its 30-day deadline' },
+        media: { kind: 'image', src: uv('irs-tool.webp'), alt: 'The “Which IRS letter is this?” tool narrowed to CP2000, with what it means, what to do and the 30-day deadline' },
       },
       {
         title: 'Letters that write themselves',
         paras: [
-          'Asking an agency for records under the Freedom of Information Act is free, but the request has to say the right things. The letter builder asks who you are, which agency and what you want, then writes the letter beside the form as you type. It cites the law, sets a fee limit and asks for electronic copies.',
+          'Asking an agency for records under the Freedom of Information Act is free, but the request has to say the right things. The letter builder asks who you are, which agency and what you want, then writes the letter beside the form as you type. It cites the law, sets a fee limit, asks for electronic copies and points to the right office out of 409.',
           'There are builders for records requests, FOIA appeals, asking your member of Congress for help with an agency and small-claims demand letters, each with state notes where the rules differ. Letters are made on your own device. You copy, download or print them and decide where they go, so Unvault never sees them.',
         ],
         media: { kind: 'clip', src: uv('letter.mp4'), poster: uv('letter-poster.webp'), alt: 'Filling in the FOIA request builder while the letter updates beside it' },
@@ -292,7 +292,7 @@ const all: Project[] = [
           'Government deadlines are rarely as simple as “30 days.” A federal agency has 20 working days to answer a records request, which means skipping weekends and federal holidays, plus ten more in unusual cases. The deadline calculator counts them for you, shows how many days are used and how many are left, and lays the due dates out on a timeline.',
           'Other calculators work out an expected tax refund date, rent notice periods and one-year filing limits.',
         ],
-        media: { kind: 'image', src: uv('deadline.webp'), alt: 'The FOIA deadline calculator showing 9 of 20 working days used, with the due dates on a timeline' },
+        media: { kind: 'image', src: uv('deadline.webp'), alt: 'The FOIA deadline calculator showing 9 of 20 working days used, with each due date and what to do then' },
       },
       {
         title: 'Small claims, in every state',
@@ -306,9 +306,9 @@ const all: Project[] = [
         title: 'Watch Congress and the President',
         paras: [
           'The Oversight area shows what officials actually do. The Congress section, built from Check Congress, follows every bill, roll-call vote and member of the 119th Congress, along with their campaign money and the stock trades they report, more than 12,000 so far.',
-          'Executive actions covers the President and federal agencies through the Federal Register: executive orders, other presidential documents, agency rules and the proposed rules still open for public comment. Unvault also pulls out the deadlines that executive orders give agencies, 442 of them from 149 orders, so you can see what is due and when.',
+          'Executive actions covers the President and federal agencies through the Federal Register: 307 executive orders, about 700 presidential documents in all, more than 800 agency rules and the proposed rules still open for public comment. Unvault also pulls out the deadlines that executive orders give agencies, 442 of them from 149 orders, so you can see what is due and when.',
         ],
-        media: { kind: 'image', src: uv('executive.webp'), alt: 'The Executive actions section with counts of executive orders, presidential documents and agency rules' },
+        media: { kind: 'image', src: uv('executive.webp'), alt: 'The Executive actions section: 307 executive orders, 699 presidential documents and 809 agency rules' },
       },
       {
         title: 'Follow the money home',
@@ -324,8 +324,8 @@ const all: Project[] = [
       intro:
         'Unvault is a static website with no framework and no server. Scripts gather public data from official sources ahead of time, and every page is written out as plain HTML, so the site stays fast and cheap to run, and most pages can be read even without JavaScript.',
       stats: [
-        { value: '116', label: 'services across five areas' },
-        { value: '~225', label: 'pages, each at its own address' },
+        { value: '124', label: 'services across five areas' },
+        { value: '~240', label: 'pages, each at its own address' },
         { value: '20+', label: 'official data sources' },
         { value: '0', label: 'accounts, ads or cookies' },
       ],
@@ -368,7 +368,7 @@ const all: Project[] = [
             },
             {
               name: 'Prototypes',
-              text: 'Two full prototypes settled the look: a calm field-manual layout in warm grey with a mint green, and illustrations drawn for each section.',
+              text: 'Two full prototypes settled the first look: a calm field-manual layout in warm grey with a mint green, and illustrations drawn for each section.',
             },
             {
               name: 'Real data',
@@ -384,7 +384,11 @@ const all: Project[] = [
             },
             {
               name: 'Phone pass',
-              text: 'A final round measured every page on phone screens and redesigned the navigation and long pages so they work with one thumb.',
+              text: 'A round measured every page on phone screens and redesigned the navigation and long pages so they work with one thumb.',
+            },
+            {
+              name: 'Redesign',
+              text: 'A later redesign gave the site its current look: a deep indigo front page, its own color for each area, a dark mode, and the most used pages in a row of cards at the top.',
             },
           ],
         },
