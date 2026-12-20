@@ -17,6 +17,8 @@ export default defineConfig({
     '/about': '/#about',
     // Best Bricks was listed as "Brick Rater" while it was being built.
     '/projects/brick-rater': '/projects/best-bricks',
+    // Densable took Diligently's place on the Projects list.
+    '/projects/diligently': '/projects/densable',
     ...Object.fromEntries(cameraSlugs.map((s) => [`/about/${s}`, `/photography/cameras/${s}`])),
   },
 });
