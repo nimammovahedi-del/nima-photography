@@ -12,8 +12,12 @@ const f = (n: string) => `/games/tinhawk/${n}`;
 const still = (src: string, alt: string, ratio = '16 / 9'): Media => ({ kind: 'image', src: f(src), alt, ratio });
 const clip = (name: string, alt: string): Media => ({ kind: 'clip', src: f(`${name}.mp4`), poster: f(`${name}-poster.webp`), alt, loop: true, ratio: '16 / 9' });
 
+// The trailer on YouTube, embedded with the privacy-enhanced player (no cookies until play).
+const TRAILER = 'https://www.youtube-nocookie.com/embed/8boT5HW6Rjc?rel=0';
+
 const toc = [
   { id: 'overview', title: 'Overview' },
+  { id: 'trailer', title: 'Trailer' },
   { id: 'idea', title: 'The idea' },
   { id: 'sortie', title: 'A sortie' },
   { id: 'objectives', title: 'Objectives' },
@@ -85,6 +89,24 @@ const steps = [
     <div class="wide hero">
       <Shot media={still('title.webp', 'The Tinhawk title screen: Play, Long Watch, Challenges, Hangar, Settings and Controls over a blurred view of the valley', '2 / 1')} address={host} eager />
     </div>
+
+    <section class="block" id="trailer">
+      <h2>Trailer</h2>
+      <figure class="wide trailer">
+        <div class="bar" aria-hidden="true">
+          <span class="dots"><i></i><i></i><i></i></span>
+          <span class="addr">Tinhawk · trailer</span>
+        </div>
+        <iframe
+          src={TRAILER}
+          title="Tinhawk trailer"
+          loading="lazy"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+      </figure>
+    </section>
 
     <section class="block" id="idea">
       <h2>The idea</h2>
@@ -447,6 +469,53 @@ const steps = [
   }
   .block p.after {
     margin-top: 0;
+  }
+
+  /* Trailer: the YouTube player in the same window frame as the Umbara trailer */
+  .trailer {
+    border: 1px solid var(--frame-edge);
+    box-shadow: 0 18px 50px var(--frame-shadow);
+    border-radius: 12px;
+    overflow: hidden;
+    background: #000;
+  }
+  .trailer .bar {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    height: 34px;
+    padding: 0 14px;
+    border-bottom: 1px solid var(--frame-edge);
+    background: var(--bg-raised);
+  }
+  .trailer .dots {
+    display: flex;
+    gap: 6px;
+  }
+  .trailer .dots i {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--line);
+  }
+  .trailer .addr {
+    flex: 1;
+    max-width: 340px;
+    margin: 0 auto;
+    padding: 3px 12px;
+    border-radius: 6px;
+    background: var(--bg);
+    color: var(--muted);
+    font-size: 12px;
+    text-align: center;
+  }
+  .trailer iframe {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 0;
+    background: #000;
   }
   .block p.caption,
   figcaption {
