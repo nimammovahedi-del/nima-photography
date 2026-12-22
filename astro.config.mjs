@@ -19,6 +19,8 @@ export default defineConfig({
     '/projects/brick-rater': '/projects/best-bricks',
     // Densable took Diligently's place on the Projects list.
     '/projects/diligently': '/projects/densable',
+    // Ergo was renamed Lexpert when it moved to lexpert.app.
+    '/projects/ergo': '/projects/lexpert',
     ...Object.fromEntries(cameraSlugs.map((s) => [`/about/${s}`, `/photography/cameras/${s}`])),
   },
 });
