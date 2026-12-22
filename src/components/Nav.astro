@@ -73,13 +73,6 @@ const photoTabs = [
         ))
       }
     </ul>
-    {
-      isHome && (
-        <button type="button" class="theme-side" data-theme-toggle aria-label="Switch between light and dark" title="Light / dark">
-          <ThemeIcon />
-        </button>
-      )
-    }
   </div>
 </header>
 
@@ -130,8 +123,7 @@ const photoTabs = [
 
 <script>
   // Light / dark: remembered on this device; light unless the visitor picked dark. Any element with
-  // data-theme-toggle switches it (the button at the end of the tabs; on iPhone
-  // the one beside the mail icon, on the home page).
+  // data-theme-toggle switches it (the button at the end of the tabs).
   const root = document.documentElement;
   const toggles = document.querySelectorAll<HTMLElement>('[data-theme-toggle]');
   let wanted: 'light' | 'dark' | undefined; // set while a switch is on its way
@@ -331,32 +323,6 @@ const photoTabs = [
     stroke-linecap: round;
     stroke-linejoin: round;
   }
-  /* iPhone, home page: light/dark beside the mail icon (elsewhere it ends the row of tabs). */
-  .theme-side {
-    display: none;
-    position: relative;
-    padding: 0;
-    border: 0;
-    background: none;
-    color: var(--nav);
-    cursor: pointer;
-  }
-  .theme-side::before {
-    content: '';
-    position: absolute;
-    inset: -11px -6px -11px -7px;
-  }
-  .theme-side :global(.theme-icon) {
-    width: 21px;
-    height: 21px;
-    stroke-width: 1.5;
-  }
-  @media (max-width: 760px) {
-    .theme-side {
-      display: block;
-    }
-  }
-
   /* ── The section tabs: in the header row at first, then pinned as a floating pill ── */
   .tabs {
     position: sticky;
@@ -553,19 +519,23 @@ const photoTabs = [
     .icons {
       gap: 14px;
     }
+    /* The tabs sit a touch tighter so light/dark fits at the end of the bar, mirroring the house. */
     .tabs a {
-      padding: 0 clamp(2px, 1.5vw, 14px);
-      font-size: clamp(8.5px, 2.9vw, 14px);
+      padding: 0 clamp(2px, 1.05vw, 12px);
+      font-size: clamp(8.5px, 2.75vw, 14px);
     }
     .tabs ul {
       gap: 0;
     }
-    .tabs .theme-item {
-      display: none;
-    }
-    .tabs .home {
+    .tabs .home,
+    .tabs .theme {
       position: relative;
-      width: clamp(24px, 8vw, 42px);
+      width: clamp(24px, 7.6vw, 40px);
+    }
+    .tabs .theme::before {
+      content: '';
+      position: absolute;
+      inset: -5px -3px -5px -2px;
     }
     .tabs .home::before {
       content: '';
