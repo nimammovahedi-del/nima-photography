@@ -42,9 +42,9 @@ export const favorites: FavoriteGroup[] = [
     kind: 'cover',
     items: [
       { title: 'Runaway', sub: 'Kanye West', image: fav('runaway.webp') },
-      { title: 'Time', sub: 'Pink Floyd', image: cover('db216ca805faf5fe35df4ee6') },
+      { title: 'Wish You Were Here', sub: 'Pink Floyd', image: cover('828e52cfb7bf22869349799e') },
       { title: 'Jigsaw Falling Into Place', sub: 'Radiohead', image: cover('de3c04b5fc750b68899b20a9') },
-      { title: 'Yoru ni Kakeru', sub: 'YOASOBI', image: fav('yoru-ni-kakeru.webp') },
+      { title: 'Vicarious', sub: 'Tool', image: cover('725e469500de9880a320d8cb') },
     ],
   },
   {
