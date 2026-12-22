@@ -5,6 +5,7 @@
 import { courtfolio } from './projects/courtfolio';
 import { decretal } from './projects/decretal';
 import { densable } from './projects/densable';
+import { lexpert } from './projects/lexpert';
 import { mapCraft } from './projects/map-craft';
 import { seriescheck } from './projects/seriescheck';
 import { subsequence } from './projects/subsequence';
@@ -48,7 +49,7 @@ export interface Example {
 
 export interface Project {
   slug:
-    | 'ergo'
+    | 'lexpert'
     | 'map-craft'
     | 'check-congress'
     | 'courtfolio'
@@ -82,7 +83,6 @@ export interface Project {
   how?: HowItWorks;
 }
 
-const ergo = (f: string) => `/projects/ergo/${f}`;
 const cc = (f: string) => `/projects/check-congress/${f}`;
 const uv = (f: string) => `/projects/unvault/${f}`;
 const fm = (f: string) => `/projects/fed-money/${f}`;
@@ -90,148 +90,6 @@ const fc = (f: string) => `/projects/fairclaim/${f}`;
 const bb = (f: string) => `/projects/best-bricks/${f}`;
 
 const all: Project[] = [
-  {
-    slug: 'ergo',
-    name: 'Ergo',
-    home:
-      'Free practice for the Logical Reasoning half of the LSAT, with no account and nothing to pay. Drill questions by type and difficulty, with every answer explained.',
-    summary:
-      "Free practice for the Logical Reasoning half of the LSAT, with no account and nothing to pay. You drill original questions by type and difficulty with every answer explained, then sharpen one skill at a time in short games. Your stats show exactly where you're losing points.",
-    tags: ['Free', 'No sign-up', 'LSAT'],
-    url: 'https://lr-drill.lr-drill-site.workers.dev/',
-    urlLabel: 'Open Ergo',
-    tagline: 'Free LSAT Logical Reasoning practice, explained as you go.',
-    thumbs: [ergo('home-sm.webp'), ergo('explained-sm.webp'), ergo('stats-sm.webp')],
-    hero: { kind: 'image', src: ergo('home.webp'), alt: "Ergo's home page: \"Destroy the argument.\" with Drill, Games, Stats and Learn below" },
-    why: {
-      title: "Prep shouldn't cost more than the test",
-      paras: [
-        'Doing well on the LSAT, and getting into law school, shouldn’t depend on whether you can pay for a course. Most prep costs far more than the test itself, so Ergo is free, needs no account, and keeps your progress in your own browser.',
-        'I also wanted a better way to review the logic itself. Ergo turns the core moves of Logical Reasoning into short games, something none of the big prep companies do.',
-      ],
-    },
-    sections: [
-      {
-        title: 'Drill exactly what you need',
-        paras: [
-          'Build a drill from any of the eight question types, from Weaken and Flaw to Paradox, at five levels of difficulty. Or press Quick random and start straight away.',
-        ],
-        media: { kind: 'image', src: ergo('build.webp'), alt: 'The Build a drill panel with modes, levels and question types' },
-      },
-      {
-        title: 'Every answer, explained',
-        paras: [
-          'The moment you answer, Ergo shows why the right choice works and why yours doesn’t, with a one-line takeaway to remember. Questions you miss come back in Mistake review until you get them right.',
-        ],
-        media: { kind: 'clip', src: ergo('drill.mp4'), poster: ergo('drill-poster.webp'), alt: 'Answering a question and reading the explanation' },
-      },
-      {
-        title: 'Games no one else makes',
-        paras: [
-          'Seven quick games each train a single habit: negate a statement exactly, tap the conclusion, mark indicator words, translate into if-then form, or name a question type against the clock.',
-        ],
-        media: { kind: 'clip', src: ergo('negate.mp4'), poster: ergo('negate-poster.webp'), alt: 'Playing Negate it: picking the exact denial of a statement' },
-      },
-      {
-        title: 'Timed like test day',
-        paras: [
-          'A timed section gives you 25 questions in 35 minutes, the pace of the real exam, with flags and a question map. Blitz runs questions against a clock you set, from one to twenty minutes.',
-        ],
-        media: { kind: 'image', src: ergo('timed.webp'), alt: 'A timed section with the 35-minute clock and the question map' },
-      },
-      {
-        title: 'Know where you lose points',
-        paras: [
-          'Stats track your first-try accuracy over time, by question type and by level, along with your pace and your timed scores. Ergo points out your weakest type so you know what to drill next.',
-        ],
-        media: { kind: 'image', src: ergo('stats.webp'), alt: 'The Stats page with accuracy over time and accuracy by question type (sample data)' },
-      },
-      {
-        title: 'Learn the methods',
-        paras: [
-          'Short guides walk through each question type with a worked example, and flashcard decks cover indicator words, flaw names, negations and conditionals.',
-        ],
-        media: { kind: 'image', src: ergo('guide.webp'), alt: 'The Flaw method guide' },
-      },
-    ],
-    how: {
-      title: 'How Ergo works',
-      intro:
-        'Ergo has two halves: a question pipeline that writes and verifies every question with machine-learning models before a person sees it, and a fully static website that serves the approved questions with no backend at all.',
-      stats: [
-        { value: '103', label: 'questions live, across 8 types' },
-        { value: '24', label: 'static pages' },
-        { value: '0', label: 'servers or databases' },
-        { value: '~20k', label: 'lines of TypeScript, Astro and CSS' },
-      ],
-      flows: [
-        {
-          title: 'The question pipeline',
-          steps: [
-            {
-              name: 'Specification',
-              text: 'Each question type has a written spec: what the right answer must do, the classic wrong-answer patterns, and what makes a question harder. The argument’s gap is designed before any answer choice is written.',
-            },
-            {
-              name: 'Seeded plan',
-              text: 'A script fixes every question’s answer letter, difficulty, topic and answer length from a random seed, so the answer key can’t drift into patterns a test-taker could exploit.',
-            },
-            {
-              name: 'Generation',
-              text: 'Large language model agents, one per question type, write each batch against its spec and run its self-checks until it passes the linter.',
-            },
-            {
-              name: 'Baseline solvers',
-              text: 'The linter checks structure, length and wording rules, then runs naive solvers that always pick the longest or the most hedged answer. They must score no better than chance.',
-            },
-            {
-              name: 'Answer-only test',
-              text: 'A model sees only the question and the choices, without the argument. If it still finds the answer with confidence, the answer gives itself away and the question goes back.',
-            },
-            {
-              name: 'Independent solvers',
-              text: 'Two different models solve each question blind and report their confidence, their runner-up and the difficulty. Any disagreement or doubt flags the question.',
-            },
-            {
-              name: 'Adversarial review',
-              text: 'A separate model argues for every wrong answer on flagged questions and proposes fixes. The writer gets one revision, and anything still flagged is held back, not shipped.',
-            },
-          ],
-        },
-        {
-          title: 'The website',
-          steps: [
-            {
-              name: 'Static build',
-              text: 'An Astro build turns the approved questions into plain HTML, CSS and small TypeScript scripts, with no UI framework.',
-            },
-            {
-              name: 'Edge hosting',
-              text: 'The pages are served from Cloudflare’s global network. Nothing calls a model or a server while you practise.',
-            },
-            {
-              name: 'Your browser',
-              text: 'Your answers, stats and mistake list live only in your browser’s storage. No account, and no data leaves your device.',
-            },
-          ],
-        },
-      ],
-      notes: [
-        {
-          title: 'Better with every batch',
-          text: 'The first batch took three rounds to ship 30 questions. Later batches shipped 35 of 40 and then 38 of 40, using about half as many model runs per question.',
-        },
-        {
-          title: 'A clock you can’t cheat',
-          text: 'Timed sections store a deadline rather than a countdown, so reloading the page, closing the tab or pressing Back can’t pause or reset it.',
-        },
-        {
-          title: 'Tested like a product',
-          text: 'Every round of interface work is reviewed by automated testers on phone, landscape and desktop sizes, in both themes, with a keyboard and a screen reader. A separate reviewer checks the logic of every item in the games.',
-        },
-      ],
-    },
-  },
   {
     slug: 'unvault',
     name: 'Unvault',
@@ -1053,6 +911,7 @@ const all: Project[] = [
   courtfolio,
   decretal,
   densable,
+  lexpert,
   mapCraft,
   seriescheck,
   subsequence,
@@ -1060,7 +919,7 @@ const all: Project[] = [
 
 // The order on the home page (three to a row) and in each page's previous/next links.
 const order: Project['slug'][] = [
-  'ergo', 'map-craft', 'check-congress',
+  'lexpert', 'map-craft', 'check-congress',
   'courtfolio', 'seriescheck', 'decretal',
   'best-bricks', 'densable', 'subsequence',
   'fed-money', 'unvault', 'fairclaim',

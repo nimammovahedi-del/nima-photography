@@ -22,10 +22,25 @@ const courtfolioLines = [
 
 <span class="app-logo" style={`--s:${size}px`} aria-hidden="true">
   {
-    slug === 'ergo' && (
-      <svg viewBox="0 0 32 32">
-        <rect width="32" height="32" rx="7" fill="#1c1c1c" />
-        <path d="M19 7 13 25" stroke="#f2533c" stroke-width="3" stroke-linecap="round" />
+    slug === 'lexpert' && (
+      <svg viewBox="0 0 256 256">
+        <defs>
+          <clipPath id="lexpert-hex"><polygon points="246,128 187,230.2 69,230.2 10,128 69,25.8 187,25.8" /></clipPath>
+          <mask id="lexpert-cuts" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256">
+            <rect width="256" height="256" fill="#fff" />
+            <line x1="162.56" y1="116.48" x2="-190.6" y2="-71.3" stroke="#000" stroke-width="18" />
+            <line x1="162.56" y1="116.48" x2="-197.0" y2="291.8" stroke="#000" stroke-width="18" />
+            <line x1="162.56" y1="116.48" x2="519.0" y2="-65.1" stroke="#000" stroke-width="18" />
+            <line x1="162.56" y1="116.48" x2="519.0" y2="298.1" stroke="#000" stroke-width="18" />
+            <line x1="162.56" y1="116.48" x2="162.6" y2="-283.5" stroke="#000" stroke-width="18" />
+            <line x1="162.56" y1="116.48" x2="162.6" y2="516.5" stroke="#000" stroke-width="18" />
+          </mask>
+        </defs>
+        <polygon class="lx-plate" points="246,128 187,230.2 69,230.2 10,128 69,25.8 187,25.8" fill="#1C1C1C" mask="url(#lexpert-cuts)" />
+        <g class="lx-acc" clip-path="url(#lexpert-hex)" fill="#D43F27" stroke="#D43F27">
+          <polyline points="162.6,-283.5 162.56,116.48 519.0,298.1" fill="none" stroke-width="18" stroke-linejoin="miter" />
+          <circle cx="162.56" cy="116.48" r="20" stroke="none" />
+        </g>
       </svg>
     )
   }
@@ -169,5 +184,20 @@ const courtfolioLines = [
     display: block;
     width: 100%;
     height: 100%;
+  }
+  /* Lexpert's favicon has no tile of its own and flips with the theme, as it does on lexpert.app. */
+  .lx-plate {
+    fill: #f7f7f5;
+  }
+  .lx-acc {
+    fill: #f2533c;
+    stroke: #f2533c;
+  }
+  :global(:root[data-theme='light']) .lx-plate {
+    fill: #1c1c1c;
+  }
+  :global(:root[data-theme='light']) .lx-acc {
+    fill: #d43f27;
+    stroke: #d43f27;
   }
 </style>
