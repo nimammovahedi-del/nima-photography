@@ -520,8 +520,16 @@ export async function createMap(root: HTMLElement, cfg: MapConfig, hooks: MapHoo
   });
 
   // ── Drag to rotate (with momentum); two fingers pinch-zoom ──
-  let drag: { x: number; y: number; c: [number, number]; moved: boolean; vx: number; t: number } | null =
-    null;
+  // The finger's recent positions (for the fling speed) and which pointer is turning the globe.
+  let drag: {
+    id: number;
+    x: number;
+    y: number;
+    c: [number, number];
+    moved: boolean;
+    axis: 'x' | 'free' | null;
+    trail: { lon: number; t: number }[];
+  } | null = null;
   const touches = new Map<number, { x: number; y: number }>();
   let pinch: { d: number; scale: number } | null = null;
   let spin = 0;
@@ -545,15 +553,20 @@ export async function createMap(root: HTMLElement, cfg: MapConfig, hooks: MapHoo
     if (e.button !== 0) return;
     // A plain click while the camera is flying leaves the flight alone (see onMove).
     stopSpin();
-    drag = { x: e.clientX, y: e.clientY, c: [...center], moved: false, vx: 0, t: performance.now() };
+    drag = { id: e.pointerId, x: e.clientX, y: e.clientY, c: [...center], moved: false, axis: null, trail: [] };
   };
   const onMove = (e: PointerEvent) => {
     if (touches.has(e.pointerId)) touches.set(e.pointerId, { x: e.clientX, y: e.clientY });
     if (pinch && touches.size === 2) return setScale((pinch.scale * spread()) / pinch.d);
-    if (!drag) return;
+    // Only the finger that started the turn moves the globe; a second one resting elsewhere (on a
+    // country name, say) must not tug it about.
+    if (!drag || e.pointerId !== drag.id) return;
     const dx = e.clientX - drag.x;
     const dy = e.clientY - drag.y;
-    if (!drag.moved && Math.hypot(dx, dy) < 4) return;
+    // A finger rolls a few pixels during an ordinary tap, so it takes a little more than that to
+    // count as a drag on a touchscreen (a mouse moves exactly where it's told).
+    const slop = e.pointerType === 'touch' ? 10 : 4;
+    if (!drag.moved && Math.hypot(dx, dy) < slop) return;
     if (!drag.moved) {
       // Dragging mid-flight takes over from the flight. That must also count as the flight
       // finishing, or whatever was waiting for it (a country's city pins) would never appear.
@@ -562,17 +575,23 @@ export async function createMap(root: HTMLElement, cfg: MapConfig, hooks: MapHoo
       finishFlight?.();
       drag.c = [...center];
       drag.moved = true;
+      // Start the turn from where the finger is now, so passing the threshold doesn't jump the map.
+      drag.x = e.clientX;
+      drag.y = e.clientY;
+      // A mostly sideways swipe only turns the globe sideways; it doesn't tilt it as the finger drifts.
+      drag.axis = Math.abs(dx) > Math.abs(dy) * 2 ? 'x' : 'free';
       root.classList.add('dragging');
       if (tip) tip.hidden = true;
     }
-    const k = degPerPx();
-    const lon = drag.c[0] - dx * k;
+    // Touch turns a little further than the finger travels (Nima asked for ~15% more).
+    const k = degPerPx() * (e.pointerType === 'touch' ? 1.15 : 1);
+    const lon = drag.c[0] - (e.clientX - drag.x) * k;
     // On a scrolling page, one finger only spins sideways so vertical swipes still scroll.
-    const lockLat = e.pointerType === 'touch' && !cfg.touchVertical;
-    const lat = lockLat ? drag.c[1] : Math.max(-80, Math.min(80, drag.c[1] + dy * k));
+    const lockLat = e.pointerType === 'touch' && (!cfg.touchVertical || drag.axis === 'x');
+    const lat = lockLat ? drag.c[1] : Math.max(-80, Math.min(80, drag.c[1] + (e.clientY - drag.y) * k));
     const now = performance.now();
-    drag.vx = (center[0] - lon) / Math.max(now - drag.t, 1);
-    drag.t = now;
+    drag.trail.push({ lon, t: now });
+    while (drag.trail.length > 2 && now - drag.trail[0].t > 100) drag.trail.shift();
     center = [lon, lat];
     moving();
     draw();
@@ -595,11 +614,22 @@ export async function createMap(root: HTMLElement, cfg: MapConfig, hooks: MapHoo
       return;
     }
     if (reduceMotion()) return;
-    let v = -d.vx * 16; // degrees per frame
-    const coast = () => {
-      if (Math.abs(v) < 0.02) return;
-      center = [center[0] + v, center[1]];
-      v *= 0.94;
+    // Fling: the finger's average speed over its last ~100 ms, so one jumpy sample as it lifts
+    // doesn't send the globe spinning. A finger that came to rest before lifting leaves it still.
+    const now = performance.now();
+    const first = d.trail[0];
+    const last = d.trail[d.trail.length - 1];
+    if (!first || now - last.t > 60 || last.t - first.t < 16) return;
+    const MAX = 0.14; // degrees per millisecond
+    let v = Math.max(-MAX, Math.min(MAX, (last.lon - first.lon) / (last.t - first.t)));
+    let then = now;
+    const coast = (t: number) => {
+      const dt = Math.min(t - then, 50);
+      then = t;
+      // Slows the same way at 60 or 120 frames a second; coasts about 0.17 s worth of the fling.
+      v *= Math.exp(-dt / 170);
+      if (Math.abs(v) < 0.001) return;
+      center = [center[0] + v * dt, center[1]];
       moving();
       draw();
       spin = requestAnimationFrame(coast);
