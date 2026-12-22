@@ -583,7 +583,8 @@ export async function createMap(root: HTMLElement, cfg: MapConfig, hooks: MapHoo
       root.classList.add('dragging');
       if (tip) tip.hidden = true;
     }
-    const k = degPerPx();
+    // Touch turns a little further than the finger travels (Nima asked for ~15% more).
+    const k = degPerPx() * (e.pointerType === 'touch' ? 1.15 : 1);
     const lon = drag.c[0] - (e.clientX - drag.x) * k;
     // On a scrolling page, one finger only spins sideways so vertical swipes still scroll.
     const lockLat = e.pointerType === 'touch' && (!cfg.touchVertical || drag.axis === 'x');
@@ -619,14 +620,14 @@ export async function createMap(root: HTMLElement, cfg: MapConfig, hooks: MapHoo
     const first = d.trail[0];
     const last = d.trail[d.trail.length - 1];
     if (!first || now - last.t > 60 || last.t - first.t < 16) return;
-    const MAX = 0.12; // degrees per millisecond
+    const MAX = 0.14; // degrees per millisecond
     let v = Math.max(-MAX, Math.min(MAX, (last.lon - first.lon) / (last.t - first.t)));
     let then = now;
     const coast = (t: number) => {
       const dt = Math.min(t - then, 50);
       then = t;
-      // Slows the same way at 60 or 120 frames a second; coasts about 0.15 s worth of the fling.
-      v *= Math.exp(-dt / 150);
+      // Slows the same way at 60 or 120 frames a second; coasts about 0.17 s worth of the fling.
+      v *= Math.exp(-dt / 170);
       if (Math.abs(v) < 0.001) return;
       center = [center[0] + v * dt, center[1]];
       moving();
