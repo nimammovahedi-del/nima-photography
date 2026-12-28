@@ -62,7 +62,7 @@ export interface Project {
     | 'fed-money'
     | 'best-bricks';
   name: string;
-  /** Two sentences for the home page card (phones show the first). */
+  /** The home page card shows the first sentence of this on every screen. */
   home: string;
   /** Three sentences, shown on the Projects row. */
   summary: string;

@@ -47,7 +47,7 @@ const [first, last] = site.name.split(' ');
         {
           projects.map((p) => (
             <li>
-              <HomeCard href={`/projects/${p.slug}`} name={p.name} text={p.home}>
+              <HomeCard brief href={`/projects/${p.slug}`} name={p.name} text={p.home}>
                 {p.hero?.kind === 'image' && (
                   <img
                     slot="image"

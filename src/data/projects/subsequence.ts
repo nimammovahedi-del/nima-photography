@@ -6,7 +6,7 @@ export const subsequence: Project = {
   slug: 'subsequence',
   name: 'Subsequence',
   home:
-    'Subsequence tracks what public companies tell the SEC about government investigations, filing by filing. It compares each report with the one before and shows what was added, reworded or no longer mentioned.',
+    'What public companies tell the SEC about investigations, tracked filing by filing. It compares each report with the one before and shows what was added, reworded or no longer mentioned.',
   summary:
     'Subsequence tracks what public companies tell the SEC about government investigations, filing by filing. It reads annual and quarterly reports from 500 companies, lines up the legal text and follows each disclosed inquiry from its first mention to its last. Every entry links to the filing, and nothing on the site is a finding about any company.',
   tags: ['Free', 'No sign-up', 'SEC filings'],
