@@ -6,9 +6,9 @@ export const decretal: Project = {
   slug: 'decretal',
   name: 'Decretal',
   home:
-    'A public ledger of what FTC enforcement orders require, clause by clause. Look up a company, see each duty its order sets, and check when it falls due.',
+    'A watchdog for FTC enforcement orders that tracks every duty a company must meet, clause by clause. Look up a company, see each duty its order sets, and check when it falls due.',
   summary:
-    'A public ledger of what Federal Trade Commission orders require, clause by clause. Look up a company, see each duty its order sets and when it falls due, and read the order’s own words beside a plain summary. A duty with no public record of completion is never shown as broken, because most compliance is reported privately and never published.',
+    'A watchdog for Federal Trade Commission orders that tracks every duty a company must meet, clause by clause. Look up a company, see each duty its order sets and when it falls due, and read the order’s own words beside a plain summary. A duty with no public record of completion is never shown as broken, because most compliance is reported privately and never published.',
   tags: ['Free', 'No sign-up', 'FTC orders'],
   url: 'https://decretal.pages.dev/',
   urlLabel: 'Open Decretal',
