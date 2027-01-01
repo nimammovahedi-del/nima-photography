@@ -1,6 +1,7 @@
 ---
 // One framed card in the home page's Projects and Games grids: a picture flush to the top edge,
-// then the name and two sentences (phones show the first). A named card without a link
+// then the name and two sentences (phones show the first; with `brief`, every screen shows only
+// the first). A named card without a link
 // (a game with no page yet) shows the same but opens nothing; with no name either it is an empty
 // "In development" slot.
 interface Props {
@@ -11,8 +12,10 @@ interface Props {
   wide?: boolean;
   /** Marks the picture with a small tag, such as "In development". */
   soon?: string;
+  /** Show only the first sentence on every screen, not just on phones. */
+  brief?: boolean;
 }
-const { href, name, text = '', wide = false, soon } = Astro.props;
+const { href, name, text = '', wide = false, soon, brief = false } = Astro.props;
 // A named card with no link (a game that has no page yet) shows the same picture and words but opens nothing.
 const Tag = href ? 'a' : 'div';
 // Split after the first sentence.
@@ -34,7 +37,7 @@ const [first, rest] = k ? [text.slice(0, k), text.slice(k)] : [text, ''];
         </h3>
         <p>
           {first}
-          <span class="rest">{rest}</span>
+          {!brief && <span class="rest">{rest}</span>}
         </p>
       </div>
     </Tag>
