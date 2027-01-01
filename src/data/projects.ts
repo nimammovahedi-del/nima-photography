@@ -919,8 +919,8 @@ const all: Project[] = [
 
 // The order on the home page (three to a row) and in each page's previous/next links.
 const order: Project['slug'][] = [
-  'lexpert', 'map-craft', 'check-congress',
-  'courtfolio', 'seriescheck', 'decretal',
+  'lexpert', 'map-craft', 'courtfolio',
+  'check-congress', 'seriescheck', 'decretal',
   'best-bricks', 'densable', 'subsequence',
   'fed-money', 'unvault', 'fairclaim',
 ];

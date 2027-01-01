@@ -8,51 +8,75 @@ export const courtfolio: Project = {
   home:
     'Federal judges’ own financial disclosure reports, checked against the cases they presided over. Every listing is a lead from public records, not a finding, and links to its sources.',
   summary:
-    'A free site that checks federal judges’ own financial disclosure reports against the cases they presided over. It lists 5,057 cases, before 760 judges, where a judge’s report shows stock in a company that was a party, or in that company’s parent. Each listing is a lead from public records, not a finding that a judge acted improperly, and links to the report and the docket.',
+    'A free site that checks federal judges’ own financial disclosure reports against the cases they presided over. It lists 4,948 cases, before 759 judges, where a judge’s report shows stock in a company that was a party, or in that company’s parent. Each listing is a lead from public records, not a finding that a judge acted improperly, and links to the report and the docket.',
   tags: ['Free', 'Public records', 'Courts'],
-  url: 'https://courtfolio.pages.dev/',
-  urlLabel: 'Open Courtfolio',
+  url: 'https://courtfolio.org/',
+  urlLabel: 'Visit courtfolio.org',
   tagline: 'Did a judge own stock in a company before them? A way to check, from the judges’ own reports.',
-  thumbs: [f('home-sm.webp'), f('chart-sm.webp'), f('match-sm.webp')],
-  hero: { kind: 'image', src: f('home.webp'), alt: 'Courtfolio’s home page, asking “Did a judge own stock in a company before them?” beside a search box, above the main totals' },
+  thumbs: [f('home-sm.webp'), f('courts-sm.webp'), f('match-sm.webp')],
+  hero: { kind: 'image', src: f('home.webp'), alt: 'Courtfolio’s home page, asking “Did a judge own stock in a company before them?” beside a search box, above the main totals: 4,948 cases, 759 judges, 337 companies and 142 courts' },
   why: {
     title: 'Two public records, side by side',
     paras: [
       'Federal law says a judge must step aside from a case when the judge, a spouse or a minor child living at home has a financial interest in a party, “however small.” Owning stock counts. Owning shares of a mutual fund that holds the stock does not, and neither do government bonds or ordinary bank deposits.',
-      'Both halves of the question are on paper. Judges report their stocks in yearly financial disclosure reports, and court dockets name the judge and the parties. But they are separate records, written in different ways: a report might say only “AAPL,” and a docket might name a subsidiary instead of its parent. I built Courtfolio to put the two side by side, so anyone can look up a judge, a company or a case and read the originals for themselves.',
+      'Both halves of the question are on paper. Judges report their stocks in yearly financial disclosure reports, and court dockets name the judge and the parties. But they are separate records, written in different ways: a report might say only “AAPL,” and a docket might name a subsidiary instead of its parent. I built Courtfolio to put the two side by side, so anyone can look up a judge, a company, a court or a case and read the originals for themselves.',
       'That only works if it is careful about what it claims, because these are real people. A match is a place to start looking. The judge may have stepped aside, sold the shares or held them in an exempt fund, and records can contain errors. The site says so at the foot of every page, and this page should be read the same way.',
     ],
   },
   sections: [
     {
-      title: 'A lead, not proof',
+      title: 'Every match reads the same way',
       paras: [
-        'The home page walks through one real match, step by step. Three things have to line up: a judge’s report lists a company’s stock, a case before that judge names the company, and the two overlap in time. In the example, Judge Gilstrap’s 2016 report lists Apple stock and a patent suit against Apple was open before him that year, and each step links to the report page or the docket.',
-        'What a listing leaves open matters just as much. Reports include spouses’ and advisers’ accounts, so a judge may not have known about a holding. In the lower courts, the data does not show whether a judge stepped aside.',
+        'The home page takes one real match apart, piece by piece. Judge Gilstrap’s 2016 report lists Apple stock, and Uniloc v. Apple was open before him that year. The card names the judge and how the judge came to the case, the case as the docket names it, the stock line word for word from the report, and the years the stock and the case overlap.',
+        'Every match on the site is written the same way, with the same fixed wording, “A lead, not proof,” and links to the report page and the docket. What a listing leaves open matters just as much. Reports include spouses’ and advisers’ accounts, so a judge may not have known about a holding, and in the lower courts the data does not show whether a judge stepped aside.',
       ],
-      media: { kind: 'image', src: f('match.webp'), alt: 'How a match is made: a 2016 report listing Apple stock, Uniloc v. Apple before the same judge, and the year they overlap, with the note “A lead, not proof”' },
+      media: { kind: 'image', src: f('match.webp'), alt: 'One match taken apart: Uniloc v. Apple before Judge Gilstrap, the report line “Apple Inc. common stock,” the years 2016 to 2020 and the note “A lead, not proof,” with six numbered labels' },
     },
     {
       title: 'Check one case',
       paras: [
-        'A search box at the top of every page takes a judge, a company, a fund or a case number. On Check a case you can also pick the court and type the docket number from a filing. The answer names the case, the judge, the company and the years the stock was reported, with links to all three. Search forgives the way docket numbers get written, so 2:16-cv-638 finds 2:16-cv-00638.',
-        'The coverage note stays under the answer. A docket check that finds nothing says that this does not mean there was no conflict, because the site can only speak for the reports and cases it has.',
+        'A search box at the top of every page takes a judge, a company, a fund, a court or a case number. On Check a case you can also pick the court and type the docket number from a filing. The answer names the case, the judge, the company and the years the stock was reported, and opens the judge’s page at that case, with a bar that says which case is showing.',
+        'Search forgives the way these get written. 2:16-cv-638 finds 2:16-cv-00638, “E.D. Tex” and “East Texas” both find the Eastern District of Texas, and an older name like Apple Computer finds Apple. A docket check that finds nothing says that this does not mean there was no conflict, because the site can only speak for the reports and cases it has.',
       ],
-      media: { kind: 'clip', src: f('check.mp4'), poster: f('check-poster.webp'), alt: 'Choosing the Eastern District of Texas, typing a docket number and getting Uniloc v. Apple, with the years the judge reported Apple stock' },
+      media: { kind: 'clip', src: f('check.mp4'), poster: f('check-poster.webp'), alt: 'Choosing the Eastern District of Texas, typing 2:16-cv-638, getting Uniloc v. Apple with the years the judge reported Apple stock, and opening the case on the judge’s page' },
+    },
+    {
+      title: 'A page for every case',
+      paras: [
+        'Every listed case has a page of its own. It opens with how many days the case was open in a year the report lists the stock, whether the case is still open, and how many reports list it. Below, one timeline sets the case against the holding, and the stretch where both are true is drawn in red.',
+        'Then the evidence, one card per report: the stock line as the judge wrote it, the value range in dollars and a link to the right page of the report, followed by the docket. Where the judge also filed trade reports, the purchases and sales are there too. The page ends with the judge’s other cases with the same company.',
+      ],
+      media: { kind: 'image', src: f('match-page.webp'), alt: 'The page for Uniloc v. Apple: a timeline of the case against the years Judge Gilstrap’s reports list Apple stock, above a card for each report with its stock line and value' },
     },
     {
       title: 'The stock and the cases, year by year',
       paras: [
-        'Every listed judge has a page that opens with the totals and the same caution, then lays holdings and cases on one timeline. Shaded years are the ones the judge’s report lists a stock, and dark bars count the cases with that company by the year they were filed. A bar can sit outside the shading, because a case filed earlier may still be open when the stock appears on a report.',
-        'The totals include a rate: cases with a matched holding for every 1,000 cases the judge heard, so a judge in a busy court isn’t judged by raw counts alone. Tabs below the chart hold the cases, with search and company filters, every holding that matched a party, the funds the judge reported and every report that was read. When several cases share a company and a type of suit, they fold into one line, so a flood of similar suits reads as one pattern.',
+        'Every listed judge has a page that opens with the totals and the same caution, then lays holdings and cases on one chart. Each row is a company. The bar marks the years the judge’s report lists the stock, and each diamond is a case with that company, on the day it was filed. Hover a diamond to see which case it is. A last row adds up the remaining companies, so the chart always accounts for every case.',
+        'The totals include a rate: cases with a matched holding for every 1,000 cases the judge heard, so a judge in a busy court isn’t judged by raw counts alone. Below the chart, the cases can be narrowed to one company, and several cases that share a company and a type of suit fold into one line, so a flood of similar suits reads as one pattern. Tabs hold every holding that matched a party, the funds the judge reported and every report that was read.',
       ],
-      media: { kind: 'clip', src: f('judge.mp4'), poster: f('judge-poster.webp'), alt: 'Opening the full chart on Judge James Rodney Gilstrap’s page to show all 12 companies, with the years reported and the cases filed' },
+      media: { kind: 'clip', src: f('judge.mp4'), poster: f('judge-poster.webp'), alt: 'Hovering cases on Judge James Rodney Gilstrap’s chart, then narrowing his 324 cases to the 83 with Apple' },
+    },
+    {
+      title: 'One judge and one company',
+      paras: [
+        'Where a judge has two or more cases with the same company, the pair gets its own page. Judge Gilstrap and Apple: Apple stock appears in 8 of his 14 reports, and 83 Apple cases were before him in those years. One chart draws every case as a line against the years the stock was listed, so it is easy to see how many were open at once.',
+        'A table then says what the reports show year by year, in the report’s own words, including the years the stock is not listed and the years with no report read. Company pages can also be narrowed to one court, and judge and court pages the same way, with a bar that says what is showing and a link to clear it.',
+      ],
+      media: { kind: 'image', src: f('pair.webp'), alt: 'Judge Gilstrap and Apple: each of 83 cases drawn as a line, red where it was open in a year his report lists Apple stock' },
+    },
+    {
+      title: 'A map of the courts',
+      paras: [
+        'The Courts page opens with a map of the 94 federal districts, shaded by how many cases came before each one, or by judges or companies. Hover a district for its numbers. Click one and the map flies to its state, while the panel beside it shows the district’s cases by year filed, the companies that come up most and the judges.',
+        'Of the 4,948 cases, 4,848 sit in 93 districts on the map, most in the Eastern District of Louisiana. The other 100 came before appeals and national courts, which have no single place on a map, so they are listed just below it.',
+      ],
+      media: { kind: 'clip', src: f('courts.mp4'), poster: f('courts-poster.webp'), alt: 'Hovering districts on the Courts map, then clicking the Eastern District of Texas, which zooms to Texas and shows its 334 cases, 7 judges and 39 companies' },
     },
     {
       title: 'Every listing shows its sources',
       paras: [
-        'Each case carries the evidence behind it: the holding in the report’s own words, the value range, any dated purchase or sale, and the days it overlapped with the case. Links open the report, with the page number to turn to, and the docket on CourtListener. Where a judge also filed trade reports, which give exact dates, those are linked too, and they confirm the dates of 109 cases.',
-        'There are two kinds of listing. Most mean only that the case was assigned or referred to the judge while the report listed the stock, and the judge may not have made any ruling. A smaller group, 57 cases, is tagged “Ruled while holding”: a written decision names the judge and is dated in a year the report lists the stock. New cases appear on a Newly added page, and every judge, company and court can be followed by feed.',
+        'Each case carries the evidence behind it: the holding in the report’s own words, the value range, any dated purchase or sale, and the years it overlapped with the case. Links open the report at the right page and the docket on CourtListener. Where a judge also filed trade reports, which give exact dates, those are linked too, and they date 108 cases.',
+        'There are two kinds of listing. Most mean only that the case was assigned or referred to the judge while the report listed the stock, and the judge may not have made any ruling. A smaller group, 57 cases, is tagged “Judge ruled”: a written decision names the judge and is dated in a year the report lists the stock. New cases appear on a Newly added page, and every judge, company and court can be followed by feed.',
       ],
       media: { kind: 'image', src: f('cases.webp'), alt: 'The Newly added page: recent cases, each with the reported holding, the dates it overlapped, and links to the report page, the trade report and the docket' },
     },
@@ -60,17 +84,17 @@ export const courtfolio: Project = {
       title: 'When a justice stepped aside',
       paras: [
         'The Supreme Court is the one place where stepping aside can be read in bulk, because its docket notes when a justice “took no part.” Courtfolio reads those notes and moves those cases to a list of their own, outside the counts, to show the rule working. Justice Alito’s page lists 16 cases, and 62 more where the docket says he took no part.',
-        'The cases that remain are ones where the Court’s docket has no such note, and most are petitions the Court declined to hear. Applications to a single justice are left out.',
+        'The cases that remain are ones where the Court’s docket has no such note, and most are petitions the Court declined to hear.',
       ],
-      media: { kind: 'image', src: f('stepped-aside.webp'), alt: 'The separate list of cases where the Supreme Court’s docket says Justice Alito took no part' },
+      media: { kind: 'image', src: f('stepped-aside.webp'), alt: 'The separate list of 62 cases where the Supreme Court’s docket says Justice Alito took no part' },
     },
     {
       title: 'Patterns across the cases',
       paras: [
-        'Every listed company and court has its own page, and Trends puts the whole record together: when the cases were filed, what kind they were, how large the holdings were, and which courts and companies come up most. Where a report gives a value, the most common range is the smallest one, $15,000 or less, in 1,707 cases.',
+        'Every listed company and court has its own page, and Trends puts the whole record together: when the cases were filed, what kind they were, how large the holdings were, and which courts and companies come up most. Most were filed in 2012, 418 of them. Where a report gives a value, the most common range is the smallest one, $15,000 or less, in 1,707 cases.',
         'The site marks where its coverage changes. From 2021 on, it has read reports for about 200 appeals judges and about 1,500 district and magistrate judges, so those years are drawn in a lighter color and described as not yet comparable. Every published case can be downloaded with its sources, as CSV or JSON.',
       ],
-      media: { kind: 'image', src: f('trends.webp'), alt: 'Cases by year filed, peaking in 2012, with the years from 2021 on drawn lighter and a note that they are not yet comparable' },
+      media: { kind: 'image', src: f('trends.webp'), alt: 'Cases by year filed, peaking in 2012 with 418, with the years from 2021 on drawn lighter and a note that they are not yet comparable' },
     },
     {
       title: 'Funds are holdings, not conflicts',
@@ -83,8 +107,8 @@ export const courtfolio: Project = {
     {
       title: 'No match is not a clean record',
       paras: [
-        'Judges without a listing get pages too, 3,088 of them. Each one says what was checked: which years of reports were read, the most single companies held in one year, and how many cases and decisions were compared. It also says what could not be checked, since CourtListener holds only some federal cases.',
-        'Another 194 judges have pages saying their reports have not been read yet, so an unread report is never mistaken for a clear one.',
+        'Judges without a listing get pages too, 3,089 of them. Each one says what was checked: which years of reports were read, the most single companies held in one year, and how many cases and decisions were compared. It also says what could not be checked, since CourtListener holds only some federal cases.',
+        'Another 184 judges are listed as not read yet, so an unread report is never mistaken for a clear one.',
       ],
       media: { kind: 'image', src: f('no-match.webp'), alt: 'Judge Ronnie Abrams’s page, with no record found: 15 reports read and 4,114 cases and decisions checked, with the note that no match doesn’t mean the judge never held a party’s stock' },
     },
@@ -96,7 +120,7 @@ export const courtfolio: Project = {
     stats: [
       { value: '2', label: 'independent reviews every match must pass' },
       { value: '23', label: 'years of reports, 2003 to 2025' },
-      { value: '3,088', label: 'judges whose reports were read with no match found' },
+      { value: '3,089', label: 'judges whose reports were read with no match found' },
       { value: '13,998', label: 'funds kept out of the matches but searchable' },
     ],
     flows: [
@@ -156,6 +180,14 @@ export const courtfolio: Project = {
           {
             name: 'Serve the reports',
             text: 'The courts’ own database needs a sign-in, so the site serves its own copies of the reports that came from it. Those links open without an account.',
+          },
+          {
+            name: 'A page per case',
+            text: 'Each listed case has a page that reads its record from one small file for its court, so thousands of case pages need no server either.',
+          },
+          {
+            name: 'Draw the map',
+            text: 'The Courts map is built from Census county shapes, grouped by the federal government’s own outlines of the 94 court districts and drawn once to fixed coordinates.',
           },
           {
             name: 'Search in the browser',
